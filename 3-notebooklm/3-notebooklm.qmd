@@ -1,0 +1,245 @@
+---
+title: "Google NotebookLM"
+subtitle: "Tổng hợp tài liệu từ nguồn — Trích dẫn chính xác — Audio Overview"
+format: revealjs
+---
+
+# NotebookLM {.section}
+
+::: {style="color: white; font-size: 1.3em; text-align: center;"}
+60 phút thực hành
+
+Mở [notebooklm.google.com](https://notebooklm.google.com) ngay bây giờ
+:::
+
+## NotebookLM là gì?
+
+**Google NotebookLM** là công cụ AI giúp bạn **nghiên cứu và tổng hợp tài liệu** — chỉ trả lời dựa trên nguồn bạn cung cấp.
+
+::: columns
+::: {.column width="50%"}
+### Gemini
+- Dùng kiến thức chung từ Internet
+- Có thể "bịa" thông tin
+- Đa mục đích
+- Không trích dẫn nguồn cụ thể
+:::
+
+::: {.column width="50%"}
+### NotebookLM
+- **Chỉ dùng tài liệu bạn upload**
+- Trích dẫn nguồn cho mỗi câu trả lời
+- Chuyên tổng hợp & phân tích tài liệu
+- Giảm đáng kể rủi ro ảo giác
+:::
+:::
+
+. . .
+
+> **Khi nào dùng cái nào?** Gemini = công cụ đa năng. NotebookLM = khi bạn cần câu trả lời **chỉ từ tài liệu cụ thể**.
+
+::: notes
+Nhấn mạnh sự khác biệt cốt lõi: NotebookLM bị "khóa" trong nguồn tài liệu, nên đáng tin cậy hơn cho nghiên cứu và tổng hợp. Tuy nhiên, NotebookLM cũng có giới hạn — không thể trả lời những gì nằm ngoài nguồn.
+:::
+
+## NotebookLM hoạt động như thế nào?
+
+1. **Upload tài liệu** → Bạn thêm file PDF, Google Docs, URL, văn bản
+2. **AI phân tích** → NotebookLM đọc và lập chỉ mục toàn bộ nội dung
+3. **Hỏi đáp** → Bạn đặt câu hỏi, AI trả lời dựa trên nội dung tài liệu
+4. **Trích dẫn** → Mỗi câu trả lời kèm **trích dẫn nguồn** cụ thể (click được)
+
+. . .
+
+::: {.callout-tip}
+### Ưu điểm lớn nhất
+NotebookLM giảm đáng kể rủi ro "bịa" thông tin vì chỉ trả lời dựa trên tài liệu bạn cung cấp. Tuy nhiên, cách AI diễn giải nội dung vẫn cần được kiểm tra.
+:::
+
+## Các tính năng chính
+
+::: columns
+::: {.column width="50%"}
+### Tổng hợp & Phân tích
+- Tóm tắt từng nguồn hoặc tất cả
+- So sánh nhiều tài liệu
+- Trích xuất thông tin chính
+- Tạo outline / dàn ý
+- Trả lời câu hỏi kèm trích dẫn
+:::
+
+::: {.column width="50%"}
+### Tạo nội dung từ nguồn
+- Tóm tắt tổng quan (Briefing Doc)
+- FAQ từ tài liệu
+- Bảng so sánh
+- Timeline / Dòng thời gian
+- **Audio Overview** (podcast từ tài liệu)
+:::
+:::
+
+## Demo: Tạo Notebook đầu tiên {.demo}
+
+::: {style="color: white; font-size: 1.0em;"}
+### Xem giảng viên làm, sau đó bạn làm theo
+
+**Bước 1:** Truy cập [notebooklm.google.com](https://notebooklm.google.com) → **New Notebook**
+
+**Bước 2:** Nhấn **Add source** → chọn loại nguồn:
+
+- Google Drive | Upload file | Google Docs | Copied text | Website URL
+
+**Bước 3:** Đặt câu hỏi trong ô chat:
+
+> "Tóm tắt nội dung chính của tất cả tài liệu trong 5 điểm"
+
+**Bước 4:** Nhấn vào **trích dẫn** để xem nguồn gốc của câu trả lời
+
+**Bước 5:** Thử tạo **Audio Overview** (podcast tự động)
+:::
+
+::: notes
+Demo trực tiếp trên màn hình. Upload 2-3 tài liệu mẫu (chuẩn bị sẵn). Cho thấy cách trích dẫn hoạt động. Tạo Audio Overview — thường gây ấn tượng mạnh.
+:::
+
+## Giới hạn của NotebookLM
+
+| Giới hạn | Chi tiết |
+|----------|----------|
+| Số nguồn tối đa | 50 nguồn / notebook |
+| Kích thước nguồn | Tối đa 500,000 từ / nguồn |
+| Loại nguồn | PDF, Google Docs, Slides, URL, text, YouTube |
+| Ngôn ngữ | Hỗ trợ tiếng Việt (chất lượng tốt) |
+| Truy cập | Miễn phí với tài khoản Google |
+
+::: {.callout-note}
+Giới hạn có thể thay đổi. Kiểm tra [notebooklm.google.com](https://notebooklm.google.com) để cập nhật mới nhất.
+:::
+
+::: notes
+Slide này cần review định kỳ vì giới hạn NotebookLM có thể thay đổi. Các con số ở đây dựa trên thông tin Google công bố tính đến đầu 2026.
+:::
+
+## Bài tập 5: Tạo Notebook cá nhân {.exercise}
+
+::: {style="color: white; font-size: 0.85em;"}
+
+| | Chi tiết |
+|---|---------|
+| **Mục tiêu** | Tạo notebook từ tài liệu chuyên môn, đặt câu hỏi, tạo Audio Overview |
+| **Đối tượng** | Tất cả học viên |
+| **Công cụ** | NotebookLM |
+| **Thời gian** | 30 phút |
+| **Chuẩn bị** | 3–5 file tài liệu đã chuẩn bị từ trước |
+
+**Nhiệm vụ:**
+
+1. **(5 phút)** Tạo notebook mới, đặt tên theo lĩnh vực chuyên môn, upload tài liệu
+2. **(10 phút)** Đặt ít nhất 5 câu hỏi:
+   - 2 câu tóm tắt ("Tóm tắt nội dung chính...")
+   - 2 câu so sánh/phân tích ("So sánh X và Y trong tài liệu...")
+   - 1 câu trích xuất ("Liệt kê tất cả số liệu/mốc thời gian...")
+3. **(5 phút)** Tạo Audio Overview → nghe thử
+4. **(5 phút)** Lưu ghi chú từ câu trả lời quan trọng
+5. **(5 phút)** Chia sẻ kết quả với nhóm
+
+**Sai lầm thường gặp:** Hỏi quá chung chung, không click vào trích dẫn để kiểm tra, upload tài liệu nhạy cảm.
+
+**Debrief:** Audio Overview có chính xác không? Trích dẫn nguồn có đúng không?
+:::
+
+::: notes
+Bài tập cốt lõi của phần NotebookLM. Đi quanh hỗ trợ. Kiểm tra xem học viên có click vào trích dẫn không. Nhắc: không upload tài liệu mật/cá nhân.
+:::
+
+## Bài tập 6: NotebookLM theo vai trò {.exercise}
+
+::: {style="color: white; font-size: 0.85em;"}
+
+| | Chi tiết |
+|---|---------|
+| **Mục tiêu** | Áp dụng NotebookLM vào tình huống cụ thể theo vai trò |
+| **Thời gian** | 15 phút |
+| **Công cụ** | NotebookLM |
+
+**Giảng viên:** Upload 2–3 đề cương/giáo trình → "So sánh cấu trúc, gợi ý cải tiến"
+
+**Cán bộ hành chính:** Upload quy trình/quy định → "Tóm tắt thay đổi chính, tạo bảng so sánh"
+
+**Nghiên cứu sinh:** Upload 3–5 bài báo → "So sánh phương pháp nghiên cứu, tìm khoảng trống"
+
+**Sinh viên:** Upload tài liệu ôn tập → "Tạo câu hỏi ôn tập, tóm tắt theo chương"
+
+**Prompt mẫu cho NCS:**
+> "So sánh phương pháp nghiên cứu trong 3 bài báo này. Trình bày dạng bảng: bài báo, phương pháp, mẫu, kết quả chính, hạn chế."
+
+**Debrief:** NotebookLM có bỏ sót thông tin quan trọng không? Trích dẫn có chính xác không?
+:::
+
+## Mẹo sử dụng NotebookLM
+
+1. **Tổ chức theo chủ đề** — 1 notebook = 1 dự án/lĩnh vực
+2. **Đặt tên nguồn rõ ràng** để dễ theo dõi trích dẫn
+3. **Hỏi cụ thể** — "Trong tài liệu A, tác giả nói gì về X?" tốt hơn "Nói về X"
+4. **Click vào trích dẫn** để kiểm tra nguồn gốc
+5. **Chia sẻ notebook** với đồng nghiệp để cộng tác
+6. **Cập nhật nguồn** khi có tài liệu mới
+
+## Tổng kết buổi trực tiếp {.section}
+
+::: {style="color: white; font-size: 1.2em;"}
+Bạn đã làm được gì hôm nay?
+:::
+
+## Ôn tập buổi trực tiếp
+
+### Bạn đã học
+- AI nền tảng: AI là gì, cách hoạt động, tại sao cần kiểm chứng
+- **Prompt 5 thành phần** + 5 kỹ thuật cải thiện
+- **Gemini**: viết, tóm tắt, phân tích, iterate
+- **NotebookLM**: tổng hợp từ nguồn, trích dẫn, Audio Overview
+
+### Bạn đã tạo
+1. Ít nhất 3 prompt hiệu quả trong Gemini
+2. 1 notebook cá nhân trên NotebookLM
+3. Kinh nghiệm thực hành theo vai trò
+
+## Thử thách mini trước khi kết thúc {.exercise}
+
+::: {style="color: white; font-size: 1.0em;"}
+### 10 phút — Tạo 1 sản phẩm hoàn chỉnh
+
+Chọn 1 trong các thử thách sau:
+
+**A.** Dùng Gemini viết 1 email/công văn hoàn chỉnh cho công việc tuần tới
+
+**B.** Dùng NotebookLM tạo tóm tắt 1 trang từ tài liệu chuyên môn
+
+**C.** Dùng Gemini soạn 1 kế hoạch hành động cá nhân cho việc ứng dụng AI
+
+→ **Chia sẻ** kết quả với lớp (tùy chọn)
+:::
+
+::: notes
+Thử thách cuối buổi giúp học viên tạo ra sản phẩm mang về. Khuyến khích chia sẻ nhưng không bắt buộc.
+:::
+
+## Chuẩn bị cho buổi trực tuyến
+
+Buổi 2 (trực tuyến) sẽ bao gồm:
+
+1. **AI có trách nhiệm** — Ảo giác, thiên kiến, deepfake, bảo mật
+2. **Xu hướng AI** — Toàn cầu và Việt Nam
+3. **Thử thách cuối khóa** — Tạo sản phẩm thực tế
+
+### Chuẩn bị
+- Suy nghĩ về 1 rủi ro AI mà bạn lo ngại
+- Ghi lại 1 câu hỏi về AI mà bạn muốn được giải đáp
+
+## Cảm ơn! {.section}
+
+::: {style="color: white; font-size: 1.3em; text-align: center;"}
+Hẹn gặp lại ở buổi trực tuyến!
+
+Trong thời gian chờ đợi: thực hành Gemini và NotebookLM mỗi ngày 🚀
+:::

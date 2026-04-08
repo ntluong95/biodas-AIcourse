@@ -1,0 +1,60 @@
+---
+title: "Tập huấn Google Gemini AI"
+format: html
+---
+
+**BIODAS, 2026**
+
+Chương trình tập huấn thực hành **Google Gemini AI** dành cho giảng viên, cán bộ, nghiên cứu sinh và sinh viên đại học. Khóa học gồm 2 buổi: một buổi trực tiếp (hands-on) và một buổi trực tuyến.
+
+## Mục tiêu học tập
+
+Sau khóa học, học viên có thể:
+
+- Hiểu các khái niệm nền tảng về AI và AI tạo sinh
+- Viết prompt hiệu quả trong Google Gemini để hỗ trợ công việc
+- Sử dụng NotebookLM để tổng hợp và phân tích tài liệu từ nguồn tin cậy
+- Nhận biết rủi ro khi sử dụng AI và áp dụng nguyên tắc AI có trách nhiệm
+- Nắm bắt xu hướng AI hiện tại và cách cập nhật kiến thức liên tục
+
+## Lịch trình
+
+### Buổi 1: Trực tiếp (4 giờ) — Thực hành với Gemini
+
+| Thời gian     | Nội dung                                                                 |
+|---------------|--------------------------------------------------------------------------|
+| 0:00 – 0:15   | **Khai mạc & giới thiệu** — Mục tiêu, lịch trình, làm quen            |
+| 0:15 – 0:50   | **Nền tảng AI** — Lịch sử ngắn, ML, LLM, AI tạo sinh                  |
+| 0:50 – 1:00   | *Nghỉ giải lao*                                                         |
+| 1:00 – 2:15   | **Thực hành Gemini** — Viết prompt, cải thiện prompt, bài tập theo vai trò |
+| 2:15 – 2:30   | *Nghỉ giải lao*                                                         |
+| 2:30 – 3:30   | **NotebookLM** — Tổng hợp tài liệu từ nguồn, Audio Overview            |
+| 3:30 – 4:00   | **Tổng kết buổi 1** — Thử thách mini, hỏi đáp, chuẩn bị buổi 2       |
+
+### Buổi 2: Trực tuyến (4 giờ) — AI có trách nhiệm & Xu hướng
+
+| Thời gian     | Nội dung                                                                 |
+|---------------|--------------------------------------------------------------------------|
+| 0:00 – 0:15   | **Ôn tập buổi 1** — Recap, chia sẻ kinh nghiệm                        |
+| 0:15 – 1:30   | **AI có trách nhiệm** — Ảo giác, thiên kiến, deepfake, bảo mật, kiểm chứng |
+| 1:30 – 1:45   | *Nghỉ giải lao*                                                         |
+| 1:45 – 3:00   | **Xu hướng AI** — Toàn cầu, Việt Nam, ảnh hưởng giáo dục đại học       |
+| 3:00 – 3:15   | *Nghỉ giải lao*                                                         |
+| 3:15 – 3:45   | **Thử thách cuối khóa** — Tạo sản phẩm thực tế với Gemini              |
+| 3:45 – 4:00   | **Tổng kết & kế hoạch hành động** — Đánh giá, bước tiếp theo           |
+
+## Đối tượng tham gia
+
+- {{< fa chalkboard-user >}} Giảng viên / giáo viên
+- {{< fa building >}} Cán bộ hành chính / nhân viên văn phòng
+- {{< fa microscope >}} Nghiên cứu sinh / học viên cao học
+- {{< fa graduation-cap >}} Sinh viên đại học
+
+## Đầu ra dự kiến
+
+Sau khóa học, mỗi học viên sẽ có:
+
+1. Kỹ năng viết prompt hiệu quả trong Google Gemini
+2. Ít nhất 1 notebook trên NotebookLM với tài liệu chuyên môn
+3. Checklist AI có trách nhiệm để áp dụng ngay
+4. Kế hoạch hành động cá nhân để tiếp tục sử dụng AI

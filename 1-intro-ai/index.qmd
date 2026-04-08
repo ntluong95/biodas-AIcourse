@@ -1,0 +1,13 @@
+---
+title: "Nền tảng AI"
+format: html
+---
+
+```{=html}
+<div class="slide-container">
+  <div class="slide-toolbar">
+    <a href="1-intro-ai.html" class="btn-fullscreen" target="_blank">⛶ Mở toàn màn hình</a>
+  </div>
+  <iframe class="slides" src="1-intro-ai.html" title="Nền tảng AI"></iframe>
+</div>
+```

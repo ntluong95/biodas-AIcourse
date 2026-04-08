@@ -1,0 +1,156 @@
+---
+title: "Ứng dụng AI trong công việc"
+format: revealjs
+---
+
+## Mục tiêu phần này
+
+::: incremental
+- Biết các ứng dụng cụ thể của AI trong công việc văn phòng
+- Biết cách cài đặt và kích hoạt Gemini Pro
+- Thực hành sử dụng AI cho các tác vụ thường ngày
+:::
+
+## AI trong công việc văn phòng
+
+::: columns
+::: {.column width="50%"}
+### Soạn thảo văn bản
+- Viết email, công văn, báo cáo
+- Chỉnh sửa ngữ pháp, văn phong
+- Dịch thuật đa ngôn ngữ
+- Tạo mẫu văn bản chuẩn
+:::
+
+::: {.column width="50%"}
+### Xử lý dữ liệu
+- Tổng hợp thông tin từ nhiều nguồn
+- Phân tích bảng biểu, số liệu
+- Tạo biểu đồ và trực quan hóa
+- Trích xuất thông tin từ tài liệu
+:::
+:::
+
+## AI trong nghiên cứu
+
+- **Tìm kiếm tài liệu**: Tìm và tóm tắt các nghiên cứu liên quan
+- **Phân tích dữ liệu**: Hỗ trợ phân tích thống kê, nhận diện xu hướng
+- **Viết báo cáo**: Hỗ trợ soạn thảo, chỉnh sửa bài viết khoa học
+- **Dịch thuật**: Dịch tài liệu chuyên ngành
+- **Brainstorm**: Đề xuất ý tưởng, giả thuyết nghiên cứu
+
+## AI trong quản lý tài liệu
+
+- **Phân loại tài liệu** tự động theo chủ đề
+- **Tóm tắt nội dung** văn bản dài
+- **Trích xuất thông tin** quan trọng từ hợp đồng, nghị định
+- **So sánh** nhiều văn bản cùng lúc
+- **Tạo cơ sở dữ liệu** từ tài liệu phi cấu trúc
+
+## Giới thiệu Google Gemini
+
+**Google Gemini** là mô hình AI đa phương thức của Google
+
+### Khả năng:
+
+- Hiểu và tạo **văn bản** bằng nhiều ngôn ngữ (bao gồm tiếng Việt)
+- Phân tích **hình ảnh**, PDF, bảng biểu
+- Tích hợp với **Google Workspace** (Docs, Sheets, Slides, Gmail)
+- Hỗ trợ **tìm kiếm** thông tin trực tuyến
+- Xử lý file đính kèm (PDF, hình ảnh, văn bản)
+
+## Gemini Free vs Gemini Pro
+
+| Tính năng | Gemini Free | Gemini Pro |
+|-----------|-------------|------------|
+| Truy cập cơ bản | Có | Có |
+| Mô hình nâng cao | Hạn chế | Đầy đủ |
+| Upload file | Hạn chế | Không giới hạn |
+| Tích hợp Google Workspace | Không | Có |
+| Xử lý file lớn | Hạn chế | Có |
+| Tạo hình ảnh | Hạn chế | Đầy đủ |
+| Giá | Miễn phí | Có phí |
+
+## Hướng dẫn cài đặt Gemini Pro {.section}
+
+::: {style="color: white; font-size: 1.2em;"}
+Các bước kích hoạt Gemini Pro
+:::
+
+## Bước 1: Đăng nhập Google
+
+1. Mở trình duyệt Chrome
+2. Truy cập [gemini.google.com](https://gemini.google.com)
+3. Đăng nhập bằng tài khoản Google của bạn
+
+## Bước 2: Kích hoạt Gemini Pro
+
+1. Nhấn vào biểu tượng **Nâng cấp** hoặc **Upgrade**
+2. Chọn gói **Gemini Advanced** (hoặc theo key bản quyền được cung cấp)
+3. Nhập mã kích hoạt (sẽ được phát tại lớp)
+4. Xác nhận kích hoạt
+
+## Bước 3: Kiểm tra
+
+- Truy cập lại [gemini.google.com](https://gemini.google.com)
+- Xác nhận giao diện hiển thị **Gemini Advanced** hoặc **Pro**
+- Thử upload một file PDF để kiểm tra tính năng
+
+## Thực hành: Soạn thảo văn bản {.demo}
+
+::: {style="color: white;"}
+### Bài tập 1: Viết email công vụ
+
+Yêu cầu Gemini viết email mời họp với các thông tin:
+
+- Người nhận: Ban lãnh đạo xã
+- Nội dung: Mời họp triển khai kế hoạch quý 3
+- Thời gian: Thứ 2 tuần tới, 8h30
+- Địa điểm: Phòng họp UBND xã
+- Giọng điệu: Trang trọng, lịch sự
+:::
+
+## Thực hành: Tổng hợp thông tin {.demo}
+
+::: {style="color: white;"}
+### Bài tập 2: Tóm tắt tài liệu
+
+1. Upload một file PDF lên Gemini
+2. Yêu cầu: "Tóm tắt nội dung chính của tài liệu này trong 5 điểm"
+3. Tiếp tục: "Liệt kê các số liệu quan trọng được đề cập"
+4. Nâng cao: "So sánh nội dung với [chủ đề liên quan]"
+:::
+
+## Thực hành: Phân tích dữ liệu {.demo}
+
+::: {style="color: white;"}
+### Bài tập 3: Xử lý bảng biểu
+
+1. Chụp ảnh hoặc upload bảng số liệu
+2. Yêu cầu: "Đọc bảng số liệu này và tính tổng theo cột"
+3. Tiếp tục: "Tạo biểu đồ cột so sánh các hạng mục"
+4. Nâng cao: "Phân tích xu hướng và đề xuất nhận xét"
+:::
+
+## Mẹo sử dụng Gemini hiệu quả
+
+1. **Bắt đầu cuộc hội thoại mới** cho mỗi chủ đề khác nhau
+2. **Upload file trực tiếp** thay vì copy-paste nội dung dài
+3. **Yêu cầu chỉnh sửa** nếu kết quả chưa ưng ý: "Viết lại ngắn gọn hơn", "Thêm chi tiết phần X"
+4. **Sử dụng tiếng Việt** - Gemini hỗ trợ tiếng Việt tốt
+5. **Kiểm tra kết quả** trước khi sử dụng chính thức
+
+## Thực hành tự do {.exercise}
+
+::: {style="color: white; font-size: 1.1em;"}
+### 15 phút tự thực hành
+
+Chọn một trong các tác vụ sau và thực hành với Gemini:
+
+1. Viết một công văn hoặc báo cáo liên quan đến công việc
+2. Tóm tắt một tài liệu/nghị định bạn đang cần đọc
+3. Dịch một đoạn văn bản từ tiếng Anh sang tiếng Việt (hoặc ngược lại)
+4. Phân tích một bảng số liệu từ công việc
+
+**Ghi lại kết quả và nhận xét để thảo luận**
+:::

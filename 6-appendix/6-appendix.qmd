@@ -1,0 +1,265 @@
+---
+title: "Phụ lục: Thư viện Prompt Gemini"
+subtitle: "Prompt mẫu theo vai trò — Sao chép và sử dụng ngay"
+format: revealjs
+---
+
+# Thư viện Prompt {.section}
+
+::: {style="color: white; font-size: 1.2em; text-align: center;"}
+Prompt mẫu cho Google Gemini
+
+Sao chép, chỉnh sửa, và sử dụng trong công việc
+:::
+
+## Cách sử dụng thư viện này
+
+1. **Chọn prompt** phù hợp với tác vụ của bạn
+2. **Thay thế** phần trong [ngoặc vuông] bằng thông tin cụ thể
+3. **Gửi** cho Gemini
+4. **Iterate** — yêu cầu chỉnh sửa nếu cần
+5. **Kiểm chứng** kết quả trước khi sử dụng
+
+> Nhớ: prompt là điểm xuất phát, không phải kết quả cuối cùng.
+
+# Prompt cho Giảng viên {.section}
+
+::: {style="color: white; font-size: 1.2em;"}
+Soạn bài — Đánh giá — Phản hồi — Nghiên cứu
+:::
+
+## Soạn đề cương môn học
+
+> Bạn là chuyên gia thiết kế chương trình đào tạo đại học. Soạn đề cương chi tiết cho môn **[tên môn]** dành cho sinh viên năm **[X]** ngành **[ngành]**.
+>
+> Bao gồm: mục tiêu môn học (5 CLO dùng động từ Bloom), nội dung 15 tuần, phương pháp giảng dạy, hình thức đánh giá (trọng số), tài liệu tham khảo.
+>
+> Trình bày dạng bảng, tiếng Việt.
+
+## Soạn kế hoạch bài giảng
+
+> Bạn là giảng viên đại học có kinh nghiệm. Soạn kế hoạch bài giảng **[X] phút** về chủ đề **"[chủ đề]"** cho sinh viên năm **[X]** ngành **[ngành]**.
+>
+> Gồm: mục tiêu bài học, hoạt động chi tiết (có thời gian), tài liệu cần chuẩn bị, câu hỏi thảo luận, bài tập về nhà.
+>
+> Thiết kế theo mô hình active learning.
+
+## Tạo câu hỏi kiểm tra
+
+> Tạo **[số lượng] câu hỏi [trắc nghiệm/tự luận]** về chủ đề **"[chủ đề]"** cho sinh viên **[đối tượng]**.
+>
+> Mỗi câu hỏi trắc nghiệm có 4 phương án, đánh dấu đáp án đúng, kèm giải thích ngắn.
+>
+> Phân bố: 40% nhớ-hiểu, 40% áp dụng-phân tích, 20% đánh giá-sáng tạo (Bloom).
+>
+> Trình bày theo mẫu: Câu hỏi → Phương án → Đáp án → Giải thích.
+
+## Viết phản hồi bài tập sinh viên
+
+> Bạn là giảng viên đại học. Viết nhận xét phản hồi cho bài **[loại bài: tiểu luận/báo cáo/thuyết trình]** của sinh viên về chủ đề **"[chủ đề]"**.
+>
+> Nhận xét gồm: điểm mạnh (2-3 điểm), điểm cần cải thiện (2-3 điểm), gợi ý cụ thể để nâng cao chất lượng.
+>
+> Giọng điệu: xây dựng, khuyến khích, cụ thể. Dài khoảng 200 từ.
+>
+> [Dán nội dung bài tập sinh viên ở đây — lưu ý không dán thông tin cá nhân]
+
+## Gợi ý ý tưởng nghiên cứu
+
+> Bạn là cố vấn nghiên cứu. Gợi ý **5 hướng nghiên cứu** tiềm năng trong lĩnh vực **"[lĩnh vực]"** phù hợp với bối cảnh Việt Nam.
+>
+> Mỗi hướng gồm: tên đề tài gợi ý, câu hỏi nghiên cứu chính, phương pháp phù hợp, tính mới và ý nghĩa thực tiễn.
+>
+> Trình bày dạng bảng.
+>
+> **Lưu ý**: Đây chỉ là gợi ý. Cần kiểm chứng tính mới qua tổng quan tài liệu thực tế.
+
+# Prompt cho Cán bộ hành chính {.section}
+
+::: {style="color: white; font-size: 1.2em;"}
+Công văn — Báo cáo — Tóm tắt — Quy trình
+:::
+
+## Soạn công văn
+
+> Bạn là chuyên viên hành chính đại học. Viết **[loại văn bản: công văn/thông báo/quyết định]** về việc **"[nội dung]"**.
+>
+> Người ký: **[chức vụ, tên]**. Người nhận: **[đối tượng]**.
+>
+> Đúng thể thức văn bản hành chính Việt Nam. Giọng trang trọng, lịch sự. Dài khoảng **[X]** từ.
+
+## Tóm tắt văn bản dài
+
+> Tóm tắt **[loại văn bản: thông tư/nghị định/báo cáo]** sau đây trong **[X] gạch đầu dòng**.
+>
+> Tập trung vào: nội dung chính, thay đổi quan trọng, thời hạn áp dụng, và ảnh hưởng đến **[đối tượng: trường đại học / khoa / phòng ban]**.
+>
+> Trình bày ngắn gọn, dễ hiểu cho người không chuyên luật.
+>
+> [Upload hoặc dán nội dung văn bản]
+
+## Viết báo cáo tổng kết
+
+> Bạn là trợ lý hành chính. Viết **báo cáo tổng kết [hoạt động/kỳ/năm]** cho **[đơn vị]**.
+>
+> Gồm: tổng quan tình hình, kết quả đạt được (có số liệu), tồn tại/hạn chế, đề xuất/kiến nghị.
+>
+> Dài khoảng **[X]** từ. Giọng trang trọng, khách quan.
+>
+> Số liệu mẫu: **[cung cấp số liệu thực tế hoặc để trống để AI tạo khung]**
+
+## Viết email chuyên nghiệp
+
+> Viết email **[mục đích: mời họp/thông báo/nhắc nhở/cảm ơn]** cho **[người nhận]**.
+>
+> Nội dung chính: **[mô tả ngắn]**. Thời gian: **[nếu có]**. Địa điểm: **[nếu có]**.
+>
+> Giọng điệu: **[trang trọng/thân thiện/trung tính]**. Dài khoảng **[X]** từ.
+
+# Prompt cho Nghiên cứu sinh {.section}
+
+::: {style="color: white; font-size: 1.2em;"}
+Tổng quan — Phương pháp — Viết — Phân tích
+:::
+
+## Viết tổng quan tài liệu
+
+> Bạn là nhà nghiên cứu. Viết đoạn tổng quan tài liệu **[X] từ** về chủ đề **"[chủ đề]"**.
+>
+> Cấu trúc: bối cảnh lĩnh vực → các hướng nghiên cứu chính → khoảng trống nghiên cứu → hướng tiếp theo.
+>
+> Giọng học thuật, khách quan. Sử dụng cấu trúc IMRAD nếu phù hợp.
+>
+> **Lưu ý quan trọng**: Không trích dẫn bài báo cụ thể (AI có thể bịa). Thay vào đó, mô tả các xu hướng nghiên cứu chung. Tôi sẽ tự thêm trích dẫn từ nguồn thật.
+
+## Phân tích phương pháp nghiên cứu
+
+> Phân tích **phương pháp nghiên cứu** trong bài báo/tài liệu sau.
+>
+> Đánh giá: thiết kế nghiên cứu, mẫu, công cụ thu thập dữ liệu, phương pháp phân tích, hạn chế.
+>
+> Trình bày dạng bảng: tiêu chí | mô tả | đánh giá | gợi ý cải thiện.
+>
+> [Upload bài báo hoặc dán phần phương pháp]
+
+## Viết abstract
+
+> Viết **abstract [X] từ** cho nghiên cứu về **"[chủ đề]"**.
+>
+> Cấu trúc: Background → Objective → Methods → Results → Conclusion.
+>
+> Phương pháp: **[mô tả ngắn phương pháp]**. Kết quả chính: **[tóm tắt kết quả]**.
+>
+> Ngôn ngữ: **[tiếng Việt/tiếng Anh học thuật]**.
+
+## Gợi ý từ khóa tìm kiếm
+
+> Bạn là chuyên gia tìm kiếm tài liệu khoa học. Gợi ý **bộ từ khóa** để tìm bài báo trên Google Scholar và PubMed/Scopus/Web of Science về chủ đề **"[chủ đề]"**.
+>
+> Bao gồm: từ khóa tiếng Anh, từ đồng nghĩa, chuỗi tìm kiếm Boolean mẫu, bộ lọc khuyến nghị (năm, loại bài, lĩnh vực).
+>
+> **Lưu ý**: Tôi sẽ dùng từ khóa này để tự tìm trên cơ sở dữ liệu, không yêu cầu AI liệt kê bài báo cụ thể.
+
+# Prompt cho Sinh viên {.section}
+
+::: {style="color: white; font-size: 1.2em;"}
+Ôn tập — Làm bài — Học tập — Kỹ năng
+:::
+
+## Ôn tập môn học
+
+> Tôi là sinh viên năm **[X]** ngành **[ngành]**. Tóm tắt **[X] khái niệm quan trọng nhất** trong môn **"[tên môn]"**, mỗi khái niệm 2-3 câu dễ hiểu.
+>
+> Sau đó tạo **[X] câu hỏi ôn tập** (kèm đáp án) để tôi tự kiểm tra.
+>
+> Trình bày: Khái niệm → Giải thích → Ví dụ.
+
+## Lập dàn ý bài luận
+
+> Giúp tôi lập dàn ý cho bài **[tiểu luận/báo cáo/luận văn]** về chủ đề **"[chủ đề]"**, dài khoảng **[X] từ**.
+>
+> Gồm: luận điểm chính, các phần/mục, ý chính từng phần, gợi ý nguồn tham khảo cần tìm.
+>
+> Ngành: **[ngành]**. Yêu cầu đặc biệt: **[nếu có]**.
+>
+> **Lưu ý**: Tôi sẽ viết bài dựa trên dàn ý này, không copy nguyên văn kết quả AI.
+
+## Giải thích khái niệm khó
+
+> Giải thích khái niệm **"[khái niệm]"** trong **[lĩnh vực]** cho sinh viên chưa có nền tảng chuyên sâu.
+>
+> Dùng: ngôn ngữ đơn giản, ví dụ thực tế từ đời sống, so sánh trực quan.
+>
+> Dài khoảng 200 từ. Cuối cùng cho 1 câu hỏi kiểm tra hiểu biết.
+
+## Chuẩn bị thuyết trình
+
+> Giúp tôi chuẩn bị bài thuyết trình **[X] phút** về **"[chủ đề]"** cho lớp **[môn/đối tượng]**.
+>
+> Gợi ý: cấu trúc slide (tiêu đề + nội dung chính từng slide), điểm nhấn, câu mở đầu gây ấn tượng, câu hỏi tương tác cho khán giả.
+>
+> Tôi muốn phong cách: **[chuyên nghiệp/sáng tạo/đơn giản]**.
+
+# Prompt đa mục đích {.section}
+
+::: {style="color: white; font-size: 1.2em;"}
+Dùng cho mọi vai trò
+:::
+
+## Dịch thuật chuyên ngành
+
+> Dịch đoạn văn sau từ **[ngôn ngữ nguồn]** sang **[ngôn ngữ đích]**.
+>
+> Lĩnh vực: **[chuyên ngành]**. Giữ nguyên thuật ngữ chuyên môn, dịch chính xác nghĩa, giọng **[học thuật/trang trọng/thân thiện]**.
+>
+> Sau khi dịch, liệt kê **5 thuật ngữ chuyên ngành** quan trọng kèm giải thích.
+>
+> [Dán đoạn văn cần dịch]
+
+## Brainstorm ý tưởng
+
+> Brainstorm **[X] ý tưởng** cho **[mục đích: dự án/sự kiện/bài giảng/nghiên cứu]** về chủ đề **"[chủ đề]"**.
+>
+> Đối tượng: **[ai tham gia]**. Ràng buộc: **[ngân sách/thời gian/nguồn lực]**.
+>
+> Mỗi ý tưởng gồm: tên, mô tả 2 câu, ưu/nhược điểm, mức độ khả thi (cao/trung bình/thấp).
+
+## Tạo bảng so sánh
+
+> Tạo bảng so sánh **[X] [đối tượng so sánh]** theo các tiêu chí: **[liệt kê tiêu chí]**.
+>
+> Trình bày dạng bảng rõ ràng, dễ đọc. Cuối bảng có **nhận xét tổng hợp** 2-3 câu.
+>
+> Bối cảnh: **[mô tả ngắn]**.
+
+## Tóm tắt file upload
+
+> Tóm tắt tài liệu đính kèm.
+>
+> Trình bày trong **[X] gạch đầu dòng**. Tập trung vào: **[nội dung chính / số liệu quan trọng / kết luận / khuyến nghị]**.
+>
+> Sau phần tóm tắt, liệt kê **3 câu hỏi** mà tài liệu này gợi ra.
+>
+> [Upload file]
+
+## Lưu ý khi sử dụng Prompt
+
+::: {.callout-warning}
+### Nhắc nhở quan trọng
+
+- **Thay thế** phần trong [ngoặc vuông] bằng thông tin thực tế
+- **Không upload** thông tin nhạy cảm, cá nhân, bảo mật
+- **Kiểm chứng** mọi kết quả trước khi sử dụng
+- **Iterate** — prompt lần đầu hiếm khi hoàn hảo
+- **AI hỗ trợ** — bạn là người quyết định cuối cùng
+:::
+
+## Hết! {.section}
+
+::: {style="color: white; font-size: 1.3em; text-align: center;"}
+Lưu lại thư viện prompt này
+
+Chỉnh sửa và bổ sung theo nhu cầu của bạn
+
+Chúc bạn sử dụng Gemini hiệu quả! 🎯
+:::

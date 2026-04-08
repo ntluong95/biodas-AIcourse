@@ -1,0 +1,53 @@
+---
+title: "Chuẩn bị trước khóa học"
+format: html
+---
+
+Để buổi tập huấn diễn ra thuận lợi, học viên cần hoàn thành các bước sau **trước ngày học**.
+
+## Thiết bị cần có
+
+- Laptop có kết nối Internet ổn định
+- Trình duyệt: Google Chrome (khuyến nghị) hoặc Microsoft Edge
+
+## Tài khoản cần thiết
+
+### 1. Tài khoản Google
+
+Bạn cần tài khoản Google (Gmail) để sử dụng Gemini và NotebookLM.
+
+- Nếu chưa có: đăng ký tại [accounts.google.com](https://accounts.google.com)
+
+### 2. Google Gemini
+
+- Truy cập [gemini.google.com](https://gemini.google.com) và đăng nhập
+- Thử gõ một câu hỏi bất kỳ để kiểm tra truy cập
+
+### 3. Gemini Advanced (nếu có)
+
+- Nếu tổ chức cung cấp bản quyền Gemini Advanced, hướng dẫn kích hoạt sẽ được gửi riêng qua email
+- Nếu không có Gemini Advanced, bạn vẫn thực hành được với phiên bản miễn phí
+
+### 4. NotebookLM
+
+- Truy cập [notebooklm.google.com](https://notebooklm.google.com) và đăng nhập
+- Thử tạo một notebook mới để kiểm tra truy cập
+
+## Tài liệu chuẩn bị
+
+Chuẩn bị sẵn **3–5 file tài liệu** (PDF, Word, hoặc Google Docs) thuộc lĩnh vực chuyên môn của bạn:
+
+- **Giảng viên**: đề cương môn học, bài giảng, đề thi mẫu
+- **Cán bộ hành chính**: công văn, báo cáo, quy trình nội bộ
+- **Nghiên cứu sinh**: bài báo khoa học, đề cương nghiên cứu
+- **Sinh viên**: tài liệu học tập, bài luận, ghi chú
+
+Các tài liệu này sẽ dùng trong phần thực hành NotebookLM.
+
+## Checklist trước khóa học
+
+- [ ] Đăng nhập được vào Google Gemini
+- [ ] Truy cập được NotebookLM
+- [ ] Có sẵn 3–5 tài liệu chuyên môn
+- [ ] Laptop đã sạc đầy pin và có sạc dự phòng
+- [ ] Đã đọc lịch trình khóa học trên trang chủ

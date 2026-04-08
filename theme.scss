@@ -1,0 +1,235 @@
+// ============================================================
+// BIODAS AI Course — HTML Website Theme
+// Brand: Navy #2c3b59 + Cyan #00c2e0 (Flatly Bootstrap base)
+// ============================================================
+
+/*-- scss:defaults --*/
+
+// ── Google Fonts ──────────────────────────────────────────
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fira+Mono&family=Domine:wght@400;700;900&family=Nunito:wght@400;900&display=swap');
+
+// ── BIODAS Brand Palette ──────────────────────────────────
+$white:         #fff;
+$gray-0:        #f8fafc;   // page background
+$gray-1:        #eef1f5;
+$gray-2:        #dde3ec;
+$gray-3:        #c8d0dc;
+$gray-4:        #adb8c9;
+$gray-5:        #8e9cb2;
+$gray-6:        #6e7f99;
+$gray-7:        #556175;
+$gray-8:        #3d4a5e;
+$gray-9:        #1a2535;
+$black:         #000;
+
+$navy-darker:   #1a2535;
+$navy-dark:     #2c3b59;   // BIODAS primary (logo color)
+$navy:          #313d5d;   // headings, sidebar, nav
+$navy-light:    #4a5e80;
+$navy-pale:     #e8eef6;   // sidebar background tints, highlights
+
+$cyan:          #00c2e0;   // BIODAS website accent
+$cyan-dark:     #007a8f;   // links on white — good contrast
+$cyan-darker:   #005f73;   // hover state
+$cyan-pale:     #e3f7fb;   // code background, subtle highlights
+
+// ── Bootstrap Variable Overrides ─────────────────────────
+$primary:       $navy;
+$secondary:     $cyan-dark;
+$light:         $gray-0;
+$dark:          $navy-darker;
+
+// Navbar
+$navbar-bg:     $navy-dark;
+$navbar-fg:     $white;
+$navbar-hl:     $cyan;
+
+// Links
+$link-color:    $cyan-dark;
+
+// Inline code
+$code-bg:       $cyan-pale;
+$code-color:    $navy;
+
+// Contrast
+$min-contrast-ratio: 7;
+
+/*-- scss:rules --*/
+
+// ── Base ──────────────────────────────────────────────────
+body {
+  font-family: 'Atkinson Hyperlegible', Nunito, sans-serif;
+  background-color: $gray-0;
+  color: $navy-darker;
+}
+
+code {
+  font-family: 'Fira Mono', monospace;
+}
+
+.sourceCode pre code {
+  padding: 1.2em;
+}
+
+// ── Headings ─────────────────────────────────────────────
+h1, h2 {
+  font-weight: 900;
+  font-family: 'Domine', serif;
+  color: $navy;
+}
+
+h1 { font-size: 1.4em; }
+h2 { font-size: 1.2em; }
+
+h3, h4 {
+  font-weight: 700;
+  font-family: 'Domine', serif;
+  color: $navy-dark;
+}
+
+h3 { font-size: 1.15em; }
+h4 { font-size: 1.1em; }
+
+h5, h6 {
+  font-size: 1.05em;
+  font-weight: 600;
+  font-family: 'Domine', serif;
+  color: $cyan-dark;
+}
+
+// ── Navbar title ─────────────────────────────────────────
+.navbar-title {
+  font-family: 'Domine', serif;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+// ── Sidebar ───────────────────────────────────────────────
+// The sidebar uses sidebar: background in _quarto.yml.
+// Extra polish here:
+
+.sidebar-navigation .sidebar-divider {
+  color: rgba(255, 255, 255, 0.4);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+// ── Page navigation buttons ───────────────────────────────
+.page-link {
+  background-color: $navy-pale;
+  color: $navy;
+  border-color: $gray-3;
+}
+
+.page-link:hover {
+  background-color: $navy-dark;
+  color: white;
+  border-color: $navy-dark;
+}
+
+.page-item.active .page-link {
+  background-color: $navy-dark;
+  border-color: $navy-dark;
+}
+
+// ── FontAwesome icons ─────────────────────────────────────
+.fa-solid, .fab, .fa-brands {
+  font-family: 'Font Awesome 6 Brands';
+  font-weight: 400;
+  color: $cyan-dark;
+}
+
+// ── TOC ───────────────────────────────────────────────────
+.sidebar nav[role="doc-toc"] ul > li > a,
+.sidebar nav[role="doc-toc"] ul > li > ul > li > a {
+  color: $navy-pale;
+
+  &:hover, &.active {
+    color: $cyan;
+  }
+}
+
+// ── Subtitle ─────────────────────────────────────────────
+p.subtitle.lead {
+  font-size: 1em;
+  text-align: center;
+}
+
+#title-block-header.quarto-title-block.default .description {
+  margin-top: 1em;
+}
+
+// ── Image helpers ────────────────────────────────────────
+.figure-img {
+  margin-bottom: 0;
+  line-height: 0;
+  border-radius: 6px;
+}
+
+.center-text { text-align: center; }
+
+.img-va-bottom { vertical-align: bottom; }
+
+.img-center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.img-float-right {
+  float: right;
+  padding-left: 1em;
+}
+
+@media screen and (max-width: 991.98px) {
+  .img-float-right {
+    float: right;
+    width: 100%;
+    padding-bottom: 1em;
+    padding-left: 0;
+  }
+}
+
+// ── Slide iframe containers ───────────────────────────────
+.slide-container {
+  margin-bottom: 1.5rem;
+}
+
+.slide-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  gap: 0.5rem;
+}
+
+.btn-fullscreen {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.3rem 0.85rem;
+  background-color: $navy-dark;
+  color: white;
+  border: 1px solid $navy-dark;
+  border-radius: 5px;
+  text-decoration: none !important;
+  letter-spacing: 0.3px;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+
+  &:hover {
+    background-color: $cyan-dark;
+    border-color: $cyan-dark;
+    color: white;
+  }
+}
+
+.slides {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 1px solid $gray-3;
+  border-radius: 6px;
+  display: block;
+  box-shadow: 0 2px 8px rgba(44, 59, 89, 0.12);
+}

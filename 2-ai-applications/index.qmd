@@ -1,0 +1,12 @@
+---
+title: "Ứng dụng AI trong công việc"
+format: html
+---
+
+Phần trình bày dưới đây hướng dẫn cách ứng dụng AI vào công việc văn phòng, nghiên cứu, và quản lý tài liệu. Bao gồm hướng dẫn cài đặt và thực hành với Google Gemini.
+
+[Xem slides toàn màn hình](2-ai-applications.qmd).
+
+```{=html}
+<iframe class="slides" src="2-ai-applications.html"></iframe>
+```

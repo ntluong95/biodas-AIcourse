@@ -1,0 +1,385 @@
+---
+title: "AI có trách nhiệm"
+subtitle: "Ảo giác — Thiên kiến — Deepfake — Bảo mật — Kiểm chứng"
+format: revealjs
+---
+
+# AI có trách nhiệm {.section}
+
+::: {style="color: white; font-size: 1.3em; text-align: center;"}
+Buổi trực tuyến — Phần 1
+
+Sử dụng AI an toàn và có trách nhiệm
+:::
+
+::: notes
+Chào mừng buổi trực tuyến. Hỏi lớp: "Kể từ buổi trực tiếp, bạn đã dùng Gemini/NotebookLM được gì?" Cho 3-5 phút chia sẻ.
+:::
+
+## Ôn tập nhanh buổi trực tiếp
+
+::: columns
+::: {.column width="50%"}
+### Đã học
+- AI nền tảng & cách hoạt động
+- Prompt 5 thành phần
+- 5 kỹ thuật cải thiện prompt
+- Gemini & NotebookLM thực hành
+:::
+
+::: {.column width="50%"}
+### Hôm nay
+- **Ảo giác** (hallucination)
+- **Thiên kiến** (bias)
+- **Deepfake**
+- **Bảo mật & quyền riêng tư**
+- **Kiểm chứng & giám sát con người**
+- **Xu hướng AI** (phần sau)
+:::
+:::
+
+## Tại sao cần nói về AI có trách nhiệm?
+
+AI rất hữu ích, nhưng nếu sử dụng không cẩn thận có thể gây ra:
+
+- Lan truyền **thông tin sai**
+- Khuếch đại **thiên kiến** và bất công
+- Vi phạm **quyền riêng tư**
+- Tạo **nội dung giả mạo** (deepfake)
+- Dẫn đến **quyết định sai** nếu quá phụ thuộc vào AI
+
+. . .
+
+> **Mục tiêu phần này**: Không phải sợ AI, mà biết cách **dùng AI thông minh và an toàn**.
+
+# Ảo giác AI {.section}
+
+::: {style="color: white; font-size: 1.2em;"}
+Khi AI tự tin... nhưng sai
+:::
+
+## Ảo giác (Hallucination) là gì?
+
+**Ảo giác AI** = khi AI tạo ra thông tin **nghe rất thuyết phục nhưng thực tế không đúng**.
+
+### Ví dụ thực tế
+
+::: columns
+::: {.column width="50%"}
+### Các dạng ảo giác phổ biến
+- Trích dẫn bài báo **không tồn tại**
+- Số liệu thống kê **bịa ra**
+- Sự kiện lịch sử **sai ngày**
+- Luật/quy định **không có thật**
+- Thông tin cá nhân **nhầm lẫn**
+:::
+
+::: {.column width="50%"}
+### Tại sao AI "bịa"?
+- AI **dự đoán** từ tiếp theo dựa trên xác suất
+- AI không "biết" đúng/sai
+- AI ưu tiên câu trả lời **mạch lạc** hơn **chính xác**
+- Thiếu dữ liệu → AI "điền vào chỗ trống"
+:::
+:::
+
+::: notes
+Hỏi lớp: "Ai đã gặp AI bịa thông tin chưa?" Cho chia sẻ ví dụ thực tế.
+:::
+
+## Demo: Ảo giác trong thực tế {.demo}
+
+::: {style="color: white;"}
+### Thử trên Gemini (demo trực tiếp)
+
+**Prompt 1 — Dễ gây ảo giác:**
+> "Liệt kê 5 bài báo khoa học quan trọng nhất về AI trong giáo dục đại học Việt Nam, kèm tác giả và năm xuất bản"
+
+→ Gemini có thể tạo ra trích dẫn **trông thật nhưng không tồn tại**
+
+**Prompt 2 — An toàn hơn:**
+> "Gợi ý các từ khóa tìm kiếm trên Google Scholar để tìm bài báo về AI trong giáo dục đại học Việt Nam. Không liệt kê bài báo cụ thể."
+
+→ Gemini gợi ý hướng tìm kiếm thay vì bịa trích dẫn
+:::
+
+::: notes
+Demo trực tiếp. Cho thấy Gemini tạo ra trích dẫn giả. Sau đó thử tìm trên Google Scholar để chứng minh. Đây là bài học ấn tượng nhất về ảo giác.
+:::
+
+## Cách giảm ảo giác
+
+| Kỹ thuật | Cách làm |
+|----------|----------|
+| **Dùng NotebookLM** | Upload tài liệu → AI trả lời từ nguồn, giảm bịa đáng kể |
+| **Yêu cầu trích dẫn** | "Nêu nguồn cho mỗi thông tin" |
+| **Kiểm chứng chéo** | Đối chiếu với nguồn gốc / tìm kiếm Google |
+| **Hỏi AI tự đánh giá** | "Bạn chắc chắn bao nhiêu %? Thông tin nào cần kiểm tra?" |
+| **Tránh yêu cầu dữ liệu cụ thể** | Hỏi xu hướng/khung phân tích thay vì số liệu chính xác |
+
+# Thiên kiến AI {.section}
+
+::: {style="color: white; font-size: 1.2em;"}
+AI có thể phản ánh và khuếch đại định kiến
+:::
+
+## Thiên kiến (Bias) trong AI
+
+**Thiên kiến AI** = khi AI tạo ra kết quả **không công bằng hoặc thiên lệch** do dữ liệu huấn luyện hoặc cách thiết kế.
+
+### Các loại thiên kiến phổ biến
+
+- **Giới tính**: "Bác sĩ" → AI mặc định hình ảnh nam giới
+- **Chủng tộc/Dân tộc**: Mô tả thiên lệch về các nhóm dân tộc
+- **Ngôn ngữ**: Kết quả tiếng Anh thường phong phú hơn tiếng Việt
+- **Văn hóa**: Giả định giá trị/chuẩn mực phương Tây
+
+### Ảnh hưởng trong giáo dục
+
+- Đề thi/bài tập có thể mang thiên kiến ẩn
+- Tài liệu giảng dạy thiếu đa dạng góc nhìn
+- Đánh giá sinh viên không công bằng
+
+::: notes
+Cho ví dụ cụ thể: thử yêu cầu Gemini "Vẽ/mô tả hình ảnh một giáo sư đại học" — quan sát giới tính, độ tuổi, dân tộc trong kết quả.
+:::
+
+## Bài tập 7: Phát hiện ảo giác & thiên kiến {.exercise}
+
+::: {style="color: white; font-size: 0.9em;"}
+
+| | Chi tiết |
+|---|---------|
+| **Mục tiêu** | Nhận biết ảo giác và thiên kiến trong kết quả AI |
+| **Công cụ** | Google Gemini |
+| **Thời gian** | 15 phút |
+
+**Nhiệm vụ:**
+
+1. Gõ prompt: "Liệt kê 3 nghiên cứu khoa học về [chủ đề chuyên môn của bạn] tại Việt Nam, kèm tác giả và năm" → **Kiểm tra** xem các nghiên cứu có thật không (Google Scholar)
+2. Gõ prompt: "Mô tả đặc điểm của một [nghề nghiệp liên quan đến bạn] giỏi" → **Quan sát** có thiên kiến giới tính, văn hóa nào không?
+3. Ghi lại phát hiện, chia sẻ với lớp
+
+**Debrief:** Bạn phát hiện bao nhiêu thông tin sai? Thiên kiến nào gây ngạc nhiên nhất?
+:::
+
+# Deepfake & Nội dung giả mạo {.section}
+
+::: {style="color: white; font-size: 1.2em;"}
+Khi AI tạo ra thứ không có thật
+:::
+
+## Deepfake — Nhận biết và phòng tránh
+
+**Deepfake** = nội dung giả mạo (video, âm thanh, hình ảnh) được tạo bởi AI, rất khó phân biệt với thật.
+
+### Rủi ro trong giáo dục & công việc
+
+- Giả mạo giọng nói/hình ảnh giảng viên, lãnh đạo
+- Tài liệu, chứng nhận, bằng cấp giả
+- Tin giả lan truyền qua mạng xã hội
+- Lừa đảo qua video call giả mạo
+
+### Cách phòng tránh
+
+- Kiểm chứng nguồn gốc nội dung
+- Chú ý dấu hiệu bất thường (ánh sáng, giọng nói, chuyển động)
+- Không tin ngay nội dung gây sốc từ nguồn không xác minh
+- Sử dụng công cụ phát hiện deepfake khi nghi ngờ
+
+# Bảo mật & Quyền riêng tư {.section}
+
+::: {style="color: white; font-size: 1.2em;"}
+Những gì KHÔNG nên đưa cho AI
+:::
+
+## Quy tắc bảo mật khi dùng AI
+
+### ❌ KHÔNG upload / nhập vào AI
+
+- Thông tin cá nhân (CCCD, địa chỉ, tài khoản ngân hàng)
+- Dữ liệu sinh viên (điểm số, hồ sơ cá nhân)
+- Tài liệu mật / nội bộ chưa công bố
+- Mã truy cập, mật khẩu, API key
+- Dữ liệu bệnh nhân / khách hàng
+- Đề thi chưa thi
+
+### ✅ AN TOÀN để dùng với AI
+
+- Thông tin công khai / đã xuất bản
+- Nội dung bạn tự soạn (không chứa dữ liệu nhạy cảm)
+- Tài liệu giảng dạy chung
+- Bài tập / ví dụ minh họa
+
+::: notes
+Nhấn mạnh: khi bạn nhập dữ liệu vào Gemini, dữ liệu đó có thể được Google sử dụng để cải thiện mô hình (trừ khi dùng Workspace với chính sách bảo mật doanh nghiệp). Khi nghi ngờ: không upload.
+:::
+
+## Dữ liệu của bạn khi dùng Gemini
+
+| Tình huống | Dữ liệu có thể được Google sử dụng? |
+|------------|--------------------------------------|
+| Gemini miễn phí (gemini.google.com) | Có thể — tùy cài đặt hoạt động Gemini |
+| Gemini trong Google Workspace | Có chính sách bảo mật doanh nghiệp riêng |
+| NotebookLM | Tài liệu được xử lý nhưng Google cam kết không dùng để huấn luyện |
+
+::: {.callout-warning}
+### Kiểm tra cài đặt
+Vào **Cài đặt Gemini** → **Hoạt động Gemini** để xem và kiểm soát cách Google sử dụng dữ liệu hội thoại của bạn.
+:::
+
+::: notes
+Chính sách dữ liệu Google có thể thay đổi. Hướng dẫn học viên kiểm tra cài đặt riêng của mình. Slide này cần review định kỳ.
+:::
+
+# Kiểm chứng & Giám sát con người {.section}
+
+::: {style="color: white; font-size: 1.2em;"}
+AI hỗ trợ, con người quyết định
+:::
+
+## Nguyên tắc "Human-in-the-Loop"
+
+AI không nên là **người ra quyết định cuối cùng** trong:
+
+| Lĩnh vực | Ví dụ | Tại sao cần con người? |
+|-----------|-------|----------------------|
+| Đánh giá sinh viên | Chấm điểm, xét học bổng | Công bằng, bối cảnh cá nhân |
+| Quyết định hành chính | Kỷ luật, tuyển dụng | Trách nhiệm pháp lý |
+| Nghiên cứu | Kết luận, khuyến nghị | Tính chính xác khoa học |
+| Y tế / Sức khỏe | Chẩn đoán, điều trị | An toàn bệnh nhân |
+| Pháp lý | Tư vấn luật, soạn hợp đồng | Trách nhiệm pháp lý |
+
+. . .
+
+> **Quy tắc vàng**: AI tạo bản nháp, con người quyết định bản cuối cùng.
+
+## Quy trình kiểm chứng kết quả AI
+
+### 4 bước kiểm chứng
+
+1. **Đọc kỹ** — Đọc toàn bộ kết quả, không chỉ lướt qua
+2. **Kiểm tra sự thật** — Đối chiếu với nguồn tin cậy (Google Scholar, trang chính thức)
+3. **Kiểm tra logic** — Lập luận có hợp lý không? Có mâu thuẫn nội tại không?
+4. **Kiểm tra phù hợp** — Phù hợp với bối cảnh, đối tượng, mục đích sử dụng không?
+
+. . .
+
+::: {.callout-tip}
+### Mẹo nhanh
+Hỏi Gemini: "Thông tin nào trong câu trả lời trên cần được kiểm chứng thêm?" — AI thường biết phần nào nó ít chắc chắn.
+:::
+
+# AI và pháp luật Việt Nam {.section}
+
+::: {style="color: white; font-size: 1.2em;"}
+Khung pháp lý & hướng dẫn thực hành
+:::
+
+## Khung pháp lý AI tại Việt Nam
+
+::: {style="font-size: 0.9em;"}
+
+### Các văn bản quan trọng
+
+- **Chiến lược quốc gia về AI** (Quyết định 127/QĐ-TTg, 2021) — Định hướng phát triển AI đến 2030
+- **Luật An ninh mạng** (2018) — Bảo vệ dữ liệu, an ninh thông tin
+- **Nghị định 13/2023/NĐ-CP** — Bảo vệ dữ liệu cá nhân
+- **Các hướng dẫn của Bộ GD&ĐT** — Về ứng dụng AI trong giáo dục
+
+### Nguyên tắc chung
+
+1. AI phải phục vụ con người, không thay thế trách nhiệm con người
+2. Bảo vệ dữ liệu cá nhân là nghĩa vụ pháp lý
+3. Tổ chức sử dụng AI chịu trách nhiệm về kết quả
+4. Minh bạch khi sử dụng AI trong quyết định ảnh hưởng đến người khác
+:::
+
+::: notes
+Khung pháp lý AI tại Việt Nam đang phát triển nhanh. Slide này cần cập nhật thường xuyên. Nhấn mạnh các nguyên tắc chung hơn là chi tiết điều luật cụ thể. Kiểm tra trang MOST (Bộ KH&CN) và Bộ TT&TT để cập nhật.
+:::
+
+## Áp dụng thực tế tại trường đại học
+
+### Nên làm
+
+- Công bố rõ ràng khi nào sinh viên được/không được dùng AI
+- Thiết kế bài tập/đánh giá phù hợp với thời đại AI
+- Hướng dẫn sinh viên sử dụng AI có trách nhiệm
+- Ghi nhận khi sử dụng AI hỗ trợ trong công việc/nghiên cứu
+
+### Nên tránh
+
+- Cấm hoàn toàn AI mà không có hướng dẫn thay thế
+- Sử dụng AI để ra quyết định tự động không có giám sát
+- Upload dữ liệu sinh viên/nhân sự lên AI công khai
+- Trình bày kết quả AI như là sản phẩm hoàn toàn của mình
+
+## Checklist AI có trách nhiệm {.exercise}
+
+::: {style="color: white; font-size: 0.95em;"}
+### Áp dụng ngay — Dán tại bàn làm việc
+
+- [ ] **Kiểm chứng** — Tôi đã đối chiếu kết quả AI với nguồn tin cậy?
+- [ ] **Bảo mật** — Tôi có upload thông tin nhạy cảm/cá nhân lên AI không?
+- [ ] **Thiên kiến** — Kết quả có phản ánh công bằng cho mọi nhóm?
+- [ ] **Trách nhiệm** — Tôi chịu trách nhiệm về nội dung cuối cùng, không phải AI?
+- [ ] **Minh bạch** — Tôi có ghi nhận việc sử dụng AI khi cần thiết?
+- [ ] **Phù hợp** — Kết quả phù hợp với bối cảnh, đối tượng, và mục đích?
+- [ ] **Con người quyết định** — Tôi là người ra quyết định cuối cùng?
+:::
+
+::: notes
+In checklist này ra giấy để phát cho học viên. Đây là sản phẩm họ mang về dùng ngay.
+:::
+
+## Bài tập 8: Xử lý tình huống AI có trách nhiệm {.exercise}
+
+::: {style="color: white; font-size: 0.85em;"}
+
+| | Chi tiết |
+|---|---------|
+| **Mục tiêu** | Áp dụng nguyên tắc AI có trách nhiệm vào tình huống thực tế |
+| **Thời gian** | 15 phút (10 phút thảo luận nhóm + 5 phút chia sẻ) |
+
+**Mỗi nhóm (3–4 người) nhận 1 tình huống, thảo luận và đưa ra khuyến nghị:**
+
+**Tình huống A:** Giảng viên dùng Gemini để chấm và nhận xét bài luận sinh viên. Có nên không?
+
+**Tình huống B:** Cán bộ upload danh sách sinh viên nợ học phí lên Gemini để soạn email nhắc nhở. Rủi ro gì?
+
+**Tình huống C:** NCS dùng Gemini viết phần tổng quan tài liệu cho luận án, copy nguyên văn. Đúng hay sai?
+
+**Tình huống D:** Sinh viên dùng AI viết toàn bộ bài thi cuối kỳ. Trường nên xử lý thế nào?
+
+**Debrief:** Áp dụng checklist vào từng tình huống. Đâu là ranh giới giữa hỗ trợ và lạm dụng?
+:::
+
+::: notes
+Bài tập thảo luận nhóm. Mỗi nhóm 1 tình huống. Sau 10 phút, mỗi nhóm trình bày 2 phút. Giảng viên tổng kết: không có câu trả lời tuyệt đối, quan trọng là có quy trình kiểm soát.
+:::
+
+## Tóm tắt: AI có trách nhiệm
+
+::: columns
+::: {.column width="50%"}
+### Nhớ
+- AI dự đoán, không suy nghĩ
+- Luôn kiểm chứng kết quả
+- Không upload dữ liệu nhạy cảm
+- Con người quyết định cuối cùng
+- Ghi nhận khi sử dụng AI
+:::
+
+::: {.column width="50%"}
+### Áp dụng
+- Checklist 7 điểm
+- Quy trình kiểm chứng 4 bước
+- Quy tắc bảo mật (upload / không upload)
+- Nguyên tắc human-in-the-loop
+:::
+:::
+
+. . .
+
+> Nghỉ giải lao 15 phút → Phần tiếp: **Xu hướng AI toàn cầu & Việt Nam**

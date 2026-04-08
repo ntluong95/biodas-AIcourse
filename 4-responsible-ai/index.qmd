@@ -1,0 +1,13 @@
+---
+title: "AI có trách nhiệm"
+format: html
+---
+
+```{=html}
+<div class="slide-container">
+  <div class="slide-toolbar">
+    <a href="4-responsible-ai.html" class="btn-fullscreen" target="_blank">⛶ Mở toàn màn hình</a>
+  </div>
+  <iframe class="slides" src="4-responsible-ai.html" title="AI có trách nhiệm"></iframe>
+</div>
+```

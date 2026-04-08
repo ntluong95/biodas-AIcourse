@@ -1,0 +1,301 @@
+---
+title: "Xu hướng AI"
+subtitle: "Toàn cầu — Việt Nam — Giáo dục đại học — Cập nhật liên tục"
+format: revealjs
+---
+
+# Xu hướng AI {.section}
+
+::: {style="color: white; font-size: 1.3em; text-align: center;"}
+Buổi trực tuyến — Phần 2
+
+AI đang đi đâu? Bạn cần biết gì?
+:::
+
+## Phần này bạn sẽ biết
+
+1. Xu hướng AI lớn nhất toàn cầu hiện tại
+2. AI đang phát triển thế nào tại Việt Nam
+3. AI ảnh hưởng gì đến giáo dục đại học
+4. Cách cập nhật kiến thức AI mà không bị quá tải
+
+## Xu hướng AI toàn cầu
+
+### 5 xu hướng lớn nhất (2025–2026)
+
+::: {style="font-size: 0.95em;"}
+
+| # | Xu hướng | Ý nghĩa |
+|---|---------|---------|
+| 1 | **AI đa phương thức** | AI hiểu văn bản + hình ảnh + âm thanh + video cùng lúc |
+| 2 | **AI Agent** | AI tự thực hiện chuỗi tác vụ, không chỉ trả lời |
+| 3 | **AI cá nhân hóa** | AI được tùy chỉnh cho từng người, tổ chức, ngành |
+| 4 | **AI tại biên (Edge AI)** | AI chạy trực tiếp trên điện thoại, thiết bị, không cần cloud |
+| 5 | **Quy định & quản trị AI** | EU AI Act, các quốc gia ban hành luật quản lý AI |
+
+:::
+
+::: notes
+Giữ ngắn gọn. Mỗi xu hướng giải thích 1-2 câu. Nhấn mạnh xu hướng 1 và 2 vì liên quan trực tiếp đến Gemini.
+:::
+
+## AI đa phương thức — Gemini dẫn đầu
+
+**Google Gemini** được thiết kế từ đầu là mô hình đa phương thức:
+
+- **Đầu vào**: văn bản, hình ảnh, PDF, âm thanh, video
+- **Đầu ra**: văn bản, hình ảnh, mã lệnh
+
+### Ví dụ thực tế
+
+- Upload ảnh biểu đồ → Gemini phân tích và mô tả xu hướng
+- Upload bảng Excel → Gemini tóm tắt và tạo biểu đồ
+- Upload ảnh bài viết tay → Gemini đọc và chuyển thành văn bản
+
+. . .
+
+> Xu hướng này sẽ tiếp tục phát triển: AI sẽ ngày càng "hiểu" nhiều loại dữ liệu hơn.
+
+## AI Agent — AI hành động, không chỉ trả lời
+
+::: columns
+::: {.column width="50%"}
+### AI hiện tại (Chat)
+- Bạn hỏi → AI trả lời
+- 1 lượt tương tác / lần
+- Bạn phải copy kết quả đi nơi khác
+:::
+
+::: {.column width="50%"}
+### AI Agent (xu hướng)
+- Bạn giao nhiệm vụ → AI lên kế hoạch và thực hiện
+- Nhiều bước tự động
+- AI tương tác với các ứng dụng khác
+:::
+:::
+
+. . .
+
+### Ví dụ: Gemini trong Google Workspace
+
+> "Tìm email từ phòng Đào tạo về lịch thi, tóm tắt lịch thi, tạo sự kiện trên Calendar, gửi nhắc nhở cho nhóm"
+
+→ AI Agent sẽ thực hiện toàn bộ chuỗi tác vụ này.
+
+::: notes
+Google đang phát triển các AI agent trong Workspace. Tính năng này đang triển khai dần. Không hứa hẹn cụ thể, chỉ nêu xu hướng.
+:::
+
+## Xu hướng AI tại Việt Nam
+
+### Phát triển tích cực
+
+- **Chiến lược quốc gia về AI đến 2030** — Đầu tư hạ tầng, nhân lực, nghiên cứu
+- **Doanh nghiệp Việt ứng dụng AI** — FPT, VinAI, Viettel AI đang phát triển mạnh
+- **AI trong dịch vụ công** — Chatbot hành chính, xử lý hồ sơ tự động
+- **Giáo dục AI** — Nhiều trường đại học mở ngành/chương trình AI
+
+### Thách thức
+
+- Thiếu nhân lực AI chất lượng cao
+- Hạ tầng dữ liệu và tính toán còn hạn chế
+- Khung pháp lý đang hoàn thiện
+- Khoảng cách số giữa thành thị và nông thôn
+
+::: notes
+Cập nhật số liệu cụ thể từ Bộ KH&CN hoặc VNPT/FPT nếu có. Slide này cần review trước mỗi lần dạy.
+:::
+
+## AI trong giáo dục đại học
+
+::: columns
+::: {.column width="50%"}
+### Cơ hội
+- Cá nhân hóa việc học
+- Hỗ trợ soạn giáo trình, bài giảng
+- Phân tích dữ liệu học tập
+- Nghiên cứu nhanh hơn
+- Tự động hóa hành chính
+:::
+
+::: {.column width="50%"}
+### Thách thức
+- Đạo văn / gian lận học thuật
+- Chất lượng kiểm tra đánh giá
+- Thiên kiến trong nội dung giảng dạy
+- Khoảng cách kỹ năng số
+- Đạo đức nghiên cứu
+:::
+:::
+
+### Câu hỏi cần trả lời
+
+> Không phải "Nên cấm hay cho phép AI?" mà là "Làm thế nào để tích hợp AI có trách nhiệm vào giảng dạy, nghiên cứu, và quản lý?"
+
+## Ảnh hưởng theo vai trò
+
+| Vai trò | AI thay đổi gì? | Cần chuẩn bị gì? |
+|---------|-----------------|-------------------|
+| **Giảng viên** | Thiết kế bài giảng, đánh giá, phản hồi | Kỹ năng prompt, thiết kế đánh giá "AI-proof" |
+| **Cán bộ HC** | Soạn thảo, báo cáo, xử lý hồ sơ | Kỹ năng dùng AI cho văn phòng, bảo mật dữ liệu |
+| **NCS** | Tổng quan tài liệu, phân tích, viết | Kiểm chứng, đạo đức nghiên cứu, trích dẫn |
+| **Sinh viên** | Học tập, ôn thi, làm bài | Sử dụng AI như công cụ học, không thay thế tư duy |
+
+## Bài tập 9: AI ảnh hưởng gì đến bạn? {.exercise}
+
+::: {style="color: white; font-size: 0.9em;"}
+
+| | Chi tiết |
+|---|---------|
+| **Mục tiêu** | Đánh giá cá nhân về ảnh hưởng của AI đến công việc/học tập |
+| **Công cụ** | Google Gemini + suy nghĩ cá nhân |
+| **Thời gian** | 10 phút |
+
+**Nhiệm vụ:**
+
+1. Dùng Gemini, gõ prompt:
+> "Bạn là chuyên gia tư vấn giáo dục. Phân tích 3 cách AI sẽ thay đổi vai trò [vai trò của bạn] trong giáo dục đại học Việt Nam trong 3 năm tới. Nêu cụ thể: thay đổi gì, cần kỹ năng gì, cơ hội và rủi ro."
+
+2. Đọc kết quả, **đánh dấu 1 điều bạn đồng ý và 1 điều bạn không đồng ý**
+3. Chia sẻ với lớp
+
+**Debrief:** AI có hiểu đúng vai trò của bạn không? Phân tích có thực tế không?
+:::
+
+## Cập nhật kiến thức AI — Không bị quá tải
+
+### 5 nguồn cập nhật tin cậy
+
+| Nguồn | Loại | Ngôn ngữ |
+|-------|------|----------|
+| [blog.google/technology/ai](https://blog.google/technology/ai) | Blog chính thức Google AI | Tiếng Anh |
+| [ai.google](https://ai.google) | Tài liệu & nghiên cứu Google | Tiếng Anh |
+| [Bộ KH&CN Việt Nam](https://www.most.gov.vn) | Chính sách AI Việt Nam | Tiếng Việt |
+| Newsletter: "The Batch" (DeepLearning.AI) | Bản tin AI hàng tuần | Tiếng Anh |
+| YouTube: Google AI / Two Minute Papers | Video giải thích xu hướng | Tiếng Anh |
+
+### Mẹo: Dùng AI để cập nhật AI
+
+> Mỗi tuần dành 15 phút hỏi Gemini: "Có gì mới quan trọng về AI trong [lĩnh vực của bạn] tuần này?" → Kiểm chứng với nguồn chính thức.
+
+::: notes
+Nhấn mạnh: không cần theo dõi tất cả. Chọn 1-2 nguồn phù hợp. Mục tiêu: 15 phút/tuần, không phải 15 giờ.
+:::
+
+## Chiến lược cập nhật cá nhân
+
+### Công thức 15-15
+
+- **15 phút / tuần**: Đọc 1 bản tin AI hoặc hỏi Gemini về xu hướng mới
+- **15 phút / tháng**: Thử 1 tính năng mới của Gemini hoặc NotebookLM
+
+### Không cần
+
+- Theo dõi mọi mô hình AI mới
+- Hiểu chi tiết kỹ thuật
+- So sánh tất cả công cụ AI
+- Lo lắng về tương lai xa
+
+### Cần
+
+- Biết cách dùng 1-2 công cụ AI tốt (Gemini, NotebookLM)
+- Nhận biết rủi ro và giới hạn
+- Cập nhật khi có thay đổi lớn ảnh hưởng đến công việc
+
+# Thử thách cuối khóa {.section}
+
+::: {style="color: white; font-size: 1.2em;"}
+30 phút — Tạo sản phẩm thực tế
+:::
+
+## Bài tập 10: Thử thách cuối khóa {.exercise}
+
+::: {style="color: white; font-size: 0.85em;"}
+
+| | Chi tiết |
+|---|---------|
+| **Mục tiêu** | Tạo 1 sản phẩm hoàn chỉnh, hữu ích, có kiểm chứng |
+| **Công cụ** | Google Gemini + NotebookLM |
+| **Thời gian** | 25 phút làm + 5 phút chia sẻ |
+
+**Chọn 1 thử thách theo vai trò:**
+
+**Giảng viên:** Soạn đề cương 1 buổi dạy hoàn chỉnh (mục tiêu, hoạt động, tài liệu, đánh giá) → dùng Gemini soạn, áp dụng checklist AI có trách nhiệm
+
+**Cán bộ HC:** Tạo bản tóm tắt 1 trang từ 3+ tài liệu nội bộ → dùng NotebookLM, kiểm chứng trích dẫn
+
+**NCS:** Viết tổng quan tài liệu 500 từ cho 1 chủ đề nghiên cứu → dùng Gemini + NotebookLM, xác minh trích dẫn
+
+**Sinh viên:** Tạo bộ ôn tập (tóm tắt + 10 câu hỏi) cho 1 môn học → dùng Gemini, đối chiếu với giáo trình
+
+**Yêu cầu bắt buộc:** Áp dụng checklist AI có trách nhiệm cho sản phẩm cuối cùng.
+
+**Debrief:** Trình bày sản phẩm (2 phút/người). AI giúp tiết kiệm bao nhiêu thời gian? Cần chỉnh sửa gì?
+:::
+
+## Kế hoạch hành động cá nhân
+
+### Hoàn thành trước khi kết thúc
+
+Viết ra giấy hoặc gõ vào Gemini:
+
+1. **1 việc tôi sẽ dùng Gemini trong tuần tới**: _______________
+2. **1 notebook tôi sẽ tạo trên NotebookLM**: _______________
+3. **1 rủi ro AI tôi sẽ lưu ý**: _______________
+4. **1 nguồn cập nhật AI tôi sẽ theo dõi**: _______________
+5. **1 đồng nghiệp/bạn bè tôi sẽ chia sẻ**: _______________
+
+. . .
+
+> **Mẹo**: Dán kế hoạch này ở nơi nhìn thấy hàng ngày. Đặt nhắc nhở trên điện thoại.
+
+## Tổng kết toàn khóa {.section}
+
+::: {style="color: white; font-size: 1.2em;"}
+Nhìn lại hành trình
+:::
+
+## Tóm tắt toàn khóa
+
+### Buổi trực tiếp
+- ✅ AI nền tảng: AI tạo sinh, LLM, cách hoạt động
+- ✅ Prompt 5 thành phần + 5 kỹ thuật cải thiện
+- ✅ Thực hành Gemini theo vai trò
+- ✅ NotebookLM: tổng hợp tài liệu, trích dẫn, Audio Overview
+
+### Buổi trực tuyến
+- ✅ AI có trách nhiệm: ảo giác, thiên kiến, deepfake, bảo mật
+- ✅ Checklist + quy trình kiểm chứng
+- ✅ Xu hướng AI toàn cầu & Việt Nam
+- ✅ Kế hoạch hành động cá nhân
+
+## Tài nguyên hữu ích
+
+::: {style="font-size: 0.95em;"}
+
+| Tài nguyên | Link |
+|-----------|------|
+| Google Gemini | [gemini.google.com](https://gemini.google.com) |
+| NotebookLM | [notebooklm.google.com](https://notebooklm.google.com) |
+| Google AI | [ai.google](https://ai.google) |
+| Google AI Essentials (Coursera) | Tìm kiếm "Google AI Essentials" trên Coursera |
+| Thư viện Prompt | Xem Phụ lục khóa học |
+
+:::
+
+::: {.callout-tip}
+### Tiếp tục học
+Khóa "Google AI Essentials" trên Coursera (miễn phí audit) là bước tiếp theo tốt nhất để nâng cao kỹ năng AI.
+:::
+
+## Cảm ơn! {.section}
+
+::: {style="color: white; font-size: 1.3em; text-align: center;"}
+Cảm ơn bạn đã tham gia!
+
+Chúc bạn ứng dụng AI thành công và có trách nhiệm 🚀
+
+---
+
+Mọi thắc mắc → Liên hệ BIODAS
+:::

@@ -1,0 +1,204 @@
+// ============================================================
+// BIODAS AI Course — RevealJS Slide Theme
+// Brand: Navy #2c3b59 + Cyan #00c2e0
+// ============================================================
+
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fira+Mono&family=Domine:wght@400;700;900&family=Nunito:wght@400;900&display=swap');
+
+/*-- scss:defaults --*/
+
+// ── BIODAS Brand Palette ────────────────────────────────────
+$navy-darker:  #1a2535;   // darkest navy — .demo background
+$navy-dark:    #2c3b59;   // BIODAS primary — .section background
+$navy:         #313d5d;   // headings, key text
+$navy-light:   #4a5e80;   // secondary text
+$navy-pale:    #e8eef6;   // light background tint
+
+$cyan:         #00c2e0;   // BIODAS accent (website hover)
+$cyan-bright:  #00eaff;   // brightest — on-dark highlights
+$cyan-dark:    #007a8f;   // links on light backgrounds
+$cyan-medium:  #7dd8ea;   // readable cyan on dark backgrounds
+$cyan-pale:    #e3f7fb;   // code background on light slides
+
+$exercise-bg:  #004d62;   // .exercise — dark teal-cyan, distinct from navies
+
+$slide-bg:     #f4f7fc;   // slide canvas (cool near-white)
+
+// ── Typography ────────────────────────────────────────────
+$mainFont:         'Atkinson Hyperlegible', 'Nunito', sans-serif;
+$mainFontSize:     35px;
+$blockMargin:      0.3em;
+
+$headingFont:           'Domine', serif;
+$headingColor:          $navy;
+$headingLineHeight:     1em;
+$headingLetterSpacing:  1.5px;
+$headingTextTransform:  none;
+$headingTextShadow:     none;
+$headingFontWeight:     bold;
+$headingMargin:         0 0 $blockMargin 0;
+
+$heading1Size: 2.5em;
+$heading2Size: 2.0em;
+$heading3Size: 1.5em;
+$heading4Size: 1.0em;
+
+$codeFont:            'Fira Mono', monospace;
+$code-block-font-size: 0.8em;
+
+// ── Background & Interaction ──────────────────────────────
+$backgroundColor:          $slide-bg;
+$linkColor:                $cyan-dark;
+$linkColorHover:           darken($cyan-dark, 15%);
+$selectionBackgroundColor: $navy-dark;
+$selectionColor:           #fff;
+$min-contrast-ratio:       7;
+
+// Links on dark-background slides
+section.has-dark-background a,
+section.has-dark-background a:hover {
+  color: $cyan-bright !important;
+}
+
+/*-- scss:rules --*/
+
+// ── Underline all content links ──────────────────────────
+.reveal a:not([role="tab"]) {
+  text-decoration: underline !important;
+}
+
+// ── Title slide tweaks ───────────────────────────────────
+.subtitle {
+  font-size: $heading3Size;
+  font-weight: bold;
+}
+
+#title-slide .subtitle {
+  margin-top: 6rem;
+}
+
+.quarto-title-author-name {
+  font-size: $heading3Size;
+}
+
+// ── Source code blocks ───────────────────────────────────
+.reveal div.sourceCode {
+  margin-bottom: 15px !important;
+}
+
+// ── Tables ───────────────────────────────────────────────
+.reveal table {
+  margin-left: 0 !important;
+}
+
+// ── Footer ───────────────────────────────────────────────
+.reveal .footer {
+  font-size: 0.8em;
+  color: $navy-light;
+}
+
+// ── Layout helpers ───────────────────────────────────────
+.reveal .slide .v-center-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90%;
+  flex-direction: column;
+}
+
+.center {
+  display: block;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+// ── Special slide backgrounds ────────────────────────────
+// .section  → BIODAS navy (divider slides)
+// .demo     → darkest navy (demonstration slides)
+// .exercise → dark cyan (hands-on exercise slides)
+
+.section {
+  &:is(.slide-background) {
+    background: $navy-dark;
+  }
+}
+
+.demo {
+  &:is(.slide-background) {
+    background: $navy-darker;
+  }
+}
+
+.exercise {
+  &:is(.slide-background) {
+    background: $exercise-bg;
+  }
+}
+
+// ── Text colors for dark-background slides ───────────────
+// Override heading/table/code colors so content is readable
+
+.reveal .slides section.section,
+.reveal .slides section.demo,
+.reveal .slides section.exercise {
+  color: white;
+
+  h1, h2, h3, h4, h5, h6 {
+    color: white;
+  }
+
+  table td, table th {
+    color: white;
+    border-color: rgba(255, 255, 255, 0.22);
+  }
+
+  thead tr {
+    border-bottom-color: rgba(255, 255, 255, 0.35);
+  }
+
+  code {
+    color: $cyan-bright;
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  a:not([role="tab"]) {
+    color: $cyan-bright !important;
+  }
+
+  // Callout boxes keep their own dark readable text
+  .callout {
+    color: $navy-darker;
+
+    h1, h2, h3, h4, h5, h6 {
+      color: $navy-darker;
+    }
+  }
+}
+
+// ── Accent decoration on .section slides ─────────────────
+// Cyan top border gives a polished branded look
+.reveal .slides section.section {
+  border-top: 3px solid $cyan;
+}
+
+// ── FontAwesome ──────────────────────────────────────────
+.fab, .fa-brands {
+  font-family: 'Font Awesome 6 Brands';
+  font-weight: 400;
+  color: $cyan-dark;
+  line-height: 1.5;
+}
+
+.fas, .fa-solid {
+  font-family: 'Font Awesome 6 Free';
+  font-weight: 900;
+  color: $cyan-dark;
+  line-height: 1.2;
+}
+
+// ── Slide iframes (used in website wrappers) ─────────────
+.slides {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}

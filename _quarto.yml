@@ -1,0 +1,87 @@
+project:
+  type: website
+  render:
+    - "*.qmd"
+    - "!2-ai-applications/"
+  preview:
+    port: 3435
+    browser: true
+    watch-inputs: true
+    timeout: 3600
+
+execute:
+  freeze: auto
+  echo: true
+
+website:
+  page-navigation: true
+  title: "Tập huấn Google Gemini AI"
+  description: "Chương trình tập huấn thực hành Google Gemini AI cho giảng viên, cán bộ, nghiên cứu sinh và sinh viên"
+  favicon: "images/BIODAS-logo.png"
+
+  page-footer:
+    left: "&#169; 2026 BIODAS"
+    right: "Made with [Quarto Website](https://quarto.org)"
+    background: "#2c3b59"
+
+  sidebar:
+    background: "#2c3b59"
+    logo: "images/BIODAS-logo.png"
+    logo-alt: "BIODAS — Institute of Biomedical Data and Science Research"
+    pinned: true
+    align: center
+    style: docked
+    type: dark
+    contents:
+     - href: index.qmd
+       text: Trang chủ
+     - href: prework.qmd
+       text: Chuẩn bị trước khóa học
+
+     - text: "---"
+
+     - text: "Buổi trực tiếp (4 giờ)"
+       contents:
+       - href: 1-intro-ai/index.qmd
+         text: "1. Nền tảng AI"
+       - href: 2-gemini-hands-on/index.qmd
+         text: "2. Thực hành Gemini"
+       - href: 3-notebooklm/index.qmd
+         text: "3. NotebookLM"
+
+     - text: "---"
+
+     - text: "Buổi trực tuyến (4 giờ)"
+       contents:
+       - href: 4-responsible-ai/index.qmd
+         text: "4. AI có trách nhiệm"
+       - href: 5-ai-trends/index.qmd
+         text: "5. Xu hướng AI"
+
+     - text: "---"
+
+     - href: 6-appendix/index.qmd
+       text: "Phụ lục: Thư viện Prompt"
+
+format:
+  html:
+    theme: [flatly, theme.scss]
+    toc: true
+    smooth-scroll: true
+    link-external-newwindow: true
+    code-copy: true
+    code-overflow: scroll
+    mainfont: Atkinson Hyperlegible
+    highlight-style: atom-one
+
+  revealjs:
+    author: "BIODAS // 2026<br>Tập huấn Google Gemini AI"
+    footer: "BIODAS — Tập huấn Google Gemini AI"
+    logo: "images/BIODAS-logo.png"
+    logo-alt: "BIODAS"
+    width: 1600
+    height: 900
+    theme: slides.scss
+    highlight-style: atom-one
+    transition: fade
+    slide-number: true

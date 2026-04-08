@@ -1,0 +1,13 @@
+---
+title: "Xu hướng AI"
+format: html
+---
+
+```{=html}
+<div class="slide-container">
+  <div class="slide-toolbar">
+    <a href="5-ai-trends.html" class="btn-fullscreen" target="_blank">⛶ Mở toàn màn hình</a>
+  </div>
+  <iframe class="slides" src="5-ai-trends.html" title="Xu hướng AI"></iframe>
+</div>
+```

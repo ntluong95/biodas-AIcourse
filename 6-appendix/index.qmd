@@ -1,0 +1,13 @@
+---
+title: "Phụ lục: Thư viện Prompt Gemini"
+format: html
+---
+
+```{=html}
+<div class="slide-container">
+  <div class="slide-toolbar">
+    <a href="6-appendix.html" class="btn-fullscreen" target="_blank">⛶ Mở toàn màn hình</a>
+  </div>
+  <iframe class="slides" src="6-appendix.html" title="Thư viện Prompt Gemini"></iframe>
+</div>
+```
