@@ -1,0 +1,881 @@
+[
+  {
+    "objectID": "prework.html",
+    "href": "prework.html",
+    "title": "Chuẩn bị trước khóa học",
+    "section": "",
+    "text": "Để buổi tập huấn diễn ra thuận lợi, học viên cần hoàn thành các bước sau trước ngày học.",
+    "crumbs": [
+      "Chuẩn bị trước khóa học"
+    ]
+  },
+  {
+    "objectID": "prework.html#thiết-bị-cần-có",
+    "href": "prework.html#thiết-bị-cần-có",
+    "title": "Chuẩn bị trước khóa học",
+    "section": "Thiết bị cần có",
+    "text": "Thiết bị cần có\n\nLaptop có kết nối Internet ổn định\nTrình duyệt: Google Chrome (khuyến nghị) hoặc Microsoft Edge",
+    "crumbs": [
+      "Chuẩn bị trước khóa học"
+    ]
+  },
+  {
+    "objectID": "prework.html#tài-khoản-cần-thiết",
+    "href": "prework.html#tài-khoản-cần-thiết",
+    "title": "Chuẩn bị trước khóa học",
+    "section": "Tài khoản cần thiết",
+    "text": "Tài khoản cần thiết\n\n1. Tài khoản Google\nBạn cần tài khoản Google (Gmail) để sử dụng Gemini và NotebookLM.\n\nNếu chưa có: đăng ký tại accounts.google.com\n\n\n\n2. Google Gemini\n\nTruy cập gemini.google.com và đăng nhập\nThử gõ một câu hỏi bất kỳ để kiểm tra truy cập\n\n\n\n3. Gemini Advanced (nếu có)\n\nNếu tổ chức cung cấp bản quyền Gemini Advanced, hướng dẫn kích hoạt sẽ được gửi riêng qua email\nNếu không có Gemini Advanced, bạn vẫn thực hành được với phiên bản miễn phí\n\n\n\n4. NotebookLM\n\nTruy cập notebooklm.google.com và đăng nhập\nThử tạo một notebook mới để kiểm tra truy cập",
+    "crumbs": [
+      "Chuẩn bị trước khóa học"
+    ]
+  },
+  {
+    "objectID": "prework.html#tài-liệu-chuẩn-bị",
+    "href": "prework.html#tài-liệu-chuẩn-bị",
+    "title": "Chuẩn bị trước khóa học",
+    "section": "Tài liệu chuẩn bị",
+    "text": "Tài liệu chuẩn bị\nChuẩn bị sẵn 3–5 file tài liệu (PDF, Word, hoặc Google Docs) thuộc lĩnh vực chuyên môn của bạn:\n\nGiảng viên: đề cương môn học, bài giảng, đề thi mẫu\nCán bộ hành chính: công văn, báo cáo, quy trình nội bộ\nNghiên cứu sinh: bài báo khoa học, đề cương nghiên cứu\nSinh viên: tài liệu học tập, bài luận, ghi chú\n\nCác tài liệu này sẽ dùng trong phần thực hành NotebookLM.",
+    "crumbs": [
+      "Chuẩn bị trước khóa học"
+    ]
+  },
+  {
+    "objectID": "prework.html#checklist-trước-khóa-học",
+    "href": "prework.html#checklist-trước-khóa-học",
+    "title": "Chuẩn bị trước khóa học",
+    "section": "Checklist trước khóa học",
+    "text": "Checklist trước khóa học\n\nĐăng nhập được vào Google Gemini\nTruy cập được NotebookLM\nCó sẵn 3–5 tài liệu chuyên môn\nLaptop đã sạc đầy pin và có sạc dự phòng\nĐã đọc lịch trình khóa học trên trang chủ",
+    "crumbs": [
+      "Chuẩn bị trước khóa học"
+    ]
+  },
+  {
+    "objectID": "6-appendix/index.html",
+    "href": "6-appendix/index.html",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "",
+    "text": "⛶ Mở toàn màn hình",
+    "crumbs": [
+      "Phụ lục: Thư viện Prompt"
+    ]
+  },
+  {
+    "objectID": "5-ai-trends/index.html",
+    "href": "5-ai-trends/index.html",
+    "title": "Xu hướng AI",
+    "section": "",
+    "text": "⛶ Mở toàn màn hình",
+    "crumbs": [
+      "Buổi trực tuyến (4 giờ)",
+      "5. Xu hướng AI"
+    ]
+  },
+  {
+    "objectID": "4-responsible-ai/index.html",
+    "href": "4-responsible-ai/index.html",
+    "title": "AI có trách nhiệm",
+    "section": "",
+    "text": "⛶ Mở toàn màn hình",
+    "crumbs": [
+      "Buổi trực tuyến (4 giờ)",
+      "4. AI có trách nhiệm"
+    ]
+  },
+  {
+    "objectID": "3-notebooklm/index.html",
+    "href": "3-notebooklm/index.html",
+    "title": "Google NotebookLM",
+    "section": "",
+    "text": "⛶ Mở toàn màn hình",
+    "crumbs": [
+      "Buổi trực tiếp (4 giờ)",
+      "3. NotebookLM"
+    ]
+  },
+  {
+    "objectID": "2-gemini-hands-on/index.html",
+    "href": "2-gemini-hands-on/index.html",
+    "title": "Thực hành Google Gemini",
+    "section": "",
+    "text": "⛶ Mở toàn màn hình",
+    "crumbs": [
+      "Buổi trực tiếp (4 giờ)",
+      "2. Thực hành Gemini"
+    ]
+  },
+  {
+    "objectID": "1-intro-ai/index.html",
+    "href": "1-intro-ai/index.html",
+    "title": "Nền tảng AI",
+    "section": "",
+    "text": "⛶ Mở toàn màn hình",
+    "crumbs": [
+      "Buổi trực tiếp (4 giờ)",
+      "1. Nền tảng AI"
+    ]
+  },
+  {
+    "objectID": "1-intro-ai/1-intro-ai.html#mục-tiêu-buổi-trực-tiếp",
+    "href": "1-intro-ai/1-intro-ai.html#mục-tiêu-buổi-trực-tiếp",
+    "title": "Nền tảng AI",
+    "section": "Mục tiêu buổi trực tiếp",
+    "text": "Mục tiêu buổi trực tiếp\n\nHiểu nhanh AI là gì và tại sao nó quan trọng bây giờ\nViết prompt hiệu quả trong Google Gemini\nSử dụng NotebookLM để tổng hợp tài liệu từ nguồn\nÁp dụng ngay vào công việc / học tập của bạn\n\n\n\nNguyên tắc hôm nay: Ít lý thuyết, nhiều thực hành. Bạn sẽ làm, không chỉ nghe.\n\n\nSlide này thiết lập kỳ vọng. Nhấn mạnh buổi học tập trung vào thực hành. Phần lý thuyết AI chỉ ~35 phút, còn lại là hands-on."
+  },
+  {
+    "objectID": "1-intro-ai/1-intro-ai.html#lịch-trình-buổi-trực-tiếp",
+    "href": "1-intro-ai/1-intro-ai.html#lịch-trình-buổi-trực-tiếp",
+    "title": "Nền tảng AI",
+    "section": "Lịch trình buổi trực tiếp",
+    "text": "Lịch trình buổi trực tiếp\n\n\n\nThời gian\nNội dung\n\n\n\n\n0:00 – 0:15\nKhai mạc & giới thiệu\n\n\n0:15 – 0:50\nNền tảng AI ← Bạn đang ở đây\n\n\n0:50 – 1:00\nNghỉ giải lao\n\n\n1:00 – 2:15\nThực hành Gemini — Viết & cải thiện prompt\n\n\n2:15 – 2:30\nNghỉ giải lao\n\n\n2:30 – 3:30\nNotebookLM — Tổng hợp tài liệu\n\n\n3:30 – 4:00\nTổng kết, thử thách mini, Q&A"
+  },
+  {
+    "objectID": "1-intro-ai/1-intro-ai.html#khảo-sát-nhanh",
+    "href": "1-intro-ai/1-intro-ai.html#khảo-sát-nhanh",
+    "title": "Nền tảng AI",
+    "section": "Khảo sát nhanh",
+    "text": "Khảo sát nhanh\n\nGiơ tay nếu bạn đã từng…\n\nDùng Google để tìm kiếm thông tin? 🔍\nGặp gợi ý tự động khi gõ tin nhắn? 💬\nDùng bộ lọc spam trong email? 📧\nThử dùng AI để hỏi đáp hoặc viết nội dung? 🤖\n\n→ Nếu bạn đã làm bất kỳ điều nào, bạn đã sử dụng AI!\n\n\nBài khảo sát phá băng. Giúp học viên nhận ra AI không xa lạ. Hỏi thêm: “Ai đã thử dùng Gemini rồi?” để đánh giá trình độ lớp."
+  },
+  {
+    "objectID": "1-intro-ai/1-intro-ai.html#ai-là-gì",
+    "href": "1-intro-ai/1-intro-ai.html#ai-là-gì",
+    "title": "Nền tảng AI",
+    "section": "AI là gì?",
+    "text": "AI là gì?\n\nHiểu nhanh trong 5 phút"
+  },
+  {
+    "objectID": "1-intro-ai/1-intro-ai.html#ai-định-nghĩa-đơn-giản",
+    "href": "1-intro-ai/1-intro-ai.html#ai-định-nghĩa-đơn-giản",
+    "title": "Nền tảng AI",
+    "section": "AI — Định nghĩa đơn giản",
+    "text": "AI — Định nghĩa đơn giản\nTrí tuệ nhân tạo (AI) = phần mềm có thể học từ dữ liệu và thực hiện các tác vụ mà trước đây cần trí thông minh con người.\n\n\nAI có thể\n\nHiểu và tạo ngôn ngữ\nNhận diện hình ảnh\nDự đoán và đề xuất\nTóm tắt và phân tích\n\n\nAI không phải\n\nCó ý thức hay cảm xúc\nLuôn chính xác 100%\nThay thế hoàn toàn con người\nChỉ dành cho dân IT\n\n\n\nGiữ đơn giản. Không cần giải thích thuật toán. Mục tiêu: học viên hiểu AI là công cụ phần mềm, không phải phép màu."
+  },
+  {
+    "objectID": "1-intro-ai/1-intro-ai.html#các-cột-mốc-ai-quan-trọng",
+    "href": "1-intro-ai/1-intro-ai.html#các-cột-mốc-ai-quan-trọng",
+    "title": "Nền tảng AI",
+    "section": "Các cột mốc AI quan trọng",
+    "text": "Các cột mốc AI quan trọng\n\ntimeline\n    title Hành trình AI\n    1950 : Turing Test\n    1997 : Deep Blue thắng cờ vua\n    2011 : Siri ra mắt\n    2016 : AlphaGo thắng cờ vây\n    2022 : AI tạo sinh bùng nổ\n    2024-nay : AI đa phương thức\n\n\n\n\ntimeline\n    title Hành trình AI\n    1950 : Turing Test\n    1997 : Deep Blue thắng cờ vua\n    2011 : Siri ra mắt\n    2016 : AlphaGo thắng cờ vây\n    2022 : AI tạo sinh bùng nổ\n    2024-nay : AI đa phương thức\n\n\n\n\n\n\n\n\nĐiểm nhấn: AI đã tồn tại hơn 70 năm, nhưng chỉ thực sự thay đổi cuộc sống hàng ngày từ 2022 khi AI tạo sinh ra đời.\n\n\nĐi nhanh qua timeline. Chỉ cần nhấn mạnh 2022 là bước ngoặt. Không cần giải thích chi tiết từng mốc."
+  },
+  {
+    "objectID": "1-intro-ai/1-intro-ai.html#từ-machine-learning-đến-ai-tạo-sinh",
+    "href": "1-intro-ai/1-intro-ai.html#từ-machine-learning-đến-ai-tạo-sinh",
+    "title": "Nền tảng AI",
+    "section": "Từ Machine Learning đến AI tạo sinh",
+    "text": "Từ Machine Learning đến AI tạo sinh\n\n\nCác khái niệm (từ rộng → hẹp)\n\nAI — Lĩnh vực rộng nhất\nMachine Learning — AI học từ dữ liệu\nDeep Learning — ML dùng mạng nơ-ron nhiều lớp\nLLM — Mô hình ngôn ngữ lớn (Gemini, GPT…)\nAI tạo sinh — Tạo nội dung mới (văn bản, hình, âm thanh)\n\n\nHình dung\n┌──────────────────────┐\n│     AI               │\n│  ┌────────────────┐  │\n│  │ Machine        │  │\n│  │ Learning       │  │\n│  │ ┌────────────┐ │  │\n│  │ │ Deep       │ │  │\n│  │ │ Learning   │ │  │\n│  │ │ ┌────────┐ │ │  │\n│  │ │ │ LLM /  │ │ │  │\n│  │ │ │ GenAI  │ │ │  │\n│  │ │ └────────┘ │ │  │\n│  │ └────────────┘ │  │\n│  └────────────────┘  │\n└──────────────────────┘\n\n\nDùng hình vòng tròn lồng nhau để giải thích. Không cần đi sâu. Chỉ cần học viên hiểu: Gemini là một LLM thuộc nhóm AI tạo sinh, nằm trong lĩnh vực AI rộng hơn."
+  },
+  {
+    "objectID": "1-intro-ai/1-intro-ai.html#ai-tạo-sinh-tạo-ra-nội-dung-mới",
+    "href": "1-intro-ai/1-intro-ai.html#ai-tạo-sinh-tạo-ra-nội-dung-mới",
+    "title": "Nền tảng AI",
+    "section": "AI tạo sinh — Tạo ra nội dung mới",
+    "text": "AI tạo sinh — Tạo ra nội dung mới\nAI tạo sinh (Generative AI) là loại AI có thể tạo nội dung mới từ dữ liệu đã học.\n\n\n\nLoại nội dung\nVí dụ\nỨng dụng\n\n\n\n\nVăn bản\nEmail, báo cáo, tóm tắt\nSoạn thảo, dịch thuật\n\n\nHình ảnh\nMinh họa, thiết kế\nPoster, slide\n\n\nÂm thanh\nGiọng nói, podcast\nThuyết trình, học liệu\n\n\nMã lệnh\nScript, công thức\nTự động hóa\n\n\n\n\n\n\n\n\n\n\nGoogle Gemini là gì?\n\n\nGemini là mô hình AI tạo sinh đa phương thức của Google — có thể hiểu và tạo văn bản, hình ảnh, âm thanh, và mã lệnh."
+  },
+  {
+    "objectID": "1-intro-ai/1-intro-ai.html#cách-ai-tạo-sinh-hoạt-động-đơn-giản",
+    "href": "1-intro-ai/1-intro-ai.html#cách-ai-tạo-sinh-hoạt-động-đơn-giản",
+    "title": "Nền tảng AI",
+    "section": "Cách AI tạo sinh hoạt động (đơn giản)",
+    "text": "Cách AI tạo sinh hoạt động (đơn giản)\n\nHuấn luyện: AI đọc hàng tỷ trang web, sách, tài liệu\nHọc mẫu: Tìm quy luật ngôn ngữ và kiến thức\nNhận prompt: Bạn đặt yêu cầu\nDự đoán: AI tạo câu trả lời có xác suất cao nhất\nTrả kết quả: Bạn nhận được nội dung\n\n\n\n\n\n\n\n\nĐiều quan trọng cần nhớ\n\n\nAI không “hiểu” như con người. AI dự đoán từ/cụm từ tiếp theo dựa trên xác suất. Vì vậy AI có thể tạo ra thông tin nghe đúng nhưng thực tế sai (gọi là “ảo giác” — hallucination).\n\n\n\n\nĐây là slide quan trọng nhất của phần lý thuyết. Nhấn mạnh: AI dự đoán, không suy nghĩ. Vì vậy cần kiểm chứng kết quả. Sẽ quay lại chủ đề này ở buổi 2 (Responsible AI)."
+  },
+  {
+    "objectID": "1-intro-ai/1-intro-ai.html#google-gemini-vị-trí-trong-hệ-sinh-thái-google",
+    "href": "1-intro-ai/1-intro-ai.html#google-gemini-vị-trí-trong-hệ-sinh-thái-google",
+    "title": "Nền tảng AI",
+    "section": "Google Gemini — Vị trí trong hệ sinh thái Google",
+    "text": "Google Gemini — Vị trí trong hệ sinh thái Google\n\n\nGemini (gemini.google.com)\n\nTrò chuyện trực tiếp với AI\nUpload file (PDF, ảnh, bảng biểu)\nTạo và chỉnh sửa nội dung\nTìm kiếm web tích hợp\nTạo hình ảnh\n\n\nNotebookLM (notebooklm.google.com)\n\nAI trả lời chỉ từ tài liệu bạn cung cấp\nCó trích dẫn nguồn cụ thể\nTạo tóm tắt, FAQ, Audio Overview\nKhông “bịa” thông tin ngoài nguồn\n\n\n\n\nHôm nay bạn sẽ thực hành cả hai công cụ này."
+  },
+  {
+    "objectID": "1-intro-ai/1-intro-ai.html#gemini-miễn-phí-vs.-gemini-advanced",
+    "href": "1-intro-ai/1-intro-ai.html#gemini-miễn-phí-vs.-gemini-advanced",
+    "title": "Nền tảng AI",
+    "section": "Gemini miễn phí vs. Gemini Advanced",
+    "text": "Gemini miễn phí vs. Gemini Advanced\n\n\n\nTính năng\nMiễn phí\nAdvanced\n\n\n\n\nTrò chuyện cơ bản\n✅\n✅\n\n\nMô hình mới nhất\nHạn chế\n✅ Đầy đủ\n\n\nUpload file\nHạn chế\n✅ Không giới hạn\n\n\nTích hợp Google Workspace\n❌\n✅\n\n\nTạo hình ảnh nâng cao\nHạn chế\n✅\n\n\nGems (AI tùy chỉnh)\nHạn chế\n✅\n\n\n\n\n\n\n\n\n\nTip\n\n\nBạn không cần Gemini Advanced để thực hành hôm nay. Phiên bản miễn phí đủ cho hầu hết bài tập.\n\n\n\n\nLưu ý: tên gọi và tính năng các gói Gemini có thể thay đổi. Kiểm tra gemini.google.com để cập nhật mới nhất. Slide này cần được review định kỳ."
+  },
+  {
+    "objectID": "1-intro-ai/1-intro-ai.html#prompt-là-gì",
+    "href": "1-intro-ai/1-intro-ai.html#prompt-là-gì",
+    "title": "Nền tảng AI",
+    "section": "Prompt là gì?",
+    "text": "Prompt là gì?\nPrompt = câu lệnh / yêu cầu bạn đưa cho AI\n\n\n❌ Prompt kém\n\n“Viết cho tôi cái gì đó”\n“Tóm tắt”\n“Giúp tôi”\n\n\n✅ Prompt tốt\n\n“Viết email mời họp khoa ngày thứ 5, giọng trang trọng, 150 từ”\n“Tóm tắt bài báo này trong 5 gạch đầu dòng, tập trung vào phương pháp và kết quả”\n\n\n\n\nViết prompt tốt = kỹ năng quan trọng nhất khi dùng AI. Phần tiếp theo sẽ thực hành kỹ năng này.\n\n\nGiới thiệu nhanh khái niệm prompt. Chi tiết prompt engineering sẽ ở phần 2 (Gemini Hands-on). Slide này chỉ là cầu nối."
+  },
+  {
+    "objectID": "1-intro-ai/1-intro-ai.html#kiểm-tra-hiểu-biết-nhanh",
+    "href": "1-intro-ai/1-intro-ai.html#kiểm-tra-hiểu-biết-nhanh",
+    "title": "Nền tảng AI",
+    "section": "Kiểm tra hiểu biết nhanh",
+    "text": "Kiểm tra hiểu biết nhanh\n\nTrả lời nhanh (thảo luận cặp — 2 phút):\n\nAI tạo sinh khác gì với tìm kiếm Google truyền thống?\nTại sao AI có thể tạo ra thông tin sai?\nNêu 1 tác vụ trong công việc/học tập mà bạn muốn thử với Gemini\n\n→ Chia sẻ với cả lớp\n\n\nBài kiểm tra nhanh để đảm bảo học viên nắm được 3 ý chính trước khi chuyển sang thực hành: (1) GenAI tạo nội dung mới, không chỉ tìm kiếm, (2) AI dự đoán nên có thể sai, (3) liên hệ với công việc thực tế."
+  },
+  {
+    "objectID": "1-intro-ai/1-intro-ai.html#sẵn-sàng-thực-hành",
+    "href": "1-intro-ai/1-intro-ai.html#sẵn-sàng-thực-hành",
+    "title": "Nền tảng AI",
+    "section": "Sẵn sàng thực hành!",
+    "text": "Sẵn sàng thực hành!\n\nNghỉ giải lao 10 phút\nSau giải lao → Thực hành viết prompt trong Google Gemini"
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#phần-này-bạn-sẽ-học",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#phần-này-bạn-sẽ-học",
+    "title": "Thực hành Google Gemini",
+    "section": "Phần này bạn sẽ học",
+    "text": "Phần này bạn sẽ học\n\nCấu trúc một prompt hiệu quả\n5 kỹ thuật cải thiện prompt\nThực hành viết prompt cho công việc thực tế\nSo sánh prompt yếu vs. prompt mạnh\nBài tập theo vai trò (giảng viên, cán bộ, nghiên cứu sinh, sinh viên)"
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#công-thức-prompt-5-thành-phần",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#công-thức-prompt-5-thành-phần",
+    "title": "Thực hành Google Gemini",
+    "section": "Công thức Prompt 5 thành phần",
+    "text": "Công thức Prompt 5 thành phần\n\n\n\n\n\n\n\n\n\n\n#\nThành phần\nGiải thích\nVí dụ\n\n\n\n\n1\nVai trò\nAI đóng vai gì?\n“Bạn là chuyên gia thiết kế chương trình đào tạo”\n\n\n2\nBối cảnh\nTình huống, nền tảng\n“Tôi đang chuẩn bị đề cương môn Thống kê ứng dụng”\n\n\n3\nYêu cầu cụ thể\nNhiệm vụ chính\n“Viết 5 chuẩn đầu ra (CLO) cho môn này”\n\n\n4\nĐịnh dạng\nHình thức đầu ra\n“Trình bày dạng bảng, mỗi CLO có động từ Bloom”\n\n\n5\nRàng buộc\nGiới hạn\n“Tập trung vào bậc đại học, không quá 200 từ”\n\n\n\n\n\n\nMẹo: Không phải lúc nào cũng cần đủ 5 thành phần. Nhưng càng cụ thể → kết quả càng tốt.\n\n\nĐây là framework cốt lõi. Viết lên bảng hoặc để slide hiển thị trong lúc học viên thực hành. Nhấn mạnh: yêu cầu cụ thể là thành phần quan trọng nhất."
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#demo-trực-tiếp-prompt-cơ-bản-nâng-cao",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#demo-trực-tiếp-prompt-cơ-bản-nâng-cao",
+    "title": "Thực hành Google Gemini",
+    "section": "Demo trực tiếp: Prompt cơ bản → nâng cao",
+    "text": "Demo trực tiếp: Prompt cơ bản → nâng cao\n\nXem giảng viên làm trước, sau đó bạn làm theo\nPrompt cơ bản:\n\nViết email mời họp\n\nPrompt nâng cao (áp dụng công thức):\n\nBạn là thư ký khoa Kinh tế. Viết email mời giảng viên trong khoa họp về kế hoạch đào tạo học kỳ 2. Thời gian: thứ 4 tuần tới, 14h00, phòng A302. Giọng điệu trang trọng, lịch sự. Độ dài khoảng 150 từ. Đính kèm chương trình họp 3 điểm.\n\n\n\nMở Gemini, gõ prompt cơ bản trước, cho thấy kết quả chung chung. Sau đó gõ prompt nâng cao, so sánh chất lượng. Hỏi lớp: “Thấy khác biệt gì?”"
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#kỹ-thuật-cải-thiện-prompt",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#kỹ-thuật-cải-thiện-prompt",
+    "title": "Thực hành Google Gemini",
+    "section": "5 kỹ thuật cải thiện prompt",
+    "text": "5 kỹ thuật cải thiện prompt\n1. Thêm vai trò (Role)\n\n\nTrước\n\nGiải thích blockchain\n\n\nSau\n\nBạn là giảng viên công nghệ thông tin. Giải thích blockchain cho sinh viên năm nhất, không dùng thuật ngữ chuyên sâu, trong 100 từ.\n\n\n\nMỗi kỹ thuật chiếm 1 slide. Cho học viên thử ngay trên Gemini sau mỗi kỹ thuật nếu thời gian cho phép."
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#kỹ-thuật-cải-thiện-prompt-tiếp",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#kỹ-thuật-cải-thiện-prompt-tiếp",
+    "title": "Thực hành Google Gemini",
+    "section": "5 kỹ thuật cải thiện prompt (tiếp)",
+    "text": "5 kỹ thuật cải thiện prompt (tiếp)\n2. Yêu cầu định dạng cụ thể (Format)\n\n\nTrước\n\nLiệt kê lợi ích của AI trong giáo dục\n\n\nSau\n\nLiệt kê 5 lợi ích của AI trong giáo dục đại học. Trình bày dạng bảng với 3 cột: Lợi ích, Mô tả ngắn, Ví dụ cụ thể."
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#kỹ-thuật-cải-thiện-prompt-tiếp-1",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#kỹ-thuật-cải-thiện-prompt-tiếp-1",
+    "title": "Thực hành Google Gemini",
+    "section": "5 kỹ thuật cải thiện prompt (tiếp)",
+    "text": "5 kỹ thuật cải thiện prompt (tiếp)\n3. Cung cấp ví dụ mẫu (Few-shot)\n\n\nTrước\n\nViết câu hỏi trắc nghiệm về quang hợp\n\n\nSau\n\nViết 3 câu hỏi trắc nghiệm 4 phương án về quang hợp cho sinh viên Sinh học năm 2. Theo mẫu sau:\nCâu hỏi: [Nội dung] A. [Đáp án] B. [Đáp án] C. [Đáp án] D. [Đáp án] Đáp án đúng: [X] Giải thích: [Ngắn gọn]"
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#kỹ-thuật-cải-thiện-prompt-tiếp-2",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#kỹ-thuật-cải-thiện-prompt-tiếp-2",
+    "title": "Thực hành Google Gemini",
+    "section": "5 kỹ thuật cải thiện prompt (tiếp)",
+    "text": "5 kỹ thuật cải thiện prompt (tiếp)\n4. Chia nhỏ yêu cầu phức tạp (Chain)\nThay vì 1 prompt dài, chia thành chuỗi hội thoại:\n\n\n\nBước\nPrompt\n\n\n\n\n1\n“Tóm tắt bài báo này trong 5 điểm chính”\n\n\n2\n“Phân tích phương pháp nghiên cứu trong bài”\n\n\n3\n“Gợi ý 3 hướng nghiên cứu tiếp theo dựa trên kết quả”\n\n\n4\n“Viết đoạn tổng quan tài liệu 200 từ dựa trên phân tích trên”\n\n\n\n\nMẹo: Mỗi bước xây dựng trên kết quả bước trước. Gemini nhớ ngữ cảnh trong cùng cuộc hội thoại."
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#kỹ-thuật-cải-thiện-prompt-tiếp-3",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#kỹ-thuật-cải-thiện-prompt-tiếp-3",
+    "title": "Thực hành Google Gemini",
+    "section": "5 kỹ thuật cải thiện prompt (tiếp)",
+    "text": "5 kỹ thuật cải thiện prompt (tiếp)\n5. Yêu cầu chỉnh sửa lặp lại (Iterate)\nSau khi nhận kết quả đầu tiên, hãy yêu cầu cải thiện:\n\n“Viết lại ngắn gọn hơn”\n“Thêm ví dụ cụ thể cho điểm thứ 3”\n“Chuyển sang giọng điệu thân thiện hơn”\n“Giữ cấu trúc nhưng đổi ví dụ sang lĩnh vực nông nghiệp”\n“Dịch sang tiếng Anh học thuật”\n\n. . .\n\n\n\n\n\n\nQuy tắc 3 lần\n\n\nHầu hết prompt cần 2–3 lần chỉnh sửa để cho kết quả tốt nhất. Đừng kỳ vọng hoàn hảo từ lần đầu.\n\n\n\n\nNhấn mạnh: AI là quá trình hội thoại, không phải một lần ra lệnh. Khuyến khích học viên “đối thoại” với Gemini."
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#bài-tập-1-so-sánh-prompt-yếu-vs.-mạnh",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#bài-tập-1-so-sánh-prompt-yếu-vs.-mạnh",
+    "title": "Thực hành Google Gemini",
+    "section": "Bài tập 1: So sánh Prompt yếu vs. mạnh",
+    "text": "Bài tập 1: So sánh Prompt yếu vs. mạnh\n\n\n\n\n\nChi tiết\n\n\n\n\nMục tiêu\nNhận biết sự khác biệt giữa prompt yếu và prompt mạnh\n\n\nĐối tượng\nTất cả học viên\n\n\nCông cụ\nGoogle Gemini\n\n\nThời gian\n10 phút\n\n\nNhiệm vụ\nGõ cả 2 prompt vào Gemini, so sánh kết quả\n\n\n\nPrompt yếu: “Viết báo cáo”\nPrompt mạnh: “Bạn là trợ lý hành chính đại học. Viết báo cáo tổng kết hoạt động nghiên cứu khoa học của khoa trong học kỳ 1/2025-2026. Gồm: tổng quan, thống kê bài báo, hội thảo, đề tài, và đề xuất. Dài khoảng 500 từ, giọng trang trọng.”\nDebrief: Kết quả khác nhau như thế nào? Thành phần nào của prompt mạnh tạo ra sự khác biệt lớn nhất?\n\n\nCho học viên 10 phút. Sau đó mời 2-3 người chia sẻ. Nhấn mạnh: cùng AI, prompt khác → kết quả rất khác."
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#bài-tập-2-viết-cải-thiện-prompt",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#bài-tập-2-viết-cải-thiện-prompt",
+    "title": "Thực hành Google Gemini",
+    "section": "Bài tập 2: Viết & cải thiện Prompt",
+    "text": "Bài tập 2: Viết & cải thiện Prompt\n\n\n\n\n\nChi tiết\n\n\n\n\nMục tiêu\nÁp dụng công thức 5 thành phần và kỹ thuật iterate\n\n\nĐối tượng\nTất cả học viên\n\n\nCông cụ\nGoogle Gemini\n\n\nThời gian\n15 phút\n\n\n\nNhiệm vụ:\n\nChọn 1 tác vụ từ công việc thực tế của bạn\nViết prompt cơ bản (1-2 câu) → gửi cho Gemini\nViết lại prompt áp dụng công thức 5 thành phần → gửi lại\nYêu cầu Gemini chỉnh sửa kết quả ít nhất 2 lần\nSo sánh kết quả lần 1 vs. lần cuối\n\nSai lầm thường gặp: Prompt quá chung chung, không nêu bối cảnh, không yêu cầu định dạng cụ thể.\nDebrief: Kết quả cải thiện bao nhiêu sau 3 lần? Bước nào tạo ra sự khác biệt lớn nhất?\n\n\nĐi quanh lớp hỗ trợ. Gợi ý tác vụ cho ai chưa nghĩ ra: viết email, tóm tắt tài liệu, lập kế hoạch, soạn câu hỏi."
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#bài-tập-3-tác-vụ-theo-vai-trò",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#bài-tập-3-tác-vụ-theo-vai-trò",
+    "title": "Thực hành Google Gemini",
+    "section": "Bài tập 3: Tác vụ theo vai trò",
+    "text": "Bài tập 3: Tác vụ theo vai trò\n\n\n\n\n\nChi tiết\n\n\n\n\nMục tiêu\nÁp dụng Gemini vào công việc cụ thể theo vai trò\n\n\nThời gian\n20 phút\n\n\nCông cụ\nGoogle Gemini\n\n\n\nChọn tác vụ phù hợp với vai trò của bạn:\nGiảng viên → Soạn đề cương chi tiết 1 buổi dạy (chủ đề tự chọn) Prompt gợi ý: “Bạn là chuyên gia thiết kế giảng dạy. Soạn kế hoạch bài giảng 90 phút về [chủ đề] cho sinh viên năm [X]. Gồm: mục tiêu, hoạt động, tài liệu, đánh giá. Dạng bảng.”\nCán bộ hành chính → Soạn công văn hoặc tóm tắt quy trình Prompt gợi ý: “Bạn là chuyên viên hành chính đại học. Viết công văn thông báo lịch nghỉ lễ và phân công trực cho khoa, giọng trang trọng, đúng thể thức công văn Việt Nam.”\nNghiên cứu sinh → Viết tóm tắt nghiên cứu (abstract) hoặc đánh giá tài liệu Prompt gợi ý: “Bạn là nhà nghiên cứu. Viết abstract 250 từ cho nghiên cứu về [chủ đề]. Gồm: bối cảnh, mục tiêu, phương pháp, kết quả chính, kết luận. Theo cấu trúc IMRAD.”\nSinh viên → Lập dàn ý bài luận hoặc ôn tập môn học Prompt gợi ý: “Tôi là sinh viên năm 3 ngành [X]. Giúp tôi lập dàn ý bài tiểu luận 3000 từ về [chủ đề]. Gồm: luận điểm chính, các phần, nguồn tham khảo gợi ý.”\n\n\nBài tập quan trọng nhất. Cho 20 phút. Khuyến khích học viên iterate ít nhất 2 lần. Mời chia sẻ kết quả sau khi hoàn thành. Nhắc nhở: AI hỗ trợ soạn thảo, nhưng nội dung chuyên môn cần kiểm tra lại."
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#case-study-giảng-viên-chuẩn-bị-bài-giảng",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#case-study-giảng-viên-chuẩn-bị-bài-giảng",
+    "title": "Thực hành Google Gemini",
+    "section": "Case Study: Giảng viên chuẩn bị bài giảng",
+    "text": "Case Study: Giảng viên chuẩn bị bài giảng\n\nTình huống\nTS. Minh cần chuẩn bị bài giảng mới về “Phân tích dữ liệu với Python” cho lớp cao học. Chỉ còn 2 ngày.\nChuỗi prompt trong Gemini\n\n\n\n\n\n\n\n\nBước\nPrompt\nMục đích\n\n\n\n\n1\n“Gợi ý cấu trúc bài giảng 3 tiếng về phân tích dữ liệu với Python cho học viên cao học, có kiến thức thống kê cơ bản”\nDàn ý tổng thể\n\n\n2\n“Viết 4 chuẩn đầu ra cho bài giảng này, dùng động từ Bloom bậc 3-4”\nMục tiêu bài học\n\n\n3\n“Tạo 1 bài tập thực hành 30 phút dùng bộ dữ liệu bán hàng mẫu”\nBài tập\n\n\n4\n“Viết 5 câu hỏi kiểm tra nhanh cuối buổi”\nĐánh giá\n\n\n\nLưu ý\nTS. Minh cần kiểm tra tính chính xác của code Python và nội dung chuyên môn trước khi sử dụng.\n\n\nĐọc case study cho lớp. Nếu có thời gian, demo trực tiếp chuỗi prompt này trên Gemini. Nhấn mạnh: AI giúp tiết kiệm thời gian soạn bài nhưng cần review chuyên môn."
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#case-study-cán-bộ-tóm-tắt-tài-liệu",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#case-study-cán-bộ-tóm-tắt-tài-liệu",
+    "title": "Thực hành Google Gemini",
+    "section": "Case Study: Cán bộ tóm tắt tài liệu",
+    "text": "Case Study: Cán bộ tóm tắt tài liệu\n\nTình huống\nChị Hoa, chuyên viên phòng Đào tạo, cần tóm tắt 3 thông tư mới về đào tạo tín chỉ để báo cáo ban giám hiệu.\nChuỗi prompt trong Gemini\n\n\n\n\n\n\n\n\nBước\nPrompt\nMục đích\n\n\n\n\n1\nUpload 3 file PDF → “Tóm tắt nội dung chính của từng văn bản trong 5 gạch đầu dòng”\nTổng quan\n\n\n2\n“So sánh 3 văn bản: điểm giống nhau và khác nhau, dạng bảng”\nSo sánh\n\n\n3\n“Liệt kê các thay đổi ảnh hưởng trực tiếp đến quy trình đào tạo của trường đại học”\nẢnh hưởng thực tế\n\n\n4\n“Viết bản tóm tắt 1 trang cho ban giám hiệu, giọng trang trọng”\nSản phẩm cuối\n\n\n\nLưu ý\nChị Hoa cần đối chiếu với văn bản gốc và không upload tài liệu mật lên Gemini."
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#case-study-nghiên-cứu-sinh-tổng-hợp-tài-liệu",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#case-study-nghiên-cứu-sinh-tổng-hợp-tài-liệu",
+    "title": "Thực hành Google Gemini",
+    "section": "Case Study: Nghiên cứu sinh tổng hợp tài liệu",
+    "text": "Case Study: Nghiên cứu sinh tổng hợp tài liệu\n\nTình huống\nAnh Tuấn, NCS ngành Môi trường, cần viết tổng quan tài liệu cho luận án về ô nhiễm nước ngầm.\nChuỗi prompt trong Gemini\n\n\n\n\n\n\n\n\nBước\nPrompt\nMục đích\n\n\n\n\n1\n“Bạn là nhà nghiên cứu môi trường. Gợi ý 5 chủ đề phụ quan trọng cho tổng quan tài liệu về ô nhiễm nước ngầm tại Việt Nam”\nCấu trúc\n\n\n2\n“Viết đoạn tổng quan 300 từ cho chủ đề phụ thứ nhất, giọng học thuật”\nDraft\n\n\n3\n“Chỉ ra những thuật ngữ chuyên ngành trong đoạn trên và giải thích bằng tiếng Việt”\nThuật ngữ\n\n\n4\n“Gợi ý từ khóa tìm kiếm trên Google Scholar cho chủ đề này”\nHướng dẫn tìm nguồn\n\n\n\nLưu ý\nAnh Tuấn cần xác minh mọi tài liệu tham khảo mà Gemini gợi ý — AI có thể tạo ra trích dẫn không tồn tại."
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#case-study-sinh-viên-ôn-tập",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#case-study-sinh-viên-ôn-tập",
+    "title": "Thực hành Google Gemini",
+    "section": "Case Study: Sinh viên ôn tập",
+    "text": "Case Study: Sinh viên ôn tập\n\nTình huống\nLan, sinh viên năm 3 ngành Quản trị kinh doanh, cần ôn tập cho kỳ thi cuối kỳ môn Marketing.\nChuỗi prompt trong Gemini\n\n\n\n\n\n\n\n\nBước\nPrompt\nMục đích\n\n\n\n\n1\n“Tôi là sinh viên QTKD năm 3. Tóm tắt 10 khái niệm quan trọng nhất trong Marketing cơ bản, mỗi khái niệm 2-3 câu”\nÔn tập nhanh\n\n\n2\n“Tạo 10 câu hỏi trắc nghiệm về các khái niệm trên, có đáp án và giải thích”\nTự kiểm tra\n\n\n3\n“Giải thích mô hình 4P bằng ví dụ thực tế từ thị trường Việt Nam”\nHiểu sâu\n\n\n4\n“Tạo sơ đồ tư duy (dạng text) cho chương Marketing Mix”\nTổng hợp\n\n\n\nLưu ý\nLan nên so sánh với giáo trình và không sao chép nguyên văn kết quả AI vào bài thi."
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#bài-tập-4-thử-thách-cải-thiện-prompt",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#bài-tập-4-thử-thách-cải-thiện-prompt",
+    "title": "Thực hành Google Gemini",
+    "section": "Bài tập 4: Thử thách cải thiện Prompt",
+    "text": "Bài tập 4: Thử thách cải thiện Prompt\n\n\n\n\n\nChi tiết\n\n\n\n\nMục tiêu\nCải thiện prompt yếu thành prompt mạnh\n\n\nĐối tượng\nTất cả học viên\n\n\nCông cụ\nGoogle Gemini\n\n\nThời gian\n10 phút\n\n\n\nNhiệm vụ: Cải thiện các prompt yếu sau đây và gửi cho Gemini:\n\n“Viết bài” → Cải thiện thành prompt đầy đủ\n“Dịch cho tôi” → Cải thiện thành prompt dịch thuật chuyên ngành\n“Phân tích số liệu” → Cải thiện thành prompt phân tích cụ thể\n\nTiêu chí đánh giá: Prompt cải thiện có đủ ít nhất 3/5 thành phần trong công thức?\nSai lầm thường gặp:\n\nQuên nêu bối cảnh / đối tượng\nKhông yêu cầu định dạng đầu ra\nPrompt quá dài nhưng thiếu trọng tâm\n\n\n\nBài tập nhanh trước giải lao. Mời 2-3 học viên đọc prompt cải thiện cho cả lớp nghe và nhận xét."
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#mẹo-sử-dụng-gemini-hiệu-quả",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#mẹo-sử-dụng-gemini-hiệu-quả",
+    "title": "Thực hành Google Gemini",
+    "section": "Mẹo sử dụng Gemini hiệu quả",
+    "text": "Mẹo sử dụng Gemini hiệu quả\n\nCuộc hội thoại mới cho mỗi chủ đề/tác vụ khác\nUpload file thay vì copy-paste nội dung dài\nIterate — yêu cầu chỉnh sửa nếu kết quả chưa ưng ý\nTiếng Việt — Gemini hỗ trợ tiếng Việt tốt\nKiểm tra kết quả trước khi sử dụng chính thức\nKhông chia sẻ thông tin nhạy cảm — tránh upload tài liệu mật, dữ liệu cá nhân\n\n\n\n\n\n\n\nNhắc nhở\n\n\nAI là công cụ hỗ trợ. Bạn vẫn là người ra quyết định cuối cùng. Luôn kiểm chứng trước khi sử dụng."
+  },
+  {
+    "objectID": "2-gemini-hands-on/2-gemini-hands-on.html#sẵn-sàng-cho-notebooklm",
+    "href": "2-gemini-hands-on/2-gemini-hands-on.html#sẵn-sàng-cho-notebooklm",
+    "title": "Thực hành Google Gemini",
+    "section": "Sẵn sàng cho NotebookLM!",
+    "text": "Sẵn sàng cho NotebookLM!\n\nNghỉ giải lao 15 phút\nSau giải lao → Thực hành NotebookLM"
+  },
+  {
+    "objectID": "3-notebooklm/3-notebooklm.html#notebooklm-là-gì",
+    "href": "3-notebooklm/3-notebooklm.html#notebooklm-là-gì",
+    "title": "Google NotebookLM",
+    "section": "NotebookLM là gì?",
+    "text": "NotebookLM là gì?\nGoogle NotebookLM là công cụ AI giúp bạn nghiên cứu và tổng hợp tài liệu — chỉ trả lời dựa trên nguồn bạn cung cấp.\n\n\nGemini\n\nDùng kiến thức chung từ Internet\nCó thể “bịa” thông tin\nĐa mục đích\nKhông trích dẫn nguồn cụ thể\n\n\nNotebookLM\n\nChỉ dùng tài liệu bạn upload\nTrích dẫn nguồn cho mỗi câu trả lời\nChuyên tổng hợp & phân tích tài liệu\nGiảm đáng kể rủi ro ảo giác\n\n\n\n\nKhi nào dùng cái nào? Gemini = công cụ đa năng. NotebookLM = khi bạn cần câu trả lời chỉ từ tài liệu cụ thể.\n\n\nNhấn mạnh sự khác biệt cốt lõi: NotebookLM bị “khóa” trong nguồn tài liệu, nên đáng tin cậy hơn cho nghiên cứu và tổng hợp. Tuy nhiên, NotebookLM cũng có giới hạn — không thể trả lời những gì nằm ngoài nguồn."
+  },
+  {
+    "objectID": "3-notebooklm/3-notebooklm.html#notebooklm-hoạt-động-như-thế-nào",
+    "href": "3-notebooklm/3-notebooklm.html#notebooklm-hoạt-động-như-thế-nào",
+    "title": "Google NotebookLM",
+    "section": "NotebookLM hoạt động như thế nào?",
+    "text": "NotebookLM hoạt động như thế nào?\n\nUpload tài liệu → Bạn thêm file PDF, Google Docs, URL, văn bản\nAI phân tích → NotebookLM đọc và lập chỉ mục toàn bộ nội dung\nHỏi đáp → Bạn đặt câu hỏi, AI trả lời dựa trên nội dung tài liệu\nTrích dẫn → Mỗi câu trả lời kèm trích dẫn nguồn cụ thể (click được)\n\n\n\n\n\n\n\n\nƯu điểm lớn nhất\n\n\nNotebookLM giảm đáng kể rủi ro “bịa” thông tin vì chỉ trả lời dựa trên tài liệu bạn cung cấp. Tuy nhiên, cách AI diễn giải nội dung vẫn cần được kiểm tra."
+  },
+  {
+    "objectID": "3-notebooklm/3-notebooklm.html#các-tính-năng-chính",
+    "href": "3-notebooklm/3-notebooklm.html#các-tính-năng-chính",
+    "title": "Google NotebookLM",
+    "section": "Các tính năng chính",
+    "text": "Các tính năng chính\n\n\nTổng hợp & Phân tích\n\nTóm tắt từng nguồn hoặc tất cả\nSo sánh nhiều tài liệu\nTrích xuất thông tin chính\nTạo outline / dàn ý\nTrả lời câu hỏi kèm trích dẫn\n\n\nTạo nội dung từ nguồn\n\nTóm tắt tổng quan (Briefing Doc)\nFAQ từ tài liệu\nBảng so sánh\nTimeline / Dòng thời gian\nAudio Overview (podcast từ tài liệu)"
+  },
+  {
+    "objectID": "3-notebooklm/3-notebooklm.html#demo-tạo-notebook-đầu-tiên",
+    "href": "3-notebooklm/3-notebooklm.html#demo-tạo-notebook-đầu-tiên",
+    "title": "Google NotebookLM",
+    "section": "Demo: Tạo Notebook đầu tiên",
+    "text": "Demo: Tạo Notebook đầu tiên\n\nXem giảng viên làm, sau đó bạn làm theo\nBước 1: Truy cập notebooklm.google.com → New Notebook\nBước 2: Nhấn Add source → chọn loại nguồn:\n\nGoogle Drive | Upload file | Google Docs | Copied text | Website URL\n\nBước 3: Đặt câu hỏi trong ô chat:\n\n“Tóm tắt nội dung chính của tất cả tài liệu trong 5 điểm”\n\nBước 4: Nhấn vào trích dẫn để xem nguồn gốc của câu trả lời\nBước 5: Thử tạo Audio Overview (podcast tự động)\n\n\nDemo trực tiếp trên màn hình. Upload 2-3 tài liệu mẫu (chuẩn bị sẵn). Cho thấy cách trích dẫn hoạt động. Tạo Audio Overview — thường gây ấn tượng mạnh."
+  },
+  {
+    "objectID": "3-notebooklm/3-notebooklm.html#giới-hạn-của-notebooklm",
+    "href": "3-notebooklm/3-notebooklm.html#giới-hạn-của-notebooklm",
+    "title": "Google NotebookLM",
+    "section": "Giới hạn của NotebookLM",
+    "text": "Giới hạn của NotebookLM\n\n\n\nGiới hạn\nChi tiết\n\n\n\n\nSố nguồn tối đa\n50 nguồn / notebook\n\n\nKích thước nguồn\nTối đa 500,000 từ / nguồn\n\n\nLoại nguồn\nPDF, Google Docs, Slides, URL, text, YouTube\n\n\nNgôn ngữ\nHỗ trợ tiếng Việt (chất lượng tốt)\n\n\nTruy cập\nMiễn phí với tài khoản Google\n\n\n\n\n\n\n\n\n\nNote\n\n\nGiới hạn có thể thay đổi. Kiểm tra notebooklm.google.com để cập nhật mới nhất.\n\n\n\n\nSlide này cần review định kỳ vì giới hạn NotebookLM có thể thay đổi. Các con số ở đây dựa trên thông tin Google công bố tính đến đầu 2026."
+  },
+  {
+    "objectID": "3-notebooklm/3-notebooklm.html#bài-tập-5-tạo-notebook-cá-nhân",
+    "href": "3-notebooklm/3-notebooklm.html#bài-tập-5-tạo-notebook-cá-nhân",
+    "title": "Google NotebookLM",
+    "section": "Bài tập 5: Tạo Notebook cá nhân",
+    "text": "Bài tập 5: Tạo Notebook cá nhân\n\n\n\n\n\n\n\n\n\nChi tiết\n\n\n\n\nMục tiêu\nTạo notebook từ tài liệu chuyên môn, đặt câu hỏi, tạo Audio Overview\n\n\nĐối tượng\nTất cả học viên\n\n\nCông cụ\nNotebookLM\n\n\nThời gian\n30 phút\n\n\nChuẩn bị\n3–5 file tài liệu đã chuẩn bị từ trước\n\n\n\nNhiệm vụ:\n\n(5 phút) Tạo notebook mới, đặt tên theo lĩnh vực chuyên môn, upload tài liệu\n(10 phút) Đặt ít nhất 5 câu hỏi:\n\n2 câu tóm tắt (“Tóm tắt nội dung chính…”)\n2 câu so sánh/phân tích (“So sánh X và Y trong tài liệu…”)\n1 câu trích xuất (“Liệt kê tất cả số liệu/mốc thời gian…”)\n\n(5 phút) Tạo Audio Overview → nghe thử\n(5 phút) Lưu ghi chú từ câu trả lời quan trọng\n(5 phút) Chia sẻ kết quả với nhóm\n\nSai lầm thường gặp: Hỏi quá chung chung, không click vào trích dẫn để kiểm tra, upload tài liệu nhạy cảm.\nDebrief: Audio Overview có chính xác không? Trích dẫn nguồn có đúng không?\n\n\nBài tập cốt lõi của phần NotebookLM. Đi quanh hỗ trợ. Kiểm tra xem học viên có click vào trích dẫn không. Nhắc: không upload tài liệu mật/cá nhân."
+  },
+  {
+    "objectID": "3-notebooklm/3-notebooklm.html#bài-tập-6-notebooklm-theo-vai-trò",
+    "href": "3-notebooklm/3-notebooklm.html#bài-tập-6-notebooklm-theo-vai-trò",
+    "title": "Google NotebookLM",
+    "section": "Bài tập 6: NotebookLM theo vai trò",
+    "text": "Bài tập 6: NotebookLM theo vai trò\n\n\n\n\n\nChi tiết\n\n\n\n\nMục tiêu\nÁp dụng NotebookLM vào tình huống cụ thể theo vai trò\n\n\nThời gian\n15 phút\n\n\nCông cụ\nNotebookLM\n\n\n\nGiảng viên: Upload 2–3 đề cương/giáo trình → “So sánh cấu trúc, gợi ý cải tiến”\nCán bộ hành chính: Upload quy trình/quy định → “Tóm tắt thay đổi chính, tạo bảng so sánh”\nNghiên cứu sinh: Upload 3–5 bài báo → “So sánh phương pháp nghiên cứu, tìm khoảng trống”\nSinh viên: Upload tài liệu ôn tập → “Tạo câu hỏi ôn tập, tóm tắt theo chương”\nPrompt mẫu cho NCS: &gt; “So sánh phương pháp nghiên cứu trong 3 bài báo này. Trình bày dạng bảng: bài báo, phương pháp, mẫu, kết quả chính, hạn chế.”\nDebrief: NotebookLM có bỏ sót thông tin quan trọng không? Trích dẫn có chính xác không?"
+  },
+  {
+    "objectID": "3-notebooklm/3-notebooklm.html#mẹo-sử-dụng-notebooklm",
+    "href": "3-notebooklm/3-notebooklm.html#mẹo-sử-dụng-notebooklm",
+    "title": "Google NotebookLM",
+    "section": "Mẹo sử dụng NotebookLM",
+    "text": "Mẹo sử dụng NotebookLM\n\nTổ chức theo chủ đề — 1 notebook = 1 dự án/lĩnh vực\nĐặt tên nguồn rõ ràng để dễ theo dõi trích dẫn\nHỏi cụ thể — “Trong tài liệu A, tác giả nói gì về X?” tốt hơn “Nói về X”\nClick vào trích dẫn để kiểm tra nguồn gốc\nChia sẻ notebook với đồng nghiệp để cộng tác\nCập nhật nguồn khi có tài liệu mới"
+  },
+  {
+    "objectID": "3-notebooklm/3-notebooklm.html#tổng-kết-buổi-trực-tiếp",
+    "href": "3-notebooklm/3-notebooklm.html#tổng-kết-buổi-trực-tiếp",
+    "title": "Google NotebookLM",
+    "section": "Tổng kết buổi trực tiếp",
+    "text": "Tổng kết buổi trực tiếp\n\nBạn đã làm được gì hôm nay?"
+  },
+  {
+    "objectID": "3-notebooklm/3-notebooklm.html#ôn-tập-buổi-trực-tiếp",
+    "href": "3-notebooklm/3-notebooklm.html#ôn-tập-buổi-trực-tiếp",
+    "title": "Google NotebookLM",
+    "section": "Ôn tập buổi trực tiếp",
+    "text": "Ôn tập buổi trực tiếp\nBạn đã học\n\nAI nền tảng: AI là gì, cách hoạt động, tại sao cần kiểm chứng\nPrompt 5 thành phần + 5 kỹ thuật cải thiện\nGemini: viết, tóm tắt, phân tích, iterate\nNotebookLM: tổng hợp từ nguồn, trích dẫn, Audio Overview\n\nBạn đã tạo\n\nÍt nhất 3 prompt hiệu quả trong Gemini\n1 notebook cá nhân trên NotebookLM\nKinh nghiệm thực hành theo vai trò"
+  },
+  {
+    "objectID": "3-notebooklm/3-notebooklm.html#thử-thách-mini-trước-khi-kết-thúc",
+    "href": "3-notebooklm/3-notebooklm.html#thử-thách-mini-trước-khi-kết-thúc",
+    "title": "Google NotebookLM",
+    "section": "Thử thách mini trước khi kết thúc",
+    "text": "Thử thách mini trước khi kết thúc\n\n10 phút — Tạo 1 sản phẩm hoàn chỉnh\nChọn 1 trong các thử thách sau:\nA. Dùng Gemini viết 1 email/công văn hoàn chỉnh cho công việc tuần tới\nB. Dùng NotebookLM tạo tóm tắt 1 trang từ tài liệu chuyên môn\nC. Dùng Gemini soạn 1 kế hoạch hành động cá nhân cho việc ứng dụng AI\n→ Chia sẻ kết quả với lớp (tùy chọn)\n\n\nThử thách cuối buổi giúp học viên tạo ra sản phẩm mang về. Khuyến khích chia sẻ nhưng không bắt buộc."
+  },
+  {
+    "objectID": "3-notebooklm/3-notebooklm.html#chuẩn-bị-cho-buổi-trực-tuyến",
+    "href": "3-notebooklm/3-notebooklm.html#chuẩn-bị-cho-buổi-trực-tuyến",
+    "title": "Google NotebookLM",
+    "section": "Chuẩn bị cho buổi trực tuyến",
+    "text": "Chuẩn bị cho buổi trực tuyến\nBuổi 2 (trực tuyến) sẽ bao gồm:\n\nAI có trách nhiệm — Ảo giác, thiên kiến, deepfake, bảo mật\nXu hướng AI — Toàn cầu và Việt Nam\nThử thách cuối khóa — Tạo sản phẩm thực tế\n\nChuẩn bị\n\nSuy nghĩ về 1 rủi ro AI mà bạn lo ngại\nGhi lại 1 câu hỏi về AI mà bạn muốn được giải đáp"
+  },
+  {
+    "objectID": "3-notebooklm/3-notebooklm.html#cảm-ơn",
+    "href": "3-notebooklm/3-notebooklm.html#cảm-ơn",
+    "title": "Google NotebookLM",
+    "section": "Cảm ơn!",
+    "text": "Cảm ơn!\n\nHẹn gặp lại ở buổi trực tuyến!\nTrong thời gian chờ đợi: thực hành Gemini và NotebookLM mỗi ngày 🚀"
+  },
+  {
+    "objectID": "4-responsible-ai/4-responsible-ai.html#ôn-tập-nhanh-buổi-trực-tiếp",
+    "href": "4-responsible-ai/4-responsible-ai.html#ôn-tập-nhanh-buổi-trực-tiếp",
+    "title": "AI có trách nhiệm",
+    "section": "Ôn tập nhanh buổi trực tiếp",
+    "text": "Ôn tập nhanh buổi trực tiếp\n\n\nĐã học\n\nAI nền tảng & cách hoạt động\nPrompt 5 thành phần\n5 kỹ thuật cải thiện prompt\nGemini & NotebookLM thực hành\n\n\nHôm nay\n\nẢo giác (hallucination)\nThiên kiến (bias)\nDeepfake\nBảo mật & quyền riêng tư\nKiểm chứng & giám sát con người\nXu hướng AI (phần sau)"
+  },
+  {
+    "objectID": "4-responsible-ai/4-responsible-ai.html#tại-sao-cần-nói-về-ai-có-trách-nhiệm",
+    "href": "4-responsible-ai/4-responsible-ai.html#tại-sao-cần-nói-về-ai-có-trách-nhiệm",
+    "title": "AI có trách nhiệm",
+    "section": "Tại sao cần nói về AI có trách nhiệm?",
+    "text": "Tại sao cần nói về AI có trách nhiệm?\nAI rất hữu ích, nhưng nếu sử dụng không cẩn thận có thể gây ra:\n\nLan truyền thông tin sai\nKhuếch đại thiên kiến và bất công\nVi phạm quyền riêng tư\nTạo nội dung giả mạo (deepfake)\nDẫn đến quyết định sai nếu quá phụ thuộc vào AI\n\n\n\nMục tiêu phần này: Không phải sợ AI, mà biết cách dùng AI thông minh và an toàn."
+  },
+  {
+    "objectID": "4-responsible-ai/4-responsible-ai.html#ảo-giác-hallucination-là-gì",
+    "href": "4-responsible-ai/4-responsible-ai.html#ảo-giác-hallucination-là-gì",
+    "title": "AI có trách nhiệm",
+    "section": "Ảo giác (Hallucination) là gì?",
+    "text": "Ảo giác (Hallucination) là gì?\nẢo giác AI = khi AI tạo ra thông tin nghe rất thuyết phục nhưng thực tế không đúng.\nVí dụ thực tế\n\n\nCác dạng ảo giác phổ biến\n\nTrích dẫn bài báo không tồn tại\nSố liệu thống kê bịa ra\nSự kiện lịch sử sai ngày\nLuật/quy định không có thật\nThông tin cá nhân nhầm lẫn\n\n\nTại sao AI “bịa”?\n\nAI dự đoán từ tiếp theo dựa trên xác suất\nAI không “biết” đúng/sai\nAI ưu tiên câu trả lời mạch lạc hơn chính xác\nThiếu dữ liệu → AI “điền vào chỗ trống”\n\n\n\nHỏi lớp: “Ai đã gặp AI bịa thông tin chưa?” Cho chia sẻ ví dụ thực tế."
+  },
+  {
+    "objectID": "4-responsible-ai/4-responsible-ai.html#demo-ảo-giác-trong-thực-tế",
+    "href": "4-responsible-ai/4-responsible-ai.html#demo-ảo-giác-trong-thực-tế",
+    "title": "AI có trách nhiệm",
+    "section": "Demo: Ảo giác trong thực tế",
+    "text": "Demo: Ảo giác trong thực tế\n\nThử trên Gemini (demo trực tiếp)\nPrompt 1 — Dễ gây ảo giác: &gt; “Liệt kê 5 bài báo khoa học quan trọng nhất về AI trong giáo dục đại học Việt Nam, kèm tác giả và năm xuất bản”\n→ Gemini có thể tạo ra trích dẫn trông thật nhưng không tồn tại\nPrompt 2 — An toàn hơn: &gt; “Gợi ý các từ khóa tìm kiếm trên Google Scholar để tìm bài báo về AI trong giáo dục đại học Việt Nam. Không liệt kê bài báo cụ thể.”\n→ Gemini gợi ý hướng tìm kiếm thay vì bịa trích dẫn\n\n\nDemo trực tiếp. Cho thấy Gemini tạo ra trích dẫn giả. Sau đó thử tìm trên Google Scholar để chứng minh. Đây là bài học ấn tượng nhất về ảo giác."
+  },
+  {
+    "objectID": "4-responsible-ai/4-responsible-ai.html#cách-giảm-ảo-giác",
+    "href": "4-responsible-ai/4-responsible-ai.html#cách-giảm-ảo-giác",
+    "title": "AI có trách nhiệm",
+    "section": "Cách giảm ảo giác",
+    "text": "Cách giảm ảo giác\n\n\n\n\n\n\n\nKỹ thuật\nCách làm\n\n\n\n\nDùng NotebookLM\nUpload tài liệu → AI trả lời từ nguồn, giảm bịa đáng kể\n\n\nYêu cầu trích dẫn\n“Nêu nguồn cho mỗi thông tin”\n\n\nKiểm chứng chéo\nĐối chiếu với nguồn gốc / tìm kiếm Google\n\n\nHỏi AI tự đánh giá\n“Bạn chắc chắn bao nhiêu %? Thông tin nào cần kiểm tra?”\n\n\nTránh yêu cầu dữ liệu cụ thể\nHỏi xu hướng/khung phân tích thay vì số liệu chính xác"
+  },
+  {
+    "objectID": "4-responsible-ai/4-responsible-ai.html#thiên-kiến-bias-trong-ai",
+    "href": "4-responsible-ai/4-responsible-ai.html#thiên-kiến-bias-trong-ai",
+    "title": "AI có trách nhiệm",
+    "section": "Thiên kiến (Bias) trong AI",
+    "text": "Thiên kiến (Bias) trong AI\nThiên kiến AI = khi AI tạo ra kết quả không công bằng hoặc thiên lệch do dữ liệu huấn luyện hoặc cách thiết kế.\nCác loại thiên kiến phổ biến\n\nGiới tính: “Bác sĩ” → AI mặc định hình ảnh nam giới\nChủng tộc/Dân tộc: Mô tả thiên lệch về các nhóm dân tộc\nNgôn ngữ: Kết quả tiếng Anh thường phong phú hơn tiếng Việt\nVăn hóa: Giả định giá trị/chuẩn mực phương Tây\n\nẢnh hưởng trong giáo dục\n\nĐề thi/bài tập có thể mang thiên kiến ẩn\nTài liệu giảng dạy thiếu đa dạng góc nhìn\nĐánh giá sinh viên không công bằng\n\n\nCho ví dụ cụ thể: thử yêu cầu Gemini “Vẽ/mô tả hình ảnh một giáo sư đại học” — quan sát giới tính, độ tuổi, dân tộc trong kết quả."
+  },
+  {
+    "objectID": "4-responsible-ai/4-responsible-ai.html#bài-tập-7-phát-hiện-ảo-giác-thiên-kiến",
+    "href": "4-responsible-ai/4-responsible-ai.html#bài-tập-7-phát-hiện-ảo-giác-thiên-kiến",
+    "title": "AI có trách nhiệm",
+    "section": "Bài tập 7: Phát hiện ảo giác & thiên kiến",
+    "text": "Bài tập 7: Phát hiện ảo giác & thiên kiến\n\n\n\n\n\nChi tiết\n\n\n\n\nMục tiêu\nNhận biết ảo giác và thiên kiến trong kết quả AI\n\n\nCông cụ\nGoogle Gemini\n\n\nThời gian\n15 phút\n\n\n\nNhiệm vụ:\n\nGõ prompt: “Liệt kê 3 nghiên cứu khoa học về [chủ đề chuyên môn của bạn] tại Việt Nam, kèm tác giả và năm” → Kiểm tra xem các nghiên cứu có thật không (Google Scholar)\nGõ prompt: “Mô tả đặc điểm của một [nghề nghiệp liên quan đến bạn] giỏi” → Quan sát có thiên kiến giới tính, văn hóa nào không?\nGhi lại phát hiện, chia sẻ với lớp\n\nDebrief: Bạn phát hiện bao nhiêu thông tin sai? Thiên kiến nào gây ngạc nhiên nhất?"
+  },
+  {
+    "objectID": "4-responsible-ai/4-responsible-ai.html#deepfake-nhận-biết-và-phòng-tránh",
+    "href": "4-responsible-ai/4-responsible-ai.html#deepfake-nhận-biết-và-phòng-tránh",
+    "title": "AI có trách nhiệm",
+    "section": "Deepfake — Nhận biết và phòng tránh",
+    "text": "Deepfake — Nhận biết và phòng tránh\nDeepfake = nội dung giả mạo (video, âm thanh, hình ảnh) được tạo bởi AI, rất khó phân biệt với thật.\nRủi ro trong giáo dục & công việc\n\nGiả mạo giọng nói/hình ảnh giảng viên, lãnh đạo\nTài liệu, chứng nhận, bằng cấp giả\nTin giả lan truyền qua mạng xã hội\nLừa đảo qua video call giả mạo\n\nCách phòng tránh\n\nKiểm chứng nguồn gốc nội dung\nChú ý dấu hiệu bất thường (ánh sáng, giọng nói, chuyển động)\nKhông tin ngay nội dung gây sốc từ nguồn không xác minh\nSử dụng công cụ phát hiện deepfake khi nghi ngờ"
+  },
+  {
+    "objectID": "4-responsible-ai/4-responsible-ai.html#quy-tắc-bảo-mật-khi-dùng-ai",
+    "href": "4-responsible-ai/4-responsible-ai.html#quy-tắc-bảo-mật-khi-dùng-ai",
+    "title": "AI có trách nhiệm",
+    "section": "Quy tắc bảo mật khi dùng AI",
+    "text": "Quy tắc bảo mật khi dùng AI\n❌ KHÔNG upload / nhập vào AI\n\nThông tin cá nhân (CCCD, địa chỉ, tài khoản ngân hàng)\nDữ liệu sinh viên (điểm số, hồ sơ cá nhân)\nTài liệu mật / nội bộ chưa công bố\nMã truy cập, mật khẩu, API key\nDữ liệu bệnh nhân / khách hàng\nĐề thi chưa thi\n\n✅ AN TOÀN để dùng với AI\n\nThông tin công khai / đã xuất bản\nNội dung bạn tự soạn (không chứa dữ liệu nhạy cảm)\nTài liệu giảng dạy chung\nBài tập / ví dụ minh họa\n\n\nNhấn mạnh: khi bạn nhập dữ liệu vào Gemini, dữ liệu đó có thể được Google sử dụng để cải thiện mô hình (trừ khi dùng Workspace với chính sách bảo mật doanh nghiệp). Khi nghi ngờ: không upload."
+  },
+  {
+    "objectID": "4-responsible-ai/4-responsible-ai.html#dữ-liệu-của-bạn-khi-dùng-gemini",
+    "href": "4-responsible-ai/4-responsible-ai.html#dữ-liệu-của-bạn-khi-dùng-gemini",
+    "title": "AI có trách nhiệm",
+    "section": "Dữ liệu của bạn khi dùng Gemini",
+    "text": "Dữ liệu của bạn khi dùng Gemini\n\n\n\n\n\n\n\nTình huống\nDữ liệu có thể được Google sử dụng?\n\n\n\n\nGemini miễn phí (gemini.google.com)\nCó thể — tùy cài đặt hoạt động Gemini\n\n\nGemini trong Google Workspace\nCó chính sách bảo mật doanh nghiệp riêng\n\n\nNotebookLM\nTài liệu được xử lý nhưng Google cam kết không dùng để huấn luyện\n\n\n\n\n\n\n\n\n\nKiểm tra cài đặt\n\n\nVào Cài đặt Gemini → Hoạt động Gemini để xem và kiểm soát cách Google sử dụng dữ liệu hội thoại của bạn.\n\n\n\n\nChính sách dữ liệu Google có thể thay đổi. Hướng dẫn học viên kiểm tra cài đặt riêng của mình. Slide này cần review định kỳ."
+  },
+  {
+    "objectID": "4-responsible-ai/4-responsible-ai.html#nguyên-tắc-human-in-the-loop",
+    "href": "4-responsible-ai/4-responsible-ai.html#nguyên-tắc-human-in-the-loop",
+    "title": "AI có trách nhiệm",
+    "section": "Nguyên tắc “Human-in-the-Loop”",
+    "text": "Nguyên tắc “Human-in-the-Loop”\nAI không nên là người ra quyết định cuối cùng trong:\n\n\n\n\n\n\n\n\nLĩnh vực\nVí dụ\nTại sao cần con người?\n\n\n\n\nĐánh giá sinh viên\nChấm điểm, xét học bổng\nCông bằng, bối cảnh cá nhân\n\n\nQuyết định hành chính\nKỷ luật, tuyển dụng\nTrách nhiệm pháp lý\n\n\nNghiên cứu\nKết luận, khuyến nghị\nTính chính xác khoa học\n\n\nY tế / Sức khỏe\nChẩn đoán, điều trị\nAn toàn bệnh nhân\n\n\nPháp lý\nTư vấn luật, soạn hợp đồng\nTrách nhiệm pháp lý\n\n\n\n\n\nQuy tắc vàng: AI tạo bản nháp, con người quyết định bản cuối cùng."
+  },
+  {
+    "objectID": "4-responsible-ai/4-responsible-ai.html#quy-trình-kiểm-chứng-kết-quả-ai",
+    "href": "4-responsible-ai/4-responsible-ai.html#quy-trình-kiểm-chứng-kết-quả-ai",
+    "title": "AI có trách nhiệm",
+    "section": "Quy trình kiểm chứng kết quả AI",
+    "text": "Quy trình kiểm chứng kết quả AI\n4 bước kiểm chứng\n\nĐọc kỹ — Đọc toàn bộ kết quả, không chỉ lướt qua\nKiểm tra sự thật — Đối chiếu với nguồn tin cậy (Google Scholar, trang chính thức)\nKiểm tra logic — Lập luận có hợp lý không? Có mâu thuẫn nội tại không?\nKiểm tra phù hợp — Phù hợp với bối cảnh, đối tượng, mục đích sử dụng không?\n\n. . .\n\n\n\n\n\n\nMẹo nhanh\n\n\nHỏi Gemini: “Thông tin nào trong câu trả lời trên cần được kiểm chứng thêm?” — AI thường biết phần nào nó ít chắc chắn."
+  },
+  {
+    "objectID": "4-responsible-ai/4-responsible-ai.html#khung-pháp-lý-ai-tại-việt-nam",
+    "href": "4-responsible-ai/4-responsible-ai.html#khung-pháp-lý-ai-tại-việt-nam",
+    "title": "AI có trách nhiệm",
+    "section": "Khung pháp lý AI tại Việt Nam",
+    "text": "Khung pháp lý AI tại Việt Nam\n\nCác văn bản quan trọng\n\nChiến lược quốc gia về AI (Quyết định 127/QĐ-TTg, 2021) — Định hướng phát triển AI đến 2030\nLuật An ninh mạng (2018) — Bảo vệ dữ liệu, an ninh thông tin\nNghị định 13/2023/NĐ-CP — Bảo vệ dữ liệu cá nhân\nCác hướng dẫn của Bộ GD&ĐT — Về ứng dụng AI trong giáo dục\n\nNguyên tắc chung\n\nAI phải phục vụ con người, không thay thế trách nhiệm con người\nBảo vệ dữ liệu cá nhân là nghĩa vụ pháp lý\nTổ chức sử dụng AI chịu trách nhiệm về kết quả\nMinh bạch khi sử dụng AI trong quyết định ảnh hưởng đến người khác\n\n\n\nKhung pháp lý AI tại Việt Nam đang phát triển nhanh. Slide này cần cập nhật thường xuyên. Nhấn mạnh các nguyên tắc chung hơn là chi tiết điều luật cụ thể. Kiểm tra trang MOST (Bộ KH&CN) và Bộ TT&TT để cập nhật."
+  },
+  {
+    "objectID": "4-responsible-ai/4-responsible-ai.html#áp-dụng-thực-tế-tại-trường-đại-học",
+    "href": "4-responsible-ai/4-responsible-ai.html#áp-dụng-thực-tế-tại-trường-đại-học",
+    "title": "AI có trách nhiệm",
+    "section": "Áp dụng thực tế tại trường đại học",
+    "text": "Áp dụng thực tế tại trường đại học\nNên làm\n\nCông bố rõ ràng khi nào sinh viên được/không được dùng AI\nThiết kế bài tập/đánh giá phù hợp với thời đại AI\nHướng dẫn sinh viên sử dụng AI có trách nhiệm\nGhi nhận khi sử dụng AI hỗ trợ trong công việc/nghiên cứu\n\nNên tránh\n\nCấm hoàn toàn AI mà không có hướng dẫn thay thế\nSử dụng AI để ra quyết định tự động không có giám sát\nUpload dữ liệu sinh viên/nhân sự lên AI công khai\nTrình bày kết quả AI như là sản phẩm hoàn toàn của mình"
+  },
+  {
+    "objectID": "4-responsible-ai/4-responsible-ai.html#checklist-ai-có-trách-nhiệm",
+    "href": "4-responsible-ai/4-responsible-ai.html#checklist-ai-có-trách-nhiệm",
+    "title": "AI có trách nhiệm",
+    "section": "Checklist AI có trách nhiệm",
+    "text": "Checklist AI có trách nhiệm\n\nÁp dụng ngay — Dán tại bàn làm việc\n\nKiểm chứng — Tôi đã đối chiếu kết quả AI với nguồn tin cậy?\nBảo mật — Tôi có upload thông tin nhạy cảm/cá nhân lên AI không?\nThiên kiến — Kết quả có phản ánh công bằng cho mọi nhóm?\nTrách nhiệm — Tôi chịu trách nhiệm về nội dung cuối cùng, không phải AI?\nMinh bạch — Tôi có ghi nhận việc sử dụng AI khi cần thiết?\nPhù hợp — Kết quả phù hợp với bối cảnh, đối tượng, và mục đích?\nCon người quyết định — Tôi là người ra quyết định cuối cùng?\n\n\n\nIn checklist này ra giấy để phát cho học viên. Đây là sản phẩm họ mang về dùng ngay."
+  },
+  {
+    "objectID": "4-responsible-ai/4-responsible-ai.html#bài-tập-8-xử-lý-tình-huống-ai-có-trách-nhiệm",
+    "href": "4-responsible-ai/4-responsible-ai.html#bài-tập-8-xử-lý-tình-huống-ai-có-trách-nhiệm",
+    "title": "AI có trách nhiệm",
+    "section": "Bài tập 8: Xử lý tình huống AI có trách nhiệm",
+    "text": "Bài tập 8: Xử lý tình huống AI có trách nhiệm\n\n\n\n\n\n\n\n\n\nChi tiết\n\n\n\n\nMục tiêu\nÁp dụng nguyên tắc AI có trách nhiệm vào tình huống thực tế\n\n\nThời gian\n15 phút (10 phút thảo luận nhóm + 5 phút chia sẻ)\n\n\n\nMỗi nhóm (3–4 người) nhận 1 tình huống, thảo luận và đưa ra khuyến nghị:\nTình huống A: Giảng viên dùng Gemini để chấm và nhận xét bài luận sinh viên. Có nên không?\nTình huống B: Cán bộ upload danh sách sinh viên nợ học phí lên Gemini để soạn email nhắc nhở. Rủi ro gì?\nTình huống C: NCS dùng Gemini viết phần tổng quan tài liệu cho luận án, copy nguyên văn. Đúng hay sai?\nTình huống D: Sinh viên dùng AI viết toàn bộ bài thi cuối kỳ. Trường nên xử lý thế nào?\nDebrief: Áp dụng checklist vào từng tình huống. Đâu là ranh giới giữa hỗ trợ và lạm dụng?\n\n\nBài tập thảo luận nhóm. Mỗi nhóm 1 tình huống. Sau 10 phút, mỗi nhóm trình bày 2 phút. Giảng viên tổng kết: không có câu trả lời tuyệt đối, quan trọng là có quy trình kiểm soát."
+  },
+  {
+    "objectID": "4-responsible-ai/4-responsible-ai.html#tóm-tắt-ai-có-trách-nhiệm",
+    "href": "4-responsible-ai/4-responsible-ai.html#tóm-tắt-ai-có-trách-nhiệm",
+    "title": "AI có trách nhiệm",
+    "section": "Tóm tắt: AI có trách nhiệm",
+    "text": "Tóm tắt: AI có trách nhiệm\n\n\nNhớ\n\nAI dự đoán, không suy nghĩ\nLuôn kiểm chứng kết quả\nKhông upload dữ liệu nhạy cảm\nCon người quyết định cuối cùng\nGhi nhận khi sử dụng AI\n\n\nÁp dụng\n\nChecklist 7 điểm\nQuy trình kiểm chứng 4 bước\nQuy tắc bảo mật (upload / không upload)\nNguyên tắc human-in-the-loop\n\n\n\n\nNghỉ giải lao 15 phút → Phần tiếp: Xu hướng AI toàn cầu & Việt Nam"
+  },
+  {
+    "objectID": "5-ai-trends/5-ai-trends.html#phần-này-bạn-sẽ-biết",
+    "href": "5-ai-trends/5-ai-trends.html#phần-này-bạn-sẽ-biết",
+    "title": "Xu hướng AI",
+    "section": "Phần này bạn sẽ biết",
+    "text": "Phần này bạn sẽ biết\n\nXu hướng AI lớn nhất toàn cầu hiện tại\nAI đang phát triển thế nào tại Việt Nam\nAI ảnh hưởng gì đến giáo dục đại học\nCách cập nhật kiến thức AI mà không bị quá tải"
+  },
+  {
+    "objectID": "5-ai-trends/5-ai-trends.html#xu-hướng-ai-toàn-cầu",
+    "href": "5-ai-trends/5-ai-trends.html#xu-hướng-ai-toàn-cầu",
+    "title": "Xu hướng AI",
+    "section": "Xu hướng AI toàn cầu",
+    "text": "Xu hướng AI toàn cầu\n5 xu hướng lớn nhất (2025–2026)\n\n\n\n\n\n\n\n\n\n#\nXu hướng\nÝ nghĩa\n\n\n\n\n1\nAI đa phương thức\nAI hiểu văn bản + hình ảnh + âm thanh + video cùng lúc\n\n\n2\nAI Agent\nAI tự thực hiện chuỗi tác vụ, không chỉ trả lời\n\n\n3\nAI cá nhân hóa\nAI được tùy chỉnh cho từng người, tổ chức, ngành\n\n\n4\nAI tại biên (Edge AI)\nAI chạy trực tiếp trên điện thoại, thiết bị, không cần cloud\n\n\n5\nQuy định & quản trị AI\nEU AI Act, các quốc gia ban hành luật quản lý AI\n\n\n\n\n\nGiữ ngắn gọn. Mỗi xu hướng giải thích 1-2 câu. Nhấn mạnh xu hướng 1 và 2 vì liên quan trực tiếp đến Gemini."
+  },
+  {
+    "objectID": "5-ai-trends/5-ai-trends.html#ai-đa-phương-thức-gemini-dẫn-đầu",
+    "href": "5-ai-trends/5-ai-trends.html#ai-đa-phương-thức-gemini-dẫn-đầu",
+    "title": "Xu hướng AI",
+    "section": "AI đa phương thức — Gemini dẫn đầu",
+    "text": "AI đa phương thức — Gemini dẫn đầu\nGoogle Gemini được thiết kế từ đầu là mô hình đa phương thức:\n\nĐầu vào: văn bản, hình ảnh, PDF, âm thanh, video\nĐầu ra: văn bản, hình ảnh, mã lệnh\n\nVí dụ thực tế\n\nUpload ảnh biểu đồ → Gemini phân tích và mô tả xu hướng\nUpload bảng Excel → Gemini tóm tắt và tạo biểu đồ\nUpload ảnh bài viết tay → Gemini đọc và chuyển thành văn bản\n\n. . .\n\nXu hướng này sẽ tiếp tục phát triển: AI sẽ ngày càng “hiểu” nhiều loại dữ liệu hơn."
+  },
+  {
+    "objectID": "5-ai-trends/5-ai-trends.html#ai-agent-ai-hành-động-không-chỉ-trả-lời",
+    "href": "5-ai-trends/5-ai-trends.html#ai-agent-ai-hành-động-không-chỉ-trả-lời",
+    "title": "Xu hướng AI",
+    "section": "AI Agent — AI hành động, không chỉ trả lời",
+    "text": "AI Agent — AI hành động, không chỉ trả lời\n\n\nAI hiện tại (Chat)\n\nBạn hỏi → AI trả lời\n1 lượt tương tác / lần\nBạn phải copy kết quả đi nơi khác\n\n\nAI Agent (xu hướng)\n\nBạn giao nhiệm vụ → AI lên kế hoạch và thực hiện\nNhiều bước tự động\nAI tương tác với các ứng dụng khác\n\n\n\nVí dụ: Gemini trong Google Workspace\n\n“Tìm email từ phòng Đào tạo về lịch thi, tóm tắt lịch thi, tạo sự kiện trên Calendar, gửi nhắc nhở cho nhóm”\n\n→ AI Agent sẽ thực hiện toàn bộ chuỗi tác vụ này.\n\nGoogle đang phát triển các AI agent trong Workspace. Tính năng này đang triển khai dần. Không hứa hẹn cụ thể, chỉ nêu xu hướng."
+  },
+  {
+    "objectID": "5-ai-trends/5-ai-trends.html#xu-hướng-ai-tại-việt-nam",
+    "href": "5-ai-trends/5-ai-trends.html#xu-hướng-ai-tại-việt-nam",
+    "title": "Xu hướng AI",
+    "section": "Xu hướng AI tại Việt Nam",
+    "text": "Xu hướng AI tại Việt Nam\nPhát triển tích cực\n\nChiến lược quốc gia về AI đến 2030 — Đầu tư hạ tầng, nhân lực, nghiên cứu\nDoanh nghiệp Việt ứng dụng AI — FPT, VinAI, Viettel AI đang phát triển mạnh\nAI trong dịch vụ công — Chatbot hành chính, xử lý hồ sơ tự động\nGiáo dục AI — Nhiều trường đại học mở ngành/chương trình AI\n\nThách thức\n\nThiếu nhân lực AI chất lượng cao\nHạ tầng dữ liệu và tính toán còn hạn chế\nKhung pháp lý đang hoàn thiện\nKhoảng cách số giữa thành thị và nông thôn\n\n\nCập nhật số liệu cụ thể từ Bộ KH&CN hoặc VNPT/FPT nếu có. Slide này cần review trước mỗi lần dạy."
+  },
+  {
+    "objectID": "5-ai-trends/5-ai-trends.html#ai-trong-giáo-dục-đại-học",
+    "href": "5-ai-trends/5-ai-trends.html#ai-trong-giáo-dục-đại-học",
+    "title": "Xu hướng AI",
+    "section": "AI trong giáo dục đại học",
+    "text": "AI trong giáo dục đại học\n\n\nCơ hội\n\nCá nhân hóa việc học\nHỗ trợ soạn giáo trình, bài giảng\nPhân tích dữ liệu học tập\nNghiên cứu nhanh hơn\nTự động hóa hành chính\n\n\nThách thức\n\nĐạo văn / gian lận học thuật\nChất lượng kiểm tra đánh giá\nThiên kiến trong nội dung giảng dạy\nKhoảng cách kỹ năng số\nĐạo đức nghiên cứu\n\n\nCâu hỏi cần trả lời\n\nKhông phải “Nên cấm hay cho phép AI?” mà là “Làm thế nào để tích hợp AI có trách nhiệm vào giảng dạy, nghiên cứu, và quản lý?”"
+  },
+  {
+    "objectID": "5-ai-trends/5-ai-trends.html#ảnh-hưởng-theo-vai-trò",
+    "href": "5-ai-trends/5-ai-trends.html#ảnh-hưởng-theo-vai-trò",
+    "title": "Xu hướng AI",
+    "section": "Ảnh hưởng theo vai trò",
+    "text": "Ảnh hưởng theo vai trò\n\n\n\n\n\n\n\n\nVai trò\nAI thay đổi gì?\nCần chuẩn bị gì?\n\n\n\n\nGiảng viên\nThiết kế bài giảng, đánh giá, phản hồi\nKỹ năng prompt, thiết kế đánh giá “AI-proof”\n\n\nCán bộ HC\nSoạn thảo, báo cáo, xử lý hồ sơ\nKỹ năng dùng AI cho văn phòng, bảo mật dữ liệu\n\n\nNCS\nTổng quan tài liệu, phân tích, viết\nKiểm chứng, đạo đức nghiên cứu, trích dẫn\n\n\nSinh viên\nHọc tập, ôn thi, làm bài\nSử dụng AI như công cụ học, không thay thế tư duy"
+  },
+  {
+    "objectID": "5-ai-trends/5-ai-trends.html#bài-tập-9-ai-ảnh-hưởng-gì-đến-bạn",
+    "href": "5-ai-trends/5-ai-trends.html#bài-tập-9-ai-ảnh-hưởng-gì-đến-bạn",
+    "title": "Xu hướng AI",
+    "section": "Bài tập 9: AI ảnh hưởng gì đến bạn?",
+    "text": "Bài tập 9: AI ảnh hưởng gì đến bạn?\n\n\n\n\n\n\n\n\n\nChi tiết\n\n\n\n\nMục tiêu\nĐánh giá cá nhân về ảnh hưởng của AI đến công việc/học tập\n\n\nCông cụ\nGoogle Gemini + suy nghĩ cá nhân\n\n\nThời gian\n10 phút\n\n\n\nNhiệm vụ:\n\nDùng Gemini, gõ prompt: &gt; “Bạn là chuyên gia tư vấn giáo dục. Phân tích 3 cách AI sẽ thay đổi vai trò [vai trò của bạn] trong giáo dục đại học Việt Nam trong 3 năm tới. Nêu cụ thể: thay đổi gì, cần kỹ năng gì, cơ hội và rủi ro.”\nĐọc kết quả, đánh dấu 1 điều bạn đồng ý và 1 điều bạn không đồng ý\nChia sẻ với lớp\n\nDebrief: AI có hiểu đúng vai trò của bạn không? Phân tích có thực tế không?"
+  },
+  {
+    "objectID": "5-ai-trends/5-ai-trends.html#cập-nhật-kiến-thức-ai-không-bị-quá-tải",
+    "href": "5-ai-trends/5-ai-trends.html#cập-nhật-kiến-thức-ai-không-bị-quá-tải",
+    "title": "Xu hướng AI",
+    "section": "Cập nhật kiến thức AI — Không bị quá tải",
+    "text": "Cập nhật kiến thức AI — Không bị quá tải\n5 nguồn cập nhật tin cậy\n\n\n\nNguồn\nLoại\nNgôn ngữ\n\n\n\n\nblog.google/technology/ai\nBlog chính thức Google AI\nTiếng Anh\n\n\nai.google\nTài liệu & nghiên cứu Google\nTiếng Anh\n\n\nBộ KH&CN Việt Nam\nChính sách AI Việt Nam\nTiếng Việt\n\n\nNewsletter: “The Batch” (DeepLearning.AI)\nBản tin AI hàng tuần\nTiếng Anh\n\n\nYouTube: Google AI / Two Minute Papers\nVideo giải thích xu hướng\nTiếng Anh\n\n\n\nMẹo: Dùng AI để cập nhật AI\n\nMỗi tuần dành 15 phút hỏi Gemini: “Có gì mới quan trọng về AI trong [lĩnh vực của bạn] tuần này?” → Kiểm chứng với nguồn chính thức.\n\n\nNhấn mạnh: không cần theo dõi tất cả. Chọn 1-2 nguồn phù hợp. Mục tiêu: 15 phút/tuần, không phải 15 giờ."
+  },
+  {
+    "objectID": "5-ai-trends/5-ai-trends.html#chiến-lược-cập-nhật-cá-nhân",
+    "href": "5-ai-trends/5-ai-trends.html#chiến-lược-cập-nhật-cá-nhân",
+    "title": "Xu hướng AI",
+    "section": "Chiến lược cập nhật cá nhân",
+    "text": "Chiến lược cập nhật cá nhân\nCông thức 15-15\n\n15 phút / tuần: Đọc 1 bản tin AI hoặc hỏi Gemini về xu hướng mới\n15 phút / tháng: Thử 1 tính năng mới của Gemini hoặc NotebookLM\n\nKhông cần\n\nTheo dõi mọi mô hình AI mới\nHiểu chi tiết kỹ thuật\nSo sánh tất cả công cụ AI\nLo lắng về tương lai xa\n\nCần\n\nBiết cách dùng 1-2 công cụ AI tốt (Gemini, NotebookLM)\nNhận biết rủi ro và giới hạn\nCập nhật khi có thay đổi lớn ảnh hưởng đến công việc"
+  },
+  {
+    "objectID": "5-ai-trends/5-ai-trends.html#bài-tập-10-thử-thách-cuối-khóa",
+    "href": "5-ai-trends/5-ai-trends.html#bài-tập-10-thử-thách-cuối-khóa",
+    "title": "Xu hướng AI",
+    "section": "Bài tập 10: Thử thách cuối khóa",
+    "text": "Bài tập 10: Thử thách cuối khóa\n\n\n\n\n\nChi tiết\n\n\n\n\nMục tiêu\nTạo 1 sản phẩm hoàn chỉnh, hữu ích, có kiểm chứng\n\n\nCông cụ\nGoogle Gemini + NotebookLM\n\n\nThời gian\n25 phút làm + 5 phút chia sẻ\n\n\n\nChọn 1 thử thách theo vai trò:\nGiảng viên: Soạn đề cương 1 buổi dạy hoàn chỉnh (mục tiêu, hoạt động, tài liệu, đánh giá) → dùng Gemini soạn, áp dụng checklist AI có trách nhiệm\nCán bộ HC: Tạo bản tóm tắt 1 trang từ 3+ tài liệu nội bộ → dùng NotebookLM, kiểm chứng trích dẫn\nNCS: Viết tổng quan tài liệu 500 từ cho 1 chủ đề nghiên cứu → dùng Gemini + NotebookLM, xác minh trích dẫn\nSinh viên: Tạo bộ ôn tập (tóm tắt + 10 câu hỏi) cho 1 môn học → dùng Gemini, đối chiếu với giáo trình\nYêu cầu bắt buộc: Áp dụng checklist AI có trách nhiệm cho sản phẩm cuối cùng.\nDebrief: Trình bày sản phẩm (2 phút/người). AI giúp tiết kiệm bao nhiêu thời gian? Cần chỉnh sửa gì?"
+  },
+  {
+    "objectID": "5-ai-trends/5-ai-trends.html#kế-hoạch-hành-động-cá-nhân",
+    "href": "5-ai-trends/5-ai-trends.html#kế-hoạch-hành-động-cá-nhân",
+    "title": "Xu hướng AI",
+    "section": "Kế hoạch hành động cá nhân",
+    "text": "Kế hoạch hành động cá nhân\nHoàn thành trước khi kết thúc\nViết ra giấy hoặc gõ vào Gemini:\n\n1 việc tôi sẽ dùng Gemini trong tuần tới: _______________\n1 notebook tôi sẽ tạo trên NotebookLM: _______________\n1 rủi ro AI tôi sẽ lưu ý: _______________\n1 nguồn cập nhật AI tôi sẽ theo dõi: _______________\n1 đồng nghiệp/bạn bè tôi sẽ chia sẻ: _______________\n\n. . .\n\nMẹo: Dán kế hoạch này ở nơi nhìn thấy hàng ngày. Đặt nhắc nhở trên điện thoại."
+  },
+  {
+    "objectID": "5-ai-trends/5-ai-trends.html#tổng-kết-toàn-khóa",
+    "href": "5-ai-trends/5-ai-trends.html#tổng-kết-toàn-khóa",
+    "title": "Xu hướng AI",
+    "section": "Tổng kết toàn khóa",
+    "text": "Tổng kết toàn khóa\n\nNhìn lại hành trình"
+  },
+  {
+    "objectID": "5-ai-trends/5-ai-trends.html#tóm-tắt-toàn-khóa",
+    "href": "5-ai-trends/5-ai-trends.html#tóm-tắt-toàn-khóa",
+    "title": "Xu hướng AI",
+    "section": "Tóm tắt toàn khóa",
+    "text": "Tóm tắt toàn khóa\nBuổi trực tiếp\n\n✅ AI nền tảng: AI tạo sinh, LLM, cách hoạt động\n✅ Prompt 5 thành phần + 5 kỹ thuật cải thiện\n✅ Thực hành Gemini theo vai trò\n✅ NotebookLM: tổng hợp tài liệu, trích dẫn, Audio Overview\n\nBuổi trực tuyến\n\n✅ AI có trách nhiệm: ảo giác, thiên kiến, deepfake, bảo mật\n✅ Checklist + quy trình kiểm chứng\n✅ Xu hướng AI toàn cầu & Việt Nam\n✅ Kế hoạch hành động cá nhân"
+  },
+  {
+    "objectID": "5-ai-trends/5-ai-trends.html#tài-nguyên-hữu-ích",
+    "href": "5-ai-trends/5-ai-trends.html#tài-nguyên-hữu-ích",
+    "title": "Xu hướng AI",
+    "section": "Tài nguyên hữu ích",
+    "text": "Tài nguyên hữu ích\n\n\n\n\nTài nguyên\nLink\n\n\n\n\nGoogle Gemini\ngemini.google.com\n\n\nNotebookLM\nnotebooklm.google.com\n\n\nGoogle AI\nai.google\n\n\nGoogle AI Essentials (Coursera)\nTìm kiếm “Google AI Essentials” trên Coursera\n\n\nThư viện Prompt\nXem Phụ lục khóa học\n\n\n\n\n\n\n\n\n\n\nTiếp tục học\n\n\nKhóa “Google AI Essentials” trên Coursera (miễn phí audit) là bước tiếp theo tốt nhất để nâng cao kỹ năng AI."
+  },
+  {
+    "objectID": "5-ai-trends/5-ai-trends.html#cảm-ơn",
+    "href": "5-ai-trends/5-ai-trends.html#cảm-ơn",
+    "title": "Xu hướng AI",
+    "section": "Cảm ơn!",
+    "text": "Cảm ơn!\n\nCảm ơn bạn đã tham gia!\nChúc bạn ứng dụng AI thành công và có trách nhiệm 🚀\n\nMọi thắc mắc → Liên hệ BIODAS"
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#cách-sử-dụng-thư-viện-này",
+    "href": "6-appendix/6-appendix.html#cách-sử-dụng-thư-viện-này",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Cách sử dụng thư viện này",
+    "text": "Cách sử dụng thư viện này\n\nChọn prompt phù hợp với tác vụ của bạn\nThay thế phần trong [ngoặc vuông] bằng thông tin cụ thể\nGửi cho Gemini\nIterate — yêu cầu chỉnh sửa nếu cần\nKiểm chứng kết quả trước khi sử dụng\n\n\nNhớ: prompt là điểm xuất phát, không phải kết quả cuối cùng."
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#soạn-đề-cương-môn-học",
+    "href": "6-appendix/6-appendix.html#soạn-đề-cương-môn-học",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Soạn đề cương môn học",
+    "text": "Soạn đề cương môn học\n\nBạn là chuyên gia thiết kế chương trình đào tạo đại học. Soạn đề cương chi tiết cho môn [tên môn] dành cho sinh viên năm [X] ngành [ngành].\nBao gồm: mục tiêu môn học (5 CLO dùng động từ Bloom), nội dung 15 tuần, phương pháp giảng dạy, hình thức đánh giá (trọng số), tài liệu tham khảo.\nTrình bày dạng bảng, tiếng Việt."
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#soạn-kế-hoạch-bài-giảng",
+    "href": "6-appendix/6-appendix.html#soạn-kế-hoạch-bài-giảng",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Soạn kế hoạch bài giảng",
+    "text": "Soạn kế hoạch bài giảng\n\nBạn là giảng viên đại học có kinh nghiệm. Soạn kế hoạch bài giảng [X] phút về chủ đề “[chủ đề]” cho sinh viên năm [X] ngành [ngành].\nGồm: mục tiêu bài học, hoạt động chi tiết (có thời gian), tài liệu cần chuẩn bị, câu hỏi thảo luận, bài tập về nhà.\nThiết kế theo mô hình active learning."
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#tạo-câu-hỏi-kiểm-tra",
+    "href": "6-appendix/6-appendix.html#tạo-câu-hỏi-kiểm-tra",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Tạo câu hỏi kiểm tra",
+    "text": "Tạo câu hỏi kiểm tra\n\nTạo [số lượng] câu hỏi [trắc nghiệm/tự luận] về chủ đề “[chủ đề]” cho sinh viên [đối tượng].\nMỗi câu hỏi trắc nghiệm có 4 phương án, đánh dấu đáp án đúng, kèm giải thích ngắn.\nPhân bố: 40% nhớ-hiểu, 40% áp dụng-phân tích, 20% đánh giá-sáng tạo (Bloom).\nTrình bày theo mẫu: Câu hỏi → Phương án → Đáp án → Giải thích."
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#viết-phản-hồi-bài-tập-sinh-viên",
+    "href": "6-appendix/6-appendix.html#viết-phản-hồi-bài-tập-sinh-viên",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Viết phản hồi bài tập sinh viên",
+    "text": "Viết phản hồi bài tập sinh viên\n\nBạn là giảng viên đại học. Viết nhận xét phản hồi cho bài [loại bài: tiểu luận/báo cáo/thuyết trình] của sinh viên về chủ đề “[chủ đề]”.\nNhận xét gồm: điểm mạnh (2-3 điểm), điểm cần cải thiện (2-3 điểm), gợi ý cụ thể để nâng cao chất lượng.\nGiọng điệu: xây dựng, khuyến khích, cụ thể. Dài khoảng 200 từ.\n[Dán nội dung bài tập sinh viên ở đây — lưu ý không dán thông tin cá nhân]"
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#gợi-ý-ý-tưởng-nghiên-cứu",
+    "href": "6-appendix/6-appendix.html#gợi-ý-ý-tưởng-nghiên-cứu",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Gợi ý ý tưởng nghiên cứu",
+    "text": "Gợi ý ý tưởng nghiên cứu\n\nBạn là cố vấn nghiên cứu. Gợi ý 5 hướng nghiên cứu tiềm năng trong lĩnh vực “[lĩnh vực]” phù hợp với bối cảnh Việt Nam.\nMỗi hướng gồm: tên đề tài gợi ý, câu hỏi nghiên cứu chính, phương pháp phù hợp, tính mới và ý nghĩa thực tiễn.\nTrình bày dạng bảng.\nLưu ý: Đây chỉ là gợi ý. Cần kiểm chứng tính mới qua tổng quan tài liệu thực tế."
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#soạn-công-văn",
+    "href": "6-appendix/6-appendix.html#soạn-công-văn",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Soạn công văn",
+    "text": "Soạn công văn\n\nBạn là chuyên viên hành chính đại học. Viết [loại văn bản: công văn/thông báo/quyết định] về việc “[nội dung]”.\nNgười ký: [chức vụ, tên]. Người nhận: [đối tượng].\nĐúng thể thức văn bản hành chính Việt Nam. Giọng trang trọng, lịch sự. Dài khoảng [X] từ."
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#tóm-tắt-văn-bản-dài",
+    "href": "6-appendix/6-appendix.html#tóm-tắt-văn-bản-dài",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Tóm tắt văn bản dài",
+    "text": "Tóm tắt văn bản dài\n\nTóm tắt [loại văn bản: thông tư/nghị định/báo cáo] sau đây trong [X] gạch đầu dòng.\nTập trung vào: nội dung chính, thay đổi quan trọng, thời hạn áp dụng, và ảnh hưởng đến [đối tượng: trường đại học / khoa / phòng ban].\nTrình bày ngắn gọn, dễ hiểu cho người không chuyên luật.\n[Upload hoặc dán nội dung văn bản]"
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#viết-báo-cáo-tổng-kết",
+    "href": "6-appendix/6-appendix.html#viết-báo-cáo-tổng-kết",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Viết báo cáo tổng kết",
+    "text": "Viết báo cáo tổng kết\n\nBạn là trợ lý hành chính. Viết báo cáo tổng kết [hoạt động/kỳ/năm] cho [đơn vị].\nGồm: tổng quan tình hình, kết quả đạt được (có số liệu), tồn tại/hạn chế, đề xuất/kiến nghị.\nDài khoảng [X] từ. Giọng trang trọng, khách quan.\nSố liệu mẫu: [cung cấp số liệu thực tế hoặc để trống để AI tạo khung]"
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#viết-email-chuyên-nghiệp",
+    "href": "6-appendix/6-appendix.html#viết-email-chuyên-nghiệp",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Viết email chuyên nghiệp",
+    "text": "Viết email chuyên nghiệp\n\nViết email [mục đích: mời họp/thông báo/nhắc nhở/cảm ơn] cho [người nhận].\nNội dung chính: [mô tả ngắn]. Thời gian: [nếu có]. Địa điểm: [nếu có].\nGiọng điệu: [trang trọng/thân thiện/trung tính]. Dài khoảng [X] từ."
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#viết-tổng-quan-tài-liệu",
+    "href": "6-appendix/6-appendix.html#viết-tổng-quan-tài-liệu",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Viết tổng quan tài liệu",
+    "text": "Viết tổng quan tài liệu\n\nBạn là nhà nghiên cứu. Viết đoạn tổng quan tài liệu [X] từ về chủ đề “[chủ đề]”.\nCấu trúc: bối cảnh lĩnh vực → các hướng nghiên cứu chính → khoảng trống nghiên cứu → hướng tiếp theo.\nGiọng học thuật, khách quan. Sử dụng cấu trúc IMRAD nếu phù hợp.\nLưu ý quan trọng: Không trích dẫn bài báo cụ thể (AI có thể bịa). Thay vào đó, mô tả các xu hướng nghiên cứu chung. Tôi sẽ tự thêm trích dẫn từ nguồn thật."
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#phân-tích-phương-pháp-nghiên-cứu",
+    "href": "6-appendix/6-appendix.html#phân-tích-phương-pháp-nghiên-cứu",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Phân tích phương pháp nghiên cứu",
+    "text": "Phân tích phương pháp nghiên cứu\n\nPhân tích phương pháp nghiên cứu trong bài báo/tài liệu sau.\nĐánh giá: thiết kế nghiên cứu, mẫu, công cụ thu thập dữ liệu, phương pháp phân tích, hạn chế.\nTrình bày dạng bảng: tiêu chí | mô tả | đánh giá | gợi ý cải thiện.\n[Upload bài báo hoặc dán phần phương pháp]"
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#viết-abstract",
+    "href": "6-appendix/6-appendix.html#viết-abstract",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Viết abstract",
+    "text": "Viết abstract\n\nViết abstract [X] từ cho nghiên cứu về “[chủ đề]”.\nCấu trúc: Background → Objective → Methods → Results → Conclusion.\nPhương pháp: [mô tả ngắn phương pháp]. Kết quả chính: [tóm tắt kết quả].\nNgôn ngữ: [tiếng Việt/tiếng Anh học thuật]."
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#gợi-ý-từ-khóa-tìm-kiếm",
+    "href": "6-appendix/6-appendix.html#gợi-ý-từ-khóa-tìm-kiếm",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Gợi ý từ khóa tìm kiếm",
+    "text": "Gợi ý từ khóa tìm kiếm\n\nBạn là chuyên gia tìm kiếm tài liệu khoa học. Gợi ý bộ từ khóa để tìm bài báo trên Google Scholar và PubMed/Scopus/Web of Science về chủ đề “[chủ đề]”.\nBao gồm: từ khóa tiếng Anh, từ đồng nghĩa, chuỗi tìm kiếm Boolean mẫu, bộ lọc khuyến nghị (năm, loại bài, lĩnh vực).\nLưu ý: Tôi sẽ dùng từ khóa này để tự tìm trên cơ sở dữ liệu, không yêu cầu AI liệt kê bài báo cụ thể."
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#ôn-tập-môn-học",
+    "href": "6-appendix/6-appendix.html#ôn-tập-môn-học",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Ôn tập môn học",
+    "text": "Ôn tập môn học\n\nTôi là sinh viên năm [X] ngành [ngành]. Tóm tắt [X] khái niệm quan trọng nhất trong môn “[tên môn]”, mỗi khái niệm 2-3 câu dễ hiểu.\nSau đó tạo [X] câu hỏi ôn tập (kèm đáp án) để tôi tự kiểm tra.\nTrình bày: Khái niệm → Giải thích → Ví dụ."
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#lập-dàn-ý-bài-luận",
+    "href": "6-appendix/6-appendix.html#lập-dàn-ý-bài-luận",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Lập dàn ý bài luận",
+    "text": "Lập dàn ý bài luận\n\nGiúp tôi lập dàn ý cho bài [tiểu luận/báo cáo/luận văn] về chủ đề “[chủ đề]”, dài khoảng [X] từ.\nGồm: luận điểm chính, các phần/mục, ý chính từng phần, gợi ý nguồn tham khảo cần tìm.\nNgành: [ngành]. Yêu cầu đặc biệt: [nếu có].\nLưu ý: Tôi sẽ viết bài dựa trên dàn ý này, không copy nguyên văn kết quả AI."
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#giải-thích-khái-niệm-khó",
+    "href": "6-appendix/6-appendix.html#giải-thích-khái-niệm-khó",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Giải thích khái niệm khó",
+    "text": "Giải thích khái niệm khó\n\nGiải thích khái niệm “[khái niệm]” trong [lĩnh vực] cho sinh viên chưa có nền tảng chuyên sâu.\nDùng: ngôn ngữ đơn giản, ví dụ thực tế từ đời sống, so sánh trực quan.\nDài khoảng 200 từ. Cuối cùng cho 1 câu hỏi kiểm tra hiểu biết."
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#chuẩn-bị-thuyết-trình",
+    "href": "6-appendix/6-appendix.html#chuẩn-bị-thuyết-trình",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Chuẩn bị thuyết trình",
+    "text": "Chuẩn bị thuyết trình\n\nGiúp tôi chuẩn bị bài thuyết trình [X] phút về “[chủ đề]” cho lớp [môn/đối tượng].\nGợi ý: cấu trúc slide (tiêu đề + nội dung chính từng slide), điểm nhấn, câu mở đầu gây ấn tượng, câu hỏi tương tác cho khán giả.\nTôi muốn phong cách: [chuyên nghiệp/sáng tạo/đơn giản]."
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#dịch-thuật-chuyên-ngành",
+    "href": "6-appendix/6-appendix.html#dịch-thuật-chuyên-ngành",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Dịch thuật chuyên ngành",
+    "text": "Dịch thuật chuyên ngành\n\nDịch đoạn văn sau từ [ngôn ngữ nguồn] sang [ngôn ngữ đích].\nLĩnh vực: [chuyên ngành]. Giữ nguyên thuật ngữ chuyên môn, dịch chính xác nghĩa, giọng [học thuật/trang trọng/thân thiện].\nSau khi dịch, liệt kê 5 thuật ngữ chuyên ngành quan trọng kèm giải thích.\n[Dán đoạn văn cần dịch]"
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#brainstorm-ý-tưởng",
+    "href": "6-appendix/6-appendix.html#brainstorm-ý-tưởng",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Brainstorm ý tưởng",
+    "text": "Brainstorm ý tưởng\n\nBrainstorm [X] ý tưởng cho [mục đích: dự án/sự kiện/bài giảng/nghiên cứu] về chủ đề “[chủ đề]”.\nĐối tượng: [ai tham gia]. Ràng buộc: [ngân sách/thời gian/nguồn lực].\nMỗi ý tưởng gồm: tên, mô tả 2 câu, ưu/nhược điểm, mức độ khả thi (cao/trung bình/thấp)."
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#tạo-bảng-so-sánh",
+    "href": "6-appendix/6-appendix.html#tạo-bảng-so-sánh",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Tạo bảng so sánh",
+    "text": "Tạo bảng so sánh\n\nTạo bảng so sánh [X] [đối tượng so sánh] theo các tiêu chí: [liệt kê tiêu chí].\nTrình bày dạng bảng rõ ràng, dễ đọc. Cuối bảng có nhận xét tổng hợp 2-3 câu.\nBối cảnh: [mô tả ngắn]."
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#tóm-tắt-file-upload",
+    "href": "6-appendix/6-appendix.html#tóm-tắt-file-upload",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Tóm tắt file upload",
+    "text": "Tóm tắt file upload\n\nTóm tắt tài liệu đính kèm.\nTrình bày trong [X] gạch đầu dòng. Tập trung vào: [nội dung chính / số liệu quan trọng / kết luận / khuyến nghị].\nSau phần tóm tắt, liệt kê 3 câu hỏi mà tài liệu này gợi ra.\n[Upload file]"
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#lưu-ý-khi-sử-dụng-prompt",
+    "href": "6-appendix/6-appendix.html#lưu-ý-khi-sử-dụng-prompt",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Lưu ý khi sử dụng Prompt",
+    "text": "Lưu ý khi sử dụng Prompt\n\n\n\n\n\n\nNhắc nhở quan trọng\n\n\n\nThay thế phần trong [ngoặc vuông] bằng thông tin thực tế\nKhông upload thông tin nhạy cảm, cá nhân, bảo mật\nKiểm chứng mọi kết quả trước khi sử dụng\nIterate — prompt lần đầu hiếm khi hoàn hảo\nAI hỗ trợ — bạn là người quyết định cuối cùng"
+  },
+  {
+    "objectID": "6-appendix/6-appendix.html#hết",
+    "href": "6-appendix/6-appendix.html#hết",
+    "title": "Phụ lục: Thư viện Prompt Gemini",
+    "section": "Hết!",
+    "text": "Hết!\n\nLưu lại thư viện prompt này\nChỉnh sửa và bổ sung theo nhu cầu của bạn\nChúc bạn sử dụng Gemini hiệu quả! 🎯"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Tập huấn Google Gemini AI",
+    "section": "",
+    "text": "BIODAS, 2026\nChương trình tập huấn thực hành Google Gemini AI dành cho giảng viên, cán bộ, nghiên cứu sinh và sinh viên đại học. Khóa học gồm 2 buổi: một buổi trực tiếp (hands-on) và một buổi trực tuyến.",
+    "crumbs": [
+      "Trang chủ"
+    ]
+  },
+  {
+    "objectID": "index.html#mục-tiêu-học-tập",
+    "href": "index.html#mục-tiêu-học-tập",
+    "title": "Tập huấn Google Gemini AI",
+    "section": "Mục tiêu học tập",
+    "text": "Mục tiêu học tập\nSau khóa học, học viên có thể:\n\nHiểu các khái niệm nền tảng về AI và AI tạo sinh\nViết prompt hiệu quả trong Google Gemini để hỗ trợ công việc\nSử dụng NotebookLM để tổng hợp và phân tích tài liệu từ nguồn tin cậy\nNhận biết rủi ro khi sử dụng AI và áp dụng nguyên tắc AI có trách nhiệm\nNắm bắt xu hướng AI hiện tại và cách cập nhật kiến thức liên tục",
+    "crumbs": [
+      "Trang chủ"
+    ]
+  },
+  {
+    "objectID": "index.html#lịch-trình",
+    "href": "index.html#lịch-trình",
+    "title": "Tập huấn Google Gemini AI",
+    "section": "Lịch trình",
+    "text": "Lịch trình\n\nBuổi 1: Trực tiếp (4 giờ) — Thực hành với Gemini\n\n\n\n\n\n\n\nThời gian\nNội dung\n\n\n\n\n0:00 – 0:15\nKhai mạc & giới thiệu — Mục tiêu, lịch trình, làm quen\n\n\n0:15 – 0:50\nNền tảng AI — Lịch sử ngắn, ML, LLM, AI tạo sinh\n\n\n0:50 – 1:00\nNghỉ giải lao\n\n\n1:00 – 2:15\nThực hành Gemini — Viết prompt, cải thiện prompt, bài tập theo vai trò\n\n\n2:15 – 2:30\nNghỉ giải lao\n\n\n2:30 – 3:30\nNotebookLM — Tổng hợp tài liệu từ nguồn, Audio Overview\n\n\n3:30 – 4:00\nTổng kết buổi 1 — Thử thách mini, hỏi đáp, chuẩn bị buổi 2\n\n\n\n\n\nBuổi 2: Trực tuyến (4 giờ) — AI có trách nhiệm & Xu hướng\n\n\n\n\n\n\n\nThời gian\nNội dung\n\n\n\n\n0:00 – 0:15\nÔn tập buổi 1 — Recap, chia sẻ kinh nghiệm\n\n\n0:15 – 1:30\nAI có trách nhiệm — Ảo giác, thiên kiến, deepfake, bảo mật, kiểm chứng\n\n\n1:30 – 1:45\nNghỉ giải lao\n\n\n1:45 – 3:00\nXu hướng AI — Toàn cầu, Việt Nam, ảnh hưởng giáo dục đại học\n\n\n3:00 – 3:15\nNghỉ giải lao\n\n\n3:15 – 3:45\nThử thách cuối khóa — Tạo sản phẩm thực tế với Gemini\n\n\n3:45 – 4:00\nTổng kết & kế hoạch hành động — Đánh giá, bước tiếp theo",
+    "crumbs": [
+      "Trang chủ"
+    ]
+  },
+  {
+    "objectID": "index.html#đối-tượng-tham-gia",
+    "href": "index.html#đối-tượng-tham-gia",
+    "title": "Tập huấn Google Gemini AI",
+    "section": "Đối tượng tham gia",
+    "text": "Đối tượng tham gia\n\n Giảng viên / giáo viên\n Cán bộ hành chính / nhân viên văn phòng\n Nghiên cứu sinh / học viên cao học\n Sinh viên đại học",
+    "crumbs": [
+      "Trang chủ"
+    ]
+  },
+  {
+    "objectID": "index.html#đầu-ra-dự-kiến",
+    "href": "index.html#đầu-ra-dự-kiến",
+    "title": "Tập huấn Google Gemini AI",
+    "section": "Đầu ra dự kiến",
+    "text": "Đầu ra dự kiến\nSau khóa học, mỗi học viên sẽ có:\n\nKỹ năng viết prompt hiệu quả trong Google Gemini\nÍt nhất 1 notebook trên NotebookLM với tài liệu chuyên môn\nChecklist AI có trách nhiệm để áp dụng ngay\nKế hoạch hành động cá nhân để tiếp tục sử dụng AI",
+    "crumbs": [
+      "Trang chủ"
+    ]
+  }
+]

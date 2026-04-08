@@ -1,0 +1,50 @@
+{
+  "index.qmd": {
+    "index.html": "428796b0"
+  },
+  "1-intro-ai/1-intro-ai.qmd": {
+    "1-intro-ai.html": "a1d3ec40"
+  },
+  "1-intro-ai/index.qmd": {
+    "index.html": "317bd0d7"
+  },
+  "2-ai-applications/2-ai-applications.qmd": {
+    "2-ai-applications.html": "c28e5301"
+  },
+  "2-ai-applications/index.qmd": {
+    "index.html": "9aef89e9"
+  },
+  "3-notebooklm/3-notebooklm.qmd": {
+    "3-notebooklm.html": "0a0b8a55"
+  },
+  "3-notebooklm/index.qmd": {
+    "index.html": "14dda009"
+  },
+  "prework.qmd": {
+    "prework.html": "448c0d49"
+  },
+  "2-gemini-hands-on/2-gemini-hands-on.qmd": {
+    "2-gemini-hands-on.html": "5d9464a1"
+  },
+  "2-gemini-hands-on/index.qmd": {
+    "index.html": "8d574cb3"
+  },
+  "4-responsible-ai/4-responsible-ai.qmd": {
+    "4-responsible-ai.html": "66d0a255"
+  },
+  "4-responsible-ai/index.qmd": {
+    "index.html": "9d731563"
+  },
+  "5-ai-trends/5-ai-trends.qmd": {
+    "5-ai-trends.html": "ff939d26"
+  },
+  "5-ai-trends/index.qmd": {
+    "index.html": "e3daca5f"
+  },
+  "6-appendix/6-appendix.qmd": {
+    "6-appendix.html": "26ec4f72"
+  },
+  "6-appendix/index.qmd": {
+    "index.html": "0e015253"
+  }
+}
