@@ -1,288 +1,192 @@
 ---
 title: "Nền tảng AI"
-subtitle: "Lịch sử ngắn — Khái niệm chính — AI tạo sinh"
-format: revealjs
+subtitle: "Session 1 • Opening & AI foundations"
+format:
+  revealjs:
+    title-slide: false
+    theme: default
+    css: ../reference-slides.css
+    slide-number: c/t
+    progress: true
+    controls: true
+    hash: true
+    transition: fade
+    center: false
+    width: 1440
+    height: 810
+    footer: "BIODAS • Session 1 • AI Foundations"
 ---
 
-# Chào mừng {.section}
+## Session 1 {.section .center-slide}
 
-::: {style="color: white; font-size: 1.3em; text-align: center;"}
-Tập huấn Google Gemini AI
+<div class="time-pill">Online • 8:00–12:00</div>
 
-BIODAS — 2026
+## Google Gemini & NotebookLM { .cover-title }
+
+<div class="hero-copy">
+Buổi sáng tập trung vào bối cảnh sử dụng, nền tảng AI vừa đủ để học viên theo kịp, rồi đi thẳng vào Gemini và NotebookLM.
+</div>
+
+<div class="chip-row">
+  <span class="chip pink">Opening</span>
+  <span class="chip blue">AI foundations</span>
+  <span class="chip green">Gemini</span>
+  <span class="chip teal">NotebookLM</span>
+</div>
+
+---
+
+## Opening & Introduction {.section .center-slide}
+
+<div class="time-pill">8:00–8:15</div>
+
+## Mục tiêu, lịch trình và cách học trong ngày { .section-title }
+
+<div class="section-copy">
+Khóa học này ưu tiên ứng dụng thực tế: hiểu đúng vừa đủ, sau đó dùng Gemini và NotebookLM cho tác vụ thật của giảng viên, cán bộ, nghiên cứu sinh và sinh viên.
+</div>
+
+---
+
+## Mục tiêu học tập
+
+:::: {.card-grid-2}
+::: {.panel .green}
+<div class="panel-title">Sau khóa học, học viên có thể</div>
+
+1. Hiểu các khái niệm nền tảng về AI và AI tạo sinh
+2. Viết prompt hiệu quả trong Google Gemini để hỗ trợ công việc
+3. Sử dụng NotebookLM để tổng hợp và phân tích tài liệu từ nguồn tin cậy
+4. Nhận biết rủi ro khi sử dụng AI và áp dụng nguyên tắc AI có trách nhiệm
+5. Nắm bắt xu hướng AI hiện tại và cách cập nhật kiến thức liên tục
 :::
+::: {.panel .violet}
+<div class="panel-title">Nguyên tắc học hôm nay</div>
 
-::: notes
-Chào mừng học viên. Giới thiệu bản thân, mục tiêu khóa học, và cách thức tương tác. Nhấn mạnh: đây là buổi thực hành, không phải bài giảng lý thuyết.
+- Ít lý thuyết, nhiều thực hành
+- Dùng đúng công cụ cho đúng việc
+- Không xem AI là “phép màu”
+- AI tạo nháp nhanh hơn, con người vẫn kiểm chứng và quyết định
 :::
+::::
 
-## Mục tiêu buổi trực tiếp
+---
 
-1. Hiểu nhanh AI là gì và tại sao nó quan trọng bây giờ
-2. Viết prompt hiệu quả trong **Google Gemini**
-3. Sử dụng **NotebookLM** để tổng hợp tài liệu từ nguồn
-4. Áp dụng ngay vào công việc / học tập của bạn
-
-. . .
-
-> **Nguyên tắc hôm nay**: Ít lý thuyết, nhiều thực hành. Bạn sẽ làm, không chỉ nghe.
-
-::: notes
-Slide này thiết lập kỳ vọng. Nhấn mạnh buổi học tập trung vào thực hành. Phần lý thuyết AI chỉ ~35 phút, còn lại là hands-on.
-:::
-
-## Lịch trình buổi trực tiếp
+## Chương Trình Buổi Sáng
 
 | Thời gian | Nội dung |
-|-----------|----------|
-| 0:00 – 0:15 | Khai mạc & giới thiệu |
-| 0:15 – 0:50 | **Nền tảng AI** ← *Bạn đang ở đây* |
-| 0:50 – 1:00 | Nghỉ giải lao |
-| 1:00 – 2:15 | **Thực hành Gemini** — Viết & cải thiện prompt |
-| 2:15 – 2:30 | Nghỉ giải lao |
-| 2:30 – 3:30 | **NotebookLM** — Tổng hợp tài liệu |
-| 3:30 – 4:00 | Tổng kết, thử thách mini, Q&A |
+|---|---|
+| 8:00 – 8:15 | Opening & introduction |
+| 8:15 – 8:50 | AI foundations (ML, LLM, Generative AI) |
+| 9:00 – 10:15 | Gemini hands-on (prompting, exercises) |
+| 10:30 – 11:30 | NotebookLM (document synthesis, Audio Overview) |
+| 11:30 – 12:00 | Wrap-up session 1 |
 
-## Khảo sát nhanh {.exercise}
+<div class="note-box">
+Trục nội dung Gemini của khóa học bám theo các HTML tham chiếu trong thư mục <strong>reference/</strong>: Gemini mạnh nhất khi nó sống ngay trong hệ Google, và chất lượng đầu ra phụ thuộc rất lớn vào cách ra lệnh.
+</div>
 
-::: {style="color: white; font-size: 1.2em;"}
-**Giơ tay nếu bạn đã từng...**
+---
 
-- Dùng Google để tìm kiếm thông tin? 🔍
-- Gặp gợi ý tự động khi gõ tin nhắn? 💬
-- Dùng bộ lọc spam trong email? 📧
-- Thử dùng AI để hỏi đáp hoặc viết nội dung? 🤖
+## Vì Sao Tập Trung Vào Gemini Và NotebookLM?
 
-→ Nếu bạn đã làm bất kỳ điều nào, bạn đã sử dụng AI!
+:::: {.card-grid-2}
+::: {.panel .pink}
+<div class="panel-title">Thông điệp cốt lõi từ source Gemini</div>
+
+- **Gemini khác.** Nó sống ngay bên trong Gmail, Docs, Sheets, Slides.
+- Không cần copy-paste. Không cần tab mới.
+- Bạn đang soạn email → gọi Gemini → nó viết ngay trong email.
+- Chọn theo công việc **bạn đang làm**, không chọn theo trend.
 :::
+::: {.panel .blue}
+<div class="panel-title">Ý nghĩa với người học BIODAS</div>
 
-::: notes
-Bài khảo sát phá băng. Giúp học viên nhận ra AI không xa lạ. Hỏi thêm: "Ai đã thử dùng Gemini rồi?" để đánh giá trình độ lớp.
+- **Giảng viên**: soạn bài, slide, tài liệu
+- **Cán bộ hành chính**: email, báo cáo, bảng biểu
+- **Nghiên cứu sinh**: nháp, tổng hợp, seminar
+- **Sinh viên**: tổ chức học tập, ôn tập, dàn ý
 :::
+::::
 
-## AI là gì? {.section}
+---
 
-::: {style="color: white; font-size: 1.2em;"}
-Hiểu nhanh trong 5 phút
+## AI Foundations {.section .center-slide}
+
+<div class="time-pill">8:15–8:50</div>
+
+## ML, LLM, Generative AI và vị trí của Gemini { .section-title }
+
+<div class="section-copy">
+Phần này giữ mức tối thiểu cần thiết để học viên hiểu Gemini và NotebookLM đang là gì, không biến buổi học thành một bài giảng kỹ thuật thuần lý thuyết.
+</div>
+
+---
+
+## Từ AI Đến Generative AI
+
+| Lớp khái niệm | Hiểu ngắn gọn |
+|---|---|
+| AI | Hệ thống thực hiện tác vụ vốn cần trí thông minh con người |
+| Machine Learning | AI học từ dữ liệu và mẫu |
+| Deep Learning | ML dùng mạng nơ-ron nhiều lớp |
+| LLM | Mô hình ngôn ngữ lớn, tạo và hiểu ngôn ngữ |
+| Generative AI | Tạo nội dung mới: văn bản, hình ảnh, âm thanh, mã |
+
+---
+
+## Điều Cần Nhớ Về AI Tạo Sinh
+
+:::: {.card-grid-3}
+::: {.metric-card}
+<div class="big-number">AI</div>
+<p>không phải phép màu; nó là công cụ tăng tốc một chuỗi công việc</p>
 :::
-
-## AI — Định nghĩa đơn giản
-
-**Trí tuệ nhân tạo (AI)** = phần mềm có thể học từ dữ liệu và thực hiện các tác vụ mà trước đây cần trí thông minh con người.
-
-::: columns
-::: {.column width="50%"}
-### AI có thể
-- Hiểu và tạo ngôn ngữ
-- Nhận diện hình ảnh
-- Dự đoán và đề xuất
-- Tóm tắt và phân tích
+::: {.metric-card}
+<div class="big-number">Prompt</div>
+<p>là giao diện làm việc quan trọng nhất giữa con người và AI</p>
 :::
-
-::: {.column width="50%"}
-### AI không phải
-- Có ý thức hay cảm xúc
-- Luôn chính xác 100%
-- Thay thế hoàn toàn con người
-- Chỉ dành cho dân IT
+::: {.metric-card}
+<div class="big-number">Nguồn</div>
+<p>vẫn là nền tảng để kiểm chứng, đặc biệt trong giảng dạy và nghiên cứu</p>
 :::
+::::
+
+<div class="warn-box">
+AI không “hiểu” như con người. Nó có thể tạo ra câu trả lời nghe rất thuyết phục nhưng vẫn sai. Đây là lý do buổi chiều có riêng một phần về Responsible AI.
+</div>
+
+---
+
+## Gemini Và NotebookLM Đứng Ở Đâu?
+
+:::: {.card-grid-2}
+::: {.panel .blue}
+<div class="panel-title">Gemini</div>
+
+- Trợ lý AI đa năng trong hệ Google
+- Mạnh ở Gmail, Docs, Sheets, Slides, Search
+- Phù hợp cho soạn nháp, brainstorm, phân tích dữ liệu, xử lý email
+- Cần prompt tốt và cần kiểm chứng đầu ra
 :::
+::: {.panel .teal}
+<div class="panel-title">NotebookLM</div>
 
-::: notes
-Giữ đơn giản. Không cần giải thích thuật toán. Mục tiêu: học viên hiểu AI là công cụ phần mềm, không phải phép màu.
+- Notebook = tập hợp nguồn cho một dự án cụ thể
+- Hỏi đáp dựa trên nguồn bạn thêm vào
+- Có citations để quay về đúng đoạn nguồn
+- Tạo Audio Overview và study aids từ cùng bộ tài liệu
 :::
+::::
 
-## Các cột mốc AI quan trọng
+---
 
-```{mermaid}
-%%| fig-width: 14
-timeline
-    title Hành trình AI
-    1950 : Turing Test
-    1997 : Deep Blue thắng cờ vua
-    2011 : Siri ra mắt
-    2016 : AlphaGo thắng cờ vây
-    2022 : AI tạo sinh bùng nổ
-    2024-nay : AI đa phương thức
-```
+## Kết Nối Sang Phần Thực Hành
 
-. . .
+<div class="quote-box">
+  <strong>Khác biệt? Không phải AI. Mà là cách bạn ra lệnh.</strong>
+</div>
 
-> **Điểm nhấn**: AI đã tồn tại hơn 70 năm, nhưng chỉ thực sự thay đổi cuộc sống hàng ngày từ 2022 khi AI tạo sinh ra đời.
-
-::: notes
-Đi nhanh qua timeline. Chỉ cần nhấn mạnh 2022 là bước ngoặt. Không cần giải thích chi tiết từng mốc.
-:::
-
-## Từ Machine Learning đến AI tạo sinh
-
-::: columns
-::: {.column width="50%"}
-
-### Các khái niệm (từ rộng → hẹp)
-
-1. **AI** — Lĩnh vực rộng nhất
-2. **Machine Learning** — AI học từ dữ liệu
-3. **Deep Learning** — ML dùng mạng nơ-ron nhiều lớp
-4. **LLM** — Mô hình ngôn ngữ lớn (Gemini, GPT...)
-5. **AI tạo sinh** — Tạo nội dung mới (văn bản, hình, âm thanh)
-:::
-
-::: {.column width="50%"}
-### Hình dung
-
-```
-┌──────────────────────┐
-│     AI               │
-│  ┌────────────────┐  │
-│  │ Machine        │  │
-│  │ Learning       │  │
-│  │ ┌────────────┐ │  │
-│  │ │ Deep       │ │  │
-│  │ │ Learning   │ │  │
-│  │ │ ┌────────┐ │ │  │
-│  │ │ │ LLM /  │ │ │  │
-│  │ │ │ GenAI  │ │ │  │
-│  │ │ └────────┘ │ │  │
-│  │ └────────────┘ │  │
-│  └────────────────┘  │
-└──────────────────────┘
-```
-:::
-:::
-
-::: notes
-Dùng hình vòng tròn lồng nhau để giải thích. Không cần đi sâu. Chỉ cần học viên hiểu: Gemini là một LLM thuộc nhóm AI tạo sinh, nằm trong lĩnh vực AI rộng hơn.
-:::
-
-## AI tạo sinh — Tạo ra nội dung mới
-
-**AI tạo sinh** (Generative AI) là loại AI có thể **tạo nội dung mới** từ dữ liệu đã học.
-
-| Loại nội dung | Ví dụ | Ứng dụng |
-|--------------|-------|-----------|
-| Văn bản | Email, báo cáo, tóm tắt | Soạn thảo, dịch thuật |
-| Hình ảnh | Minh họa, thiết kế | Poster, slide |
-| Âm thanh | Giọng nói, podcast | Thuyết trình, học liệu |
-| Mã lệnh | Script, công thức | Tự động hóa |
-
-. . .
-
-::: {.callout-note}
-### Google Gemini là gì?
-Gemini là mô hình AI tạo sinh **đa phương thức** của Google — có thể hiểu và tạo văn bản, hình ảnh, âm thanh, và mã lệnh.
-:::
-
-## Cách AI tạo sinh hoạt động (đơn giản)
-
-1. **Huấn luyện**: AI đọc hàng tỷ trang web, sách, tài liệu
-2. **Học mẫu**: Tìm quy luật ngôn ngữ và kiến thức
-3. **Nhận prompt**: Bạn đặt yêu cầu
-4. **Dự đoán**: AI tạo câu trả lời có xác suất cao nhất
-5. **Trả kết quả**: Bạn nhận được nội dung
-
-. . .
-
-::: {.callout-warning}
-### Điều quan trọng cần nhớ
-AI không "hiểu" như con người. AI **dự đoán** từ/cụm từ tiếp theo dựa trên xác suất. Vì vậy AI có thể tạo ra thông tin **nghe đúng nhưng thực tế sai** (gọi là "ảo giác" — hallucination).
-:::
-
-::: notes
-Đây là slide quan trọng nhất của phần lý thuyết. Nhấn mạnh: AI dự đoán, không suy nghĩ. Vì vậy cần kiểm chứng kết quả. Sẽ quay lại chủ đề này ở buổi 2 (Responsible AI).
-:::
-
-## Google Gemini — Vị trí trong hệ sinh thái Google
-
-::: columns
-::: {.column width="50%"}
-### Gemini (gemini.google.com)
-- Trò chuyện trực tiếp với AI
-- Upload file (PDF, ảnh, bảng biểu)
-- Tạo và chỉnh sửa nội dung
-- Tìm kiếm web tích hợp
-- Tạo hình ảnh
-:::
-
-::: {.column width="50%"}
-### NotebookLM (notebooklm.google.com)
-- AI trả lời **chỉ từ tài liệu bạn cung cấp**
-- Có trích dẫn nguồn cụ thể
-- Tạo tóm tắt, FAQ, Audio Overview
-- Không "bịa" thông tin ngoài nguồn
-:::
-:::
-
-. . .
-
-> **Hôm nay bạn sẽ thực hành cả hai công cụ này.**
-
-## Gemini miễn phí vs. Gemini Advanced
-
-| Tính năng | Miễn phí | Advanced |
-|-----------|----------|----------|
-| Trò chuyện cơ bản | ✅ | ✅ |
-| Mô hình mới nhất | Hạn chế | ✅ Đầy đủ |
-| Upload file | Hạn chế | ✅ Không giới hạn |
-| Tích hợp Google Workspace | ❌ | ✅ |
-| Tạo hình ảnh nâng cao | Hạn chế | ✅ |
-| Gems (AI tùy chỉnh) | Hạn chế | ✅ |
-
-::: {.callout-tip}
-Bạn không cần Gemini Advanced để thực hành hôm nay. Phiên bản miễn phí đủ cho hầu hết bài tập.
-:::
-
-::: notes
-Lưu ý: tên gọi và tính năng các gói Gemini có thể thay đổi. Kiểm tra gemini.google.com để cập nhật mới nhất. Slide này cần được review định kỳ.
-:::
-
-## Prompt là gì?
-
-**Prompt** = câu lệnh / yêu cầu bạn đưa cho AI
-
-::: columns
-::: {.column width="50%"}
-### ❌ Prompt kém
-- "Viết cho tôi cái gì đó"
-- "Tóm tắt"
-- "Giúp tôi"
-:::
-
-::: {.column width="50%"}
-### ✅ Prompt tốt
-- "Viết email mời họp khoa ngày thứ 5, giọng trang trọng, 150 từ"
-- "Tóm tắt bài báo này trong 5 gạch đầu dòng, tập trung vào phương pháp và kết quả"
-:::
-:::
-
-. . .
-
-> **Viết prompt tốt = kỹ năng quan trọng nhất khi dùng AI.** Phần tiếp theo sẽ thực hành kỹ năng này.
-
-::: notes
-Giới thiệu nhanh khái niệm prompt. Chi tiết prompt engineering sẽ ở phần 2 (Gemini Hands-on). Slide này chỉ là cầu nối.
-:::
-
-## Kiểm tra hiểu biết nhanh {.exercise}
-
-::: {style="color: white; font-size: 1.1em;"}
-**Trả lời nhanh** (thảo luận cặp — 2 phút):
-
-1. AI tạo sinh khác gì với tìm kiếm Google truyền thống?
-2. Tại sao AI có thể tạo ra thông tin sai?
-3. Nêu 1 tác vụ trong công việc/học tập mà bạn muốn thử với Gemini
-
-→ Chia sẻ với cả lớp
-:::
-
-::: notes
-Bài kiểm tra nhanh để đảm bảo học viên nắm được 3 ý chính trước khi chuyển sang thực hành: (1) GenAI tạo nội dung mới, không chỉ tìm kiếm, (2) AI dự đoán nên có thể sai, (3) liên hệ với công việc thực tế.
-:::
-
-## Sẵn sàng thực hành! {.section}
-
-::: {style="color: white; font-size: 1.3em; text-align: center;"}
-Nghỉ giải lao 10 phút
-
-Sau giải lao → Thực hành viết prompt trong Google Gemini
-:::
+<div class="hero-copy" style="margin-top: 18px;">
+Từ đây, chúng ta chuyển sang phần Gemini hands-on: cách bật Gemini, cách đặt prompt tốt hơn, và cách dùng Gemini ngay trong Gmail, Docs, Sheets, Slides.
+</div>

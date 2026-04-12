@@ -1,383 +1,409 @@
 ---
 title: "Thực hành Google Gemini"
-subtitle: "Viết prompt — Cải thiện prompt — Bài tập theo vai trò"
-format: revealjs
+subtitle: "Prompting • Gmail • Docs • Sheets • Slides"
+format:
+  revealjs:
+    title-slide: false
+    theme: default
+    css: ../reference-slides.css
+    slide-number: c/t
+    progress: true
+    controls: true
+    hash: true
+    transition: fade
+    center: false
+    width: 1440
+    height: 810
+    footer: "BIODAS • Session 1 • Gemini Hands-On"
 ---
 
-# Thực hành Gemini {.section}
+## Gemini Hands-On {.section .center-slide}
 
-::: {style="color: white; font-size: 1.3em; text-align: center;"}
-75 phút thực hành
+<div class="time-pill">9:00–10:15</div>
 
-Mở [gemini.google.com](https://gemini.google.com) ngay bây giờ
+## Google Gemini trong Gmail, Docs, Sheets và Slides { .cover-title }
+
+<div class="hero-copy">
+Phần này bám sát hai nguồn HTML tham chiếu: <strong>Gemini AI — Biến Gmail, Docs, Sheets thành trợ lý riêng 24/7</strong> và <strong>7 Kỹ thuật Prompt Engineering</strong>.
+</div>
+
+<div class="chip-row">
+  <span class="chip pink">Gemini sống trong Google</span>
+  <span class="chip blue">Prompt engineering</span>
+  <span class="chip green">Gmail</span>
+  <span class="chip teal">Sheets</span>
+  <span class="chip yellow">Slides</span>
+</div>
+
+---
+
+## Gemini Là Gì? Tại Sao Nó Đặc Biệt?
+
+<div class="quote-box">
+  <strong>“Khác biệt lớn nhất: Gemini sống TRONG Google.”</strong>
+</div>
+
+:::: {.card-grid-2}
+::: {.compare-card .before}
+<span class="label">Dùng AI thông thường</span>
+
+Claude và ChatGPT là apps riêng — bạn phải copy text từ Gmail → paste vào AI → copy output → paste lại Gmail.
+
+**8 bước. 5 phút.**
 :::
+::: {.compare-card .after}
+<span class="label">Dùng Gemini trong Google Workspace</span>
 
-::: notes
-Đảm bảo tất cả học viên đã đăng nhập Gemini. Dành 2 phút để hỗ trợ ai gặp vấn đề truy cập.
+Gemini khác. Nó sống ngay bên trong Gmail, Docs, Sheets, Slides. Không cần copy-paste. Không cần tab mới.
+
+**2 bước. 10 giây.**
 :::
+::::
 
-## Phần này bạn sẽ học
+<div class="note-box">
+Nếu bạn đang dùng Gmail, Google Docs hoặc Sheets mỗi ngày mà chưa bật Gemini — bạn đang tự “phạt” mình 2-3 giờ/ngày mà không biết.
+</div>
 
-1. Cấu trúc một prompt hiệu quả
-2. 5 kỹ thuật cải thiện prompt
-3. Thực hành viết prompt cho công việc thực tế
-4. So sánh prompt yếu vs. prompt mạnh
-5. Bài tập theo vai trò (giảng viên, cán bộ, nghiên cứu sinh, sinh viên)
+---
 
-## Công thức Prompt 5 thành phần
+## Gemini Làm Được Gì?
 
-::: {style="font-size: 0.95em;"}
-| # | Thành phần | Giải thích | Ví dụ |
-|---|-----------|------------|-------|
-| 1 | **Vai trò** | AI đóng vai gì? | "Bạn là chuyên gia thiết kế chương trình đào tạo" |
-| 2 | **Bối cảnh** | Tình huống, nền tảng | "Tôi đang chuẩn bị đề cương môn Thống kê ứng dụng" |
-| 3 | **Yêu cầu cụ thể** | Nhiệm vụ chính | "Viết 5 chuẩn đầu ra (CLO) cho môn này" |
-| 4 | **Định dạng** | Hình thức đầu ra | "Trình bày dạng bảng, mỗi CLO có động từ Bloom" |
-| 5 | **Ràng buộc** | Giới hạn | "Tập trung vào bậc đại học, không quá 200 từ" |
+| Nơi | Khả năng |
+|---|---|
+| Gmail | Viết email, reply, tóm tắt thread dài, tìm thông tin |
+| Google Docs | Viết, tóm tắt, brainstorm, format, dịch |
+| Google Sheets | Tạo công thức, phân tích data, chart, pivot table |
+| Google Slides | Tạo slide từ outline, format, thêm hình |
+| Google Meet | Tóm tắt cuộc họp, tạo notes tự động |
+| Google Drive | Tìm file thông minh, tóm tắt tài liệu |
+
+---
+
+## Kích Hoạt Gemini Trong Google Workspace
+
+:::: {.timeline-grid}
+::: {.step-card}
+<div class="step-num">1</div>
+### Kiểm tra Gemini
+Mở Gmail → nhìn góc phải → nếu thấy biểu tượng Gemini (✨) → đã bật.
 :::
-
-. . .
-
-> **Mẹo**: Không phải lúc nào cũng cần đủ 5 thành phần. Nhưng càng cụ thể → kết quả càng tốt.
-
-::: notes
-Đây là framework cốt lõi. Viết lên bảng hoặc để slide hiển thị trong lúc học viên thực hành. Nhấn mạnh: yêu cầu cụ thể là thành phần quan trọng nhất.
+::: {.step-card}
+<div class="step-num">2</div>
+### Bật Gemini
+Vào `gemini.google.com` → đăng nhập bằng Google Account → đồng ý Terms of Service → quay lại Gmail.
 :::
-
-## Demo trực tiếp: Prompt cơ bản → nâng cao {.demo}
-
-::: {style="color: white;"}
-### Xem giảng viên làm trước, sau đó bạn làm theo
-
-**Prompt cơ bản:**
-
-> Viết email mời họp
-
-**Prompt nâng cao (áp dụng công thức):**
-
-> Bạn là thư ký khoa Kinh tế. Viết email mời giảng viên trong khoa họp về kế hoạch đào tạo học kỳ 2. Thời gian: thứ 4 tuần tới, 14h00, phòng A302. Giọng điệu trang trọng, lịch sự. Độ dài khoảng 150 từ. Đính kèm chương trình họp 3 điểm.
+::: {.step-card}
+<div class="step-num">3</div>
+### Cài đặt ngôn ngữ
+Gemini hiểu tiếng Việt, nhưng để output tự nhiên hơn: thêm “trả lời bằng tiếng Việt”.
 :::
-
-::: notes
-Mở Gemini, gõ prompt cơ bản trước, cho thấy kết quả chung chung. Sau đó gõ prompt nâng cao, so sánh chất lượng. Hỏi lớp: "Thấy khác biệt gì?"
-:::
-
-## 5 kỹ thuật cải thiện prompt
-
-### 1. Thêm vai trò (Role)
-
-::: columns
-::: {.column width="50%"}
-**Trước**
-
-> Giải thích blockchain
-:::
-
-::: {.column width="50%"}
-**Sau**
-
-> Bạn là giảng viên công nghệ thông tin. Giải thích blockchain cho sinh viên năm nhất, không dùng thuật ngữ chuyên sâu, trong 100 từ.
-:::
-:::
-
-::: notes
-Mỗi kỹ thuật chiếm 1 slide. Cho học viên thử ngay trên Gemini sau mỗi kỹ thuật nếu thời gian cho phép.
-:::
-
-## 5 kỹ thuật cải thiện prompt (tiếp)
-
-### 2. Yêu cầu định dạng cụ thể (Format)
-
-::: columns
-::: {.column width="50%"}
-**Trước**
-
-> Liệt kê lợi ích của AI trong giáo dục
-:::
-
-::: {.column width="50%"}
-**Sau**
-
-> Liệt kê 5 lợi ích của AI trong giáo dục đại học. Trình bày dạng bảng với 3 cột: Lợi ích, Mô tả ngắn, Ví dụ cụ thể.
-:::
-:::
-
-## 5 kỹ thuật cải thiện prompt (tiếp)
-
-### 3. Cung cấp ví dụ mẫu (Few-shot)
-
-::: columns
-::: {.column width="50%"}
-**Trước**
-
-> Viết câu hỏi trắc nghiệm về quang hợp
-:::
-
-::: {.column width="50%"}
-**Sau**
-
-> Viết 3 câu hỏi trắc nghiệm 4 phương án về quang hợp cho sinh viên Sinh học năm 2. Theo mẫu sau:
->
-> **Câu hỏi**: [Nội dung]
-> **A.** [Đáp án] **B.** [Đáp án]
-> **C.** [Đáp án] **D.** [Đáp án]
-> **Đáp án đúng**: [X]
-> **Giải thích**: [Ngắn gọn]
-:::
-:::
-
-## 5 kỹ thuật cải thiện prompt (tiếp)
-
-### 4. Chia nhỏ yêu cầu phức tạp (Chain)
-
-Thay vì 1 prompt dài, chia thành chuỗi hội thoại:
-
-| Bước | Prompt |
-|------|--------|
-| 1 | "Tóm tắt bài báo này trong 5 điểm chính" |
-| 2 | "Phân tích phương pháp nghiên cứu trong bài" |
-| 3 | "Gợi ý 3 hướng nghiên cứu tiếp theo dựa trên kết quả" |
-| 4 | "Viết đoạn tổng quan tài liệu 200 từ dựa trên phân tích trên" |
-
-> **Mẹo**: Mỗi bước xây dựng trên kết quả bước trước. Gemini nhớ ngữ cảnh trong cùng cuộc hội thoại.
-
-## 5 kỹ thuật cải thiện prompt (tiếp)
-
-### 5. Yêu cầu chỉnh sửa lặp lại (Iterate)
-
-Sau khi nhận kết quả đầu tiên, hãy yêu cầu cải thiện:
-
-- "Viết lại ngắn gọn hơn"
-- "Thêm ví dụ cụ thể cho điểm thứ 3"
-- "Chuyển sang giọng điệu thân thiện hơn"
-- "Giữ cấu trúc nhưng đổi ví dụ sang lĩnh vực nông nghiệp"
-- "Dịch sang tiếng Anh học thuật"
-
-. . .
-
-::: {.callout-tip}
-### Quy tắc 3 lần
-Hầu hết prompt cần **2–3 lần chỉnh sửa** để cho kết quả tốt nhất. Đừng kỳ vọng hoàn hảo từ lần đầu.
-:::
-
-::: notes
-Nhấn mạnh: AI là quá trình hội thoại, không phải một lần ra lệnh. Khuyến khích học viên "đối thoại" với Gemini.
-:::
-
-# Bài tập thực hành {.section}
-
-::: {style="color: white; font-size: 1.2em;"}
-4 bài tập — Từ cơ bản đến nâng cao
-:::
-
-## Bài tập 1: So sánh Prompt yếu vs. mạnh {.exercise}
-
-::: {style="color: white; font-size: 0.9em;"}
-
-| | Chi tiết |
-|---|---------|
-| **Mục tiêu** | Nhận biết sự khác biệt giữa prompt yếu và prompt mạnh |
-| **Đối tượng** | Tất cả học viên |
-| **Công cụ** | Google Gemini |
-| **Thời gian** | 10 phút |
-| **Nhiệm vụ** | Gõ cả 2 prompt vào Gemini, so sánh kết quả |
-
-**Prompt yếu:** "Viết báo cáo"
-
-**Prompt mạnh:** "Bạn là trợ lý hành chính đại học. Viết báo cáo tổng kết hoạt động nghiên cứu khoa học của khoa trong học kỳ 1/2025-2026. Gồm: tổng quan, thống kê bài báo, hội thảo, đề tài, và đề xuất. Dài khoảng 500 từ, giọng trang trọng."
-
-**Debrief:** Kết quả khác nhau như thế nào? Thành phần nào của prompt mạnh tạo ra sự khác biệt lớn nhất?
-:::
-
-::: notes
-Cho học viên 10 phút. Sau đó mời 2-3 người chia sẻ. Nhấn mạnh: cùng AI, prompt khác → kết quả rất khác.
-:::
-
-## Bài tập 2: Viết & cải thiện Prompt {.exercise}
-
-::: {style="color: white; font-size: 0.9em;"}
-
-| | Chi tiết |
-|---|---------|
-| **Mục tiêu** | Áp dụng công thức 5 thành phần và kỹ thuật iterate |
-| **Đối tượng** | Tất cả học viên |
-| **Công cụ** | Google Gemini |
-| **Thời gian** | 15 phút |
-
-**Nhiệm vụ:**
-
-1. Chọn 1 tác vụ từ công việc thực tế của bạn
-2. Viết prompt cơ bản (1-2 câu) → gửi cho Gemini
-3. Viết lại prompt áp dụng công thức 5 thành phần → gửi lại
-4. Yêu cầu Gemini chỉnh sửa kết quả ít nhất 2 lần
-5. So sánh kết quả lần 1 vs. lần cuối
-
-**Sai lầm thường gặp:** Prompt quá chung chung, không nêu bối cảnh, không yêu cầu định dạng cụ thể.
-
-**Debrief:** Kết quả cải thiện bao nhiêu sau 3 lần? Bước nào tạo ra sự khác biệt lớn nhất?
-:::
-
-::: notes
-Đi quanh lớp hỗ trợ. Gợi ý tác vụ cho ai chưa nghĩ ra: viết email, tóm tắt tài liệu, lập kế hoạch, soạn câu hỏi.
-:::
-
-## Bài tập 3: Tác vụ theo vai trò {.exercise}
-
-::: {style="color: white; font-size: 0.85em;"}
-
-| | Chi tiết |
-|---|---------|
-| **Mục tiêu** | Áp dụng Gemini vào công việc cụ thể theo vai trò |
-| **Thời gian** | 20 phút |
-| **Công cụ** | Google Gemini |
-
-**Chọn tác vụ phù hợp với vai trò của bạn:**
-
-**Giảng viên** → Soạn đề cương chi tiết 1 buổi dạy (chủ đề tự chọn)
-*Prompt gợi ý:* "Bạn là chuyên gia thiết kế giảng dạy. Soạn kế hoạch bài giảng 90 phút về [chủ đề] cho sinh viên năm [X]. Gồm: mục tiêu, hoạt động, tài liệu, đánh giá. Dạng bảng."
-
-**Cán bộ hành chính** → Soạn công văn hoặc tóm tắt quy trình
-*Prompt gợi ý:* "Bạn là chuyên viên hành chính đại học. Viết công văn thông báo lịch nghỉ lễ và phân công trực cho khoa, giọng trang trọng, đúng thể thức công văn Việt Nam."
-
-**Nghiên cứu sinh** → Viết tóm tắt nghiên cứu (abstract) hoặc đánh giá tài liệu
-*Prompt gợi ý:* "Bạn là nhà nghiên cứu. Viết abstract 250 từ cho nghiên cứu về [chủ đề]. Gồm: bối cảnh, mục tiêu, phương pháp, kết quả chính, kết luận. Theo cấu trúc IMRAD."
-
-**Sinh viên** → Lập dàn ý bài luận hoặc ôn tập môn học
-*Prompt gợi ý:* "Tôi là sinh viên năm 3 ngành [X]. Giúp tôi lập dàn ý bài tiểu luận 3000 từ về [chủ đề]. Gồm: luận điểm chính, các phần, nguồn tham khảo gợi ý."
-:::
-
-::: notes
-Bài tập quan trọng nhất. Cho 20 phút. Khuyến khích học viên iterate ít nhất 2 lần. Mời chia sẻ kết quả sau khi hoàn thành. Nhắc nhở: AI hỗ trợ soạn thảo, nhưng nội dung chuyên môn cần kiểm tra lại.
-:::
-
-## Case Study: Giảng viên chuẩn bị bài giảng {.demo}
-
-::: {style="color: white; font-size: 0.9em;"}
-### Tình huống
-TS. Minh cần chuẩn bị bài giảng mới về "Phân tích dữ liệu với Python" cho lớp cao học. Chỉ còn 2 ngày.
-
-### Chuỗi prompt trong Gemini
-
-| Bước | Prompt | Mục đích |
-|------|--------|----------|
-| 1 | "Gợi ý cấu trúc bài giảng 3 tiếng về phân tích dữ liệu với Python cho học viên cao học, có kiến thức thống kê cơ bản" | Dàn ý tổng thể |
-| 2 | "Viết 4 chuẩn đầu ra cho bài giảng này, dùng động từ Bloom bậc 3-4" | Mục tiêu bài học |
-| 3 | "Tạo 1 bài tập thực hành 30 phút dùng bộ dữ liệu bán hàng mẫu" | Bài tập |
-| 4 | "Viết 5 câu hỏi kiểm tra nhanh cuối buổi" | Đánh giá |
-
+::: {.step-card}
+<div class="step-num">4</div>
 ### Lưu ý
-TS. Minh cần **kiểm tra tính chính xác** của code Python và nội dung chuyên môn trước khi sử dụng.
+Gemini trong Workspace cần Google Workspace account; nếu dùng Gmail miễn phí, các tính năng có thể giới hạn hơn.
 :::
+::::
 
-::: notes
-Đọc case study cho lớp. Nếu có thời gian, demo trực tiếp chuỗi prompt này trên Gemini. Nhấn mạnh: AI giúp tiết kiệm thời gian soạn bài nhưng cần review chuyên môn.
+---
+
+## Chất Lượng Đầu Ra Phụ Thuộc Vào Cách Ra Lệnh
+
+<div class="quote-box">
+  <strong>Có 2 loại người dùng AI: người gõ “viết email cho tôi” rồi than “AI viết dở quá” — và người gõ 1 câu prompt chuẩn, nhận kết quả xài được ngay.</strong>
+</div>
+
+<div class="hero-copy" style="margin-top:18px;">
+Khác biệt? Không phải AI. Mà là cách bạn ra lệnh.
+</div>
+
+---
+
+## Cheat Sheet — 7 Kỹ Thuật Prompt Engineering
+
+| # | Kỹ thuật | Dùng khi | Độ khó |
+|---|---|---|---|
+| 1 | Chain-of-Thought | Câu hỏi phức tạp, cần logic | Dễ |
+| 2 | Few-Shot | Cần output theo style cụ thể | Dễ |
+| 3 | Role-Playing | Cần góc nhìn chuyên gia | Dễ |
+| 4 | Structured Output | Cần format chuẩn | Trung bình |
+| 5 | Tree-of-Thought | Chưa biết hướng nào tốt | Trung bình |
+| 6 | Iterative Refinement | Mọi prompt phức tạp | Dễ |
+| 7 | Context Stacking | Yêu cầu chuyên sâu, quan trọng | Cao |
+
+---
+
+## 4 Kỹ Thuật Dùng Nhiều Nhất Trong Lớp Học Hôm Nay
+
+:::: {.card-grid-2}
+::: {.panel .green}
+<div class="panel-title">Chain-of-Thought</div>
+
+“Hãy suy nghĩ từng bước trước khi trả lời.”
+
+Ra quyết định, debug vấn đề, lập kế hoạch.
 :::
+::: {.panel .yellow}
+<div class="panel-title">Few-Shot</div>
 
-## Case Study: Cán bộ tóm tắt tài liệu {.demo}
+Cho 2–3 ví dụ → AI tự hiểu pattern và làm theo.
 
-::: {style="color: white; font-size: 0.9em;"}
-### Tình huống
-Chị Hoa, chuyên viên phòng Đào tạo, cần tóm tắt 3 thông tư mới về đào tạo tín chỉ để báo cáo ban giám hiệu.
-
-### Chuỗi prompt trong Gemini
-
-| Bước | Prompt | Mục đích |
-|------|--------|----------|
-| 1 | Upload 3 file PDF → "Tóm tắt nội dung chính của từng văn bản trong 5 gạch đầu dòng" | Tổng quan |
-| 2 | "So sánh 3 văn bản: điểm giống nhau và khác nhau, dạng bảng" | So sánh |
-| 3 | "Liệt kê các thay đổi ảnh hưởng trực tiếp đến quy trình đào tạo của trường đại học" | Ảnh hưởng thực tế |
-| 4 | "Viết bản tóm tắt 1 trang cho ban giám hiệu, giọng trang trọng" | Sản phẩm cuối |
-
-### Lưu ý
-Chị Hoa cần **đối chiếu với văn bản gốc** và **không upload tài liệu mật** lên Gemini.
+Viết theo giọng cố định, format đặc thù, dịch chuyên ngành.
 :::
+::: {.panel .violet}
+<div class="panel-title">Role-Playing</div>
 
-## Case Study: Nghiên cứu sinh tổng hợp tài liệu {.demo}
-
-::: {style="color: white; font-size: 0.9em;"}
-### Tình huống
-Anh Tuấn, NCS ngành Môi trường, cần viết tổng quan tài liệu cho luận án về ô nhiễm nước ngầm.
-
-### Chuỗi prompt trong Gemini
-
-| Bước | Prompt | Mục đích |
-|------|--------|----------|
-| 1 | "Bạn là nhà nghiên cứu môi trường. Gợi ý 5 chủ đề phụ quan trọng cho tổng quan tài liệu về ô nhiễm nước ngầm tại Việt Nam" | Cấu trúc |
-| 2 | "Viết đoạn tổng quan 300 từ cho chủ đề phụ thứ nhất, giọng học thuật" | Draft |
-| 3 | "Chỉ ra những thuật ngữ chuyên ngành trong đoạn trên và giải thích bằng tiếng Việt" | Thuật ngữ |
-| 4 | "Gợi ý từ khóa tìm kiếm trên Google Scholar cho chủ đề này" | Hướng dẫn tìm nguồn |
-
-### Lưu ý
-Anh Tuấn cần **xác minh mọi tài liệu tham khảo** mà Gemini gợi ý — AI có thể tạo ra trích dẫn không tồn tại.
+“Bạn là...” trước khi yêu cầu → AI nhập vai theo chuyên môn và góc nhìn cụ thể.
 :::
+::: {.panel .blue}
+<div class="panel-title">Context Stacking</div>
 
-## Case Study: Sinh viên ôn tập {.demo}
-
-::: {style="color: white; font-size: 0.9em;"}
-### Tình huống
-Lan, sinh viên năm 3 ngành Quản trị kinh doanh, cần ôn tập cho kỳ thi cuối kỳ môn Marketing.
-
-### Chuỗi prompt trong Gemini
-
-| Bước | Prompt | Mục đích |
-|------|--------|----------|
-| 1 | "Tôi là sinh viên QTKD năm 3. Tóm tắt 10 khái niệm quan trọng nhất trong Marketing cơ bản, mỗi khái niệm 2-3 câu" | Ôn tập nhanh |
-| 2 | "Tạo 10 câu hỏi trắc nghiệm về các khái niệm trên, có đáp án và giải thích" | Tự kiểm tra |
-| 3 | "Giải thích mô hình 4P bằng ví dụ thực tế từ thị trường Việt Nam" | Hiểu sâu |
-| 4 | "Tạo sơ đồ tư duy (dạng text) cho chương Marketing Mix" | Tổng hợp |
-
-### Lưu ý
-Lan nên **so sánh với giáo trình** và không sao chép nguyên văn kết quả AI vào bài thi.
+Ai bạn là → Bạn cần gì → Background → Constraints → Output format.
 :::
+::::
 
-## Bài tập 4: Thử thách cải thiện Prompt {.exercise}
+<div class="note-box">
+Theo source, Context Stacking là kỹ thuật mạnh nhất vì nó kết hợp Role, Structure, Chain-of-Thought và Constraints.
+</div>
 
-::: {style="color: white; font-size: 0.9em;"}
+---
 
-| | Chi tiết |
-|---|---------|
-| **Mục tiêu** | Cải thiện prompt yếu thành prompt mạnh |
-| **Đối tượng** | Tất cả học viên |
-| **Công cụ** | Google Gemini |
-| **Thời gian** | 10 phút |
+## Gmail — Reply 200 Email Trong 30 Phút
 
-**Nhiệm vụ:** Cải thiện các prompt yếu sau đây và gửi cho Gemini:
+:::: {.card-grid-2}
+::: {.panel .red}
+<div class="panel-title">3 tính năng nổi bật</div>
 
-1. "Viết bài" → Cải thiện thành prompt đầy đủ
-2. "Dịch cho tôi" → Cải thiện thành prompt dịch thuật chuyên ngành
-3. "Phân tích số liệu" → Cải thiện thành prompt phân tích cụ thể
+- **Help me write** — viết email tự động
+- **Summarize this email** — tóm tắt thread dài
+- **More options** — Formalize, Casual, Shorten, Elaborate
 
-**Tiêu chí đánh giá:** Prompt cải thiện có đủ ít nhất 3/5 thành phần trong công thức?
+**Ví dụ source**
 
-**Sai lầm thường gặp:**
-
-- Quên nêu bối cảnh / đối tượng
-- Không yêu cầu định dạng đầu ra
-- Prompt quá dài nhưng thiếu trọng tâm
+“Reply cảm ơn khách hàng đã đặt hàng, xác nhận giao trong 3 ngày”
 :::
+::: {.panel .green}
+<div class="panel-title">Workflow hàng ngày của Steve</div>
 
-::: notes
-Bài tập nhanh trước giải lao. Mời 2-3 học viên đọc prompt cải thiện cho cả lớp nghe và nhận xét.
+1. Mở Gmail → sort by **Unread**
+2. Email quan trọng → đọc + “Help me write” reply
+3. Email FYI → “Summarize” → archive
+4. Email spam → delete
+
+<div class="big-number">30 phút</div>
+200 email xong trong 30 phút thay vì 2 giờ
 :::
+::::
 
-## Mẹo sử dụng Gemini hiệu quả
+---
 
-1. **Cuộc hội thoại mới** cho mỗi chủ đề/tác vụ khác
-2. **Upload file** thay vì copy-paste nội dung dài
-3. **Iterate** — yêu cầu chỉnh sửa nếu kết quả chưa ưng ý
-4. **Tiếng Việt** — Gemini hỗ trợ tiếng Việt tốt
-5. **Kiểm tra kết quả** trước khi sử dụng chính thức
-6. **Không chia sẻ thông tin nhạy cảm** — tránh upload tài liệu mật, dữ liệu cá nhân
+## 10 Prompt Hay Nhất Cho Gmail + Gemini
 
-::: {.callout-warning}
-### Nhắc nhở
-AI là công cụ hỗ trợ. Bạn vẫn là người ra quyết định cuối cùng. Luôn kiểm chứng trước khi sử dụng.
+:::: {.prompt-grid}
+::: {.prompt-card}
+<h4>Prompt 01–05</h4>
+
+1. Viết email xin lỗi vì delay giao hàng, offer giảm 15%
+2. Reply từ chối cuộc họp, đề xuất họp vào thứ 5 tuần sau
+3. Tóm tắt toàn bộ thread này thành 3 bullet points
+4. Viết email follow-up sau 1 tuần không phản hồi
+5. Reply xác nhận nhận được brief, sẽ gửi proposal trong 48h
 :::
+::: {.prompt-card}
+<h4>Prompt 06–10</h4>
 
-## Sẵn sàng cho NotebookLM! {.section}
-
-::: {style="color: white; font-size: 1.3em; text-align: center;"}
-Nghỉ giải lao 15 phút
-
-Sau giải lao → Thực hành NotebookLM
+6. Viết email giới thiệu sản phẩm mới cho khách VIP
+7. Reply email phàn nàn, xin lỗi + giải pháp cụ thể
+8. Viết email mời họp team, kèm agenda 3 điểm
+9. Reply đồng ý với quote, yêu cầu gửi hợp đồng
+10. Viết email nghỉ phép 3 ngày, bàn giao việc cho Minh
 :::
+::::
+
+---
+
+## Google Docs — Viết Tài Liệu Nhanh 5x
+
+:::: {.card-grid-3}
+::: {.panel .blue}
+<div class="panel-title">Cách gọi Gemini</div>
+
+- Mở Google Docs → gõ `@`
+- Chọn **Help me write**
+- Hoặc bôi đen text → click biểu tượng Gemini → chọn action
+:::
+::: {.panel .green}
+<div class="panel-title">5 việc Gemini làm giỏi nhất</div>
+
+1. Viết bản nháp đầu tiên  
+2. Tóm tắt tài liệu  
+3. Đổi tone  
+4. Brainstorm  
+5. Dịch + localize
+:::
+::: {.panel .pink}
+<div class="panel-title">Mẹo của Steve</div>
+
+Dùng Gemini viết bản nháp 80% → bạn chỉnh 20% = tốc độ viết tăng 5x mà vẫn giữ đúng giọng của mình.
+:::
+::::
+
+<div class="chip-row">
+  <span class="chip blue">@Help me write</span>
+  <span class="chip green">Summarize in 5 bullet points</span>
+  <span class="chip pink">Rewrite in a more professional tone</span>
+  <span class="chip yellow">Cho 10 ý tưởng tên chiến dịch</span>
+  <span class="chip teal">Dịch nhưng giữ ngữ cảnh Việt Nam</span>
+</div>
+
+---
+
+## Google Sheets — Killer Feature
+
+:::: {.card-grid-2}
+::: {.compare-card .before}
+<span class="label">Trước Gemini</span>
+
+Viết công thức VLOOKUP → SUMIF → Pivot Table → Format chart → Check lỗi.
+
+**1–2 giờ Excel.**
+:::
+::: {.compare-card .after}
+<span class="label">Với Gemini Sheets</span>
+
+Click Gemini → gõ “Phân tích doanh thu theo tháng” → Done.
+
+**30 giây.**
+:::
+::::
+
+<div class="note-box">
+Source gọi đây là “killer feature” vì bạn không còn bắt đầu từ công thức, mà bắt đầu từ ý định bằng ngôn ngữ tự nhiên.
+</div>
+
+---
+
+## 10 Prompt Cho Google Sheets
+
+:::: {.prompt-grid}
+::: {.prompt-card}
+<h4>Prompt 01–05</h4>
+
+1. Tính tổng doanh thu theo tháng, hiển thị chart cột
+2. Top 10 sản phẩm bán chạy nhất quý 3
+3. Tạo pivot table theo khu vực và loại sản phẩm
+4. So sánh doanh thu Q1 vs Q2, highlight tăng/giảm
+5. Tìm tất cả đơn hàng > 10 triệu trong tháng 4
+:::
+::: {.prompt-card}
+<h4>Prompt 06–10</h4>
+
+6. Tính tỷ lệ hoàn hàng theo danh mục
+7. Tạo công thức tính commission cho sales team
+8. Forecast doanh thu 3 tháng tới dựa trên trend
+9. Color code: xanh nếu đạt target, đỏ nếu chưa
+10. Tóm tắt insights chính từ dataset này
+:::
+::::
+
+---
+
+## Case Study — Google Sheets
+
+:::: {.card-grid-2}
+::: {.panel .green}
+<div class="panel-title">Case study thực tế</div>
+
+**Input:** 5000 dòng data quảng cáo Facebook
+
+**Prompt:** “Phân tích chi phí per lead theo chiến dịch, so sánh với tháng trước, highlight chiến dịch nào nên tắt”
+
+**Output:** Bảng phân tích + chart + khuyến nghị
+:::
+::: {.metric-card}
+<div class="big-number">30 giây</div>
+<p>Thay cho khoảng 3 giờ Excel</p>
+:::
+::::
+
+---
+
+## Google Slides — Tạo Deck 20 Slide Trong 10 Phút
+
+:::: {.timeline-grid}
+::: {.step-card}
+<div class="step-num">1</div>
+### Viết outline
+Chuẩn bị dàn ý hoặc key points trong Docs.
+:::
+::: {.step-card}
+<div class="step-num">2</div>
+### Mở Slides
+Click Gemini ở thanh bên phải.
+:::
+::: {.step-card}
+<div class="step-num">3</div>
+### Gemini dựng cấu trúc
+Tạo 15–20 slide đầu tiên từ outline, brief hoặc mục tiêu.
+:::
+::: {.step-card}
+<div class="step-num">4</div>
+### Con người chỉnh final
+Theme, hình, font, số liệu, biểu đồ và nhịp kể chuyện.
+:::
+::::
+
+<div class="warn-box">
+Theo source: Gemini tạo structure tốt nhưng design trung bình. Cách dùng thông minh là để Gemini dựng khung trước, sau đó chỉnh template hoặc qua công cụ thiết kế để hoàn thiện.
+</div>
+
+---
+
+## Gemini Free vs Gemini Advanced
+
+| Tính năng | Free | Advanced ($20/tháng) |
+|---|---|---|
+| Gemini chat | ✅ | ✅ |
+| Gemini trong Gmail | Giới hạn | Không giới hạn |
+| Gemini trong Docs | Giới hạn | Không giới hạn |
+| Model mạnh nhất | Gemini Flash | Gemini Ultra |
+| Upload file lớn | ❌ | ✅ |
+| Gems (Custom AI) | ❌ | ✅ |
+
+---
+
+## Bài Tập Theo Vai Trò
+
+:::: {.role-grid}
+::: {.prompt-card}
+<h4>Giảng viên</h4>
+
+- Soạn outline buổi dạy 90 phút
+- Tạo rubric hoặc câu hỏi kiểm tra
+- Dựng deck 10 slide từ lesson plan
+:::
+::: {.prompt-card}
+<h4>Cán bộ hành chính</h4>
+
+- Viết email/thông báo
+- Tóm tắt một thread dài
+- Tạo bảng tổng hợp số liệu trong Sheets
+:::
+::: {.prompt-card}
+<h4>Nghiên cứu sinh</h4>
+
+- Tóm tắt tài liệu
+- So sánh 2 phương pháp
+- Dựng outline bài trình bày seminar
+:::
+::: {.prompt-card}
+<h4>Sinh viên</h4>
+
+- Lập dàn ý bài luận
+- Tạo bộ câu hỏi ôn tập
+- Chuyển ghi chú thành slide thuyết trình
+:::
+::::
+
+<div class="note-box">
+Yêu cầu bắt buộc: chọn ít nhất <strong>1 kỹ thuật prompt</strong> và <strong>1 công cụ Google</strong> phù hợp với tác vụ.
+</div>

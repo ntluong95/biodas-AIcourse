@@ -19,29 +19,29 @@ Sau khóa học, học viên có thể:
 
 ## Lịch trình
 
-### Buổi 1: Trực tiếp (4 giờ) — Thực hành với Gemini
+### Buổi 1: Trực tuyến (4 giờ) — Tìm hiểu về Google Gemini và NotebookLM
 
 | Thời gian     | Nội dung                                                                 |
 |---------------|--------------------------------------------------------------------------|
-| 0:00 – 0:15   | **Khai mạc & giới thiệu** — Mục tiêu, lịch trình, làm quen            |
-| 0:15 – 0:50   | **Nền tảng AI** — Lịch sử ngắn, ML, LLM, AI tạo sinh                  |
-| 0:50 – 1:00   | *Nghỉ giải lao*                                                         |
-| 1:00 – 2:15   | **Thực hành Gemini** — Viết prompt, cải thiện prompt, bài tập theo vai trò |
-| 2:15 – 2:30   | *Nghỉ giải lao*                                                         |
-| 2:30 – 3:30   | **NotebookLM** — Tổng hợp tài liệu từ nguồn, Audio Overview            |
-| 3:30 – 4:00   | **Tổng kết buổi 1** — Thử thách mini, hỏi đáp, chuẩn bị buổi 2       |
+| 8:00 – 8:15   | **Khai mạc & giới thiệu** — Mục tiêu, lịch trình, làm quen            |
+| 8:15 – 8:50   | **Nền tảng AI** — Lịch sử ngắn, ML, LLM, AI tạo sinh                  |
+| 8:50 – 9:00   | *Nghỉ giải lao*                                                         |
+| 9:00 – 10:15  | **Thực hành Gemini** — Viết prompt, cải thiện prompt, bài tập theo vai trò |
+| 10:15 – 10:30 | *Nghỉ giải lao*                                                         |
+| 10:30 – 11:30 | **NotebookLM** — Tổng hợp tài liệu từ nguồn, Audio Overview            |
+| 11:30 – 12:00   | **Tổng kết buổi 1** — Thử thách mini, hỏi đáp, chuẩn bị buổi 2       |
 
-### Buổi 2: Trực tuyến (4 giờ) — AI có trách nhiệm & Xu hướng
+### Buổi 2: Trực tiếp (4 giờ) — AI có trách nhiệm & Xu hướng
 
 | Thời gian     | Nội dung                                                                 |
 |---------------|--------------------------------------------------------------------------|
-| 0:00 – 0:15   | **Ôn tập buổi 1** — Recap, chia sẻ kinh nghiệm                        |
-| 0:15 – 1:30   | **AI có trách nhiệm** — Ảo giác, thiên kiến, deepfake, bảo mật, kiểm chứng |
-| 1:30 – 1:45   | *Nghỉ giải lao*                                                         |
-| 1:45 – 3:00   | **Xu hướng AI** — Toàn cầu, Việt Nam, ảnh hưởng giáo dục đại học       |
-| 3:00 – 3:15   | *Nghỉ giải lao*                                                         |
-| 3:15 – 3:45   | **Thử thách cuối khóa** — Tạo sản phẩm thực tế với Gemini              |
-| 3:45 – 4:00   | **Tổng kết & kế hoạch hành động** — Đánh giá, bước tiếp theo           |
+| 13:00 – 13:15 | **Ôn tập buổi 1** — Recap, chia sẻ kinh nghiệm                        |
+| 13:15 – 14:30 | **AI có trách nhiệm** — Ảo giác, thiên kiến, deepfake, bảo mật, kiểm chứng |
+| 14:30 – 14:45 | *Nghỉ giải lao*                                                         |
+| 14:45 – 16:00 | **Xu hướng AI** — Toàn cầu, Việt Nam, ảnh hưởng giáo dục đại học       |
+| 16:00 – 16:15 | *Nghỉ giải lao*                                                         |
+| 16:15 – 16:45 | **Thử thách cuối khóa** — Tạo sản phẩm thực tế với Gemini              |
+| 16:45 – 17:00 | **Tổng kết & kế hoạch hành động** — Đánh giá, bước tiếp theo           |
 
 ## Đối tượng tham gia
 
